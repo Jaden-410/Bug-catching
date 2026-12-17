@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bug Catching Wiki</title>
-<meta name="claude:search" content="A fan-style wiki website for the Roblox game Bug Catching, with its own logo. Readers browse pages on every bug species, mutations, the nets, the eight areas of the map, overhead player titles, the staff list, 12-hour leaderboards, the day and night cycle and catching mechanics, search for bugs and tick off a personal checklist. It looks like a sunny illustrated garden with leaf-green bands, sunflower yellow and ladybug red, similar to a Fandom game wiki.">
+<meta name="claude:search" content="A fan-style wiki website for the Roblox game Bug Catching, with its own logo. Readers browse pages on every bug species, mutations, the nets, the eight areas of the map, overhead player titles, music and sounds, the staff list, 12-hour leaderboards, the day and night cycle and catching mechanics, search for bugs and tick off a personal checklist. It looks like a sunny illustrated garden with leaf-green bands, sunflower yellow and ladybug red, similar to a Fandom game wiki.">
 <link rel="icon" type="image/png" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
@@ -195,18 +195,26 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
       <tr><td>Open Net Shop</td><td><kbd>B</kbd> or Shop button</td><td>Shop button</td></tr>
       <tr><td>Use a stand in the plaza</td><td><kbd>E</kbd></td><td>Tap the prompt</td></tr>
       <tr><td>Unlock a gate</td><td>Hold <kbd>E</kbd> at the gate</td><td>Hold the prompt</td></tr>
+      <tr><td>Music and nature sounds on or off</td><td><kbd>M</kbd> or Music button</td><td>Music button</td></tr>
     </tbody>
   </table></div>
   <h2>Your screen</h2>
   <ul>
     <li><b>Top left:</b> your coins, how many species you've found, your <a href="#titles">title</a> and the time of day.</li>
-    <li><b>Left side:</b> the Journal and Shop buttons.</li>
+    <li><b>Left side:</b> the Journal, Shop and Music buttons.</li>
     <li><b>Top middle:</b> catch messages, with server announcements just below.</li>
     <li><b>Bottom middle:</b> the “in reach” hint and the net countdown.</li>
   </ul>
   <p>Everything shrinks to fit smaller screens, so it stays out of the way on phones.</p>
+  <h2>Music and sounds</h2>
+  <ul>
+    <li><b>Music:</b> three calm tracks play on a loop, including Roblox's own gentle chime tune.</li>
+    <li><b>Nature:</b> birds sing during the day and crickets chirp at night, fading from one to the other.</li>
+    <li><b>Sound effects:</b> every action has one: swinging your net, catching (a pop and a jingle of coins), a bug getting away, finding a new species or mutation, reaching a new title, Legendary catches and leaderboard wins, buying, unlocking areas, menus and announcements.</li>
+    <li>Turn the music and nature sounds off with the <b>🎵 Music</b> button or <kbd>M</kbd>. Sound effects stay on.</li>
+  </ul>
   <h2>The spawn plaza</h2>
-  <p>The round cobblestone plaza in the centre has a big <b>Bug Catching</b> sign to the north. The <b>Net Shop</b> stand (orange and white awning) is on the east side and the green <b>Bug Journal</b> board is on the west side. The two <a href="#leaderboards">leaderboards</a> stand on the south side. Signposts point down eight dirt paths: four diagonal paths to the free areas and four straight paths (north, south, east and west) to the gates of the locked areas.</p>
+  <p>The round cobblestone plaza in the centre has a big <b>Bug Catching</b> sign to the north. The <b>Net Shop</b> stand (orange and white awning) is on the east side and the green <b>Bug Journal</b> board is on the west side. The two <a href="#leaderboards">leaderboards</a> stand on the south side. Eight wooden <b>arrow signposts</b> point down eight dirt paths: four diagonal paths to the free areas and four straight paths (north, south, east and west) to the gates of the locked areas. Locked areas show their price on the sign. Lamp posts line every path and light up at night.</p>
   <h2>Earning coins</h2>
   <ul>
     <li>Every bug has a coin value, from 4 coins for an Ant up to 20,000 for the Celestial Beetle.</li>
@@ -282,27 +290,28 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
 
 <style>
 .titles{display:grid;gap:10px}
-.trow{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px;background:linear-gradient(180deg,#8fd3f0,#c9ecfb);border-radius:16px;padding:14px 18px;border:2px solid var(--line)}
-.trow.dev{background:linear-gradient(180deg,#203040,#34506a)}
-.ttxt{font:700 clamp(20px,3.4vw,30px)/1.1 Fredoka,sans-serif;-webkit-text-stroke:5px #232d19;paint-order:stroke fill}
-.trow.dev .ttxt{-webkit-text-stroke:6px #ebf2ff}
-.tmin{font-weight:800;color:#123d22;text-align:right;white-space:nowrap}
-.trow.dev .tmin{color:#e6eefc}
+.trow{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px;background:linear-gradient(180deg,#263a2e,#30493a);border-radius:14px;padding:12px 18px}
+.ttxt{font:700 clamp(16px,2.2vw,20px)/1.1 Nunito,system-ui,sans-serif;letter-spacing:.3px;text-shadow:0 1px 2px rgba(0,0,0,.45)}
+.trow.dev{background:linear-gradient(180deg,#5e7fa6,#8fb3d6)}
+.trow.dev .ttxt{-webkit-text-stroke:3px #f4f8ff;paint-order:stroke fill;text-shadow:none}
+.tmin{font-weight:700;color:#d9e8d8;text-align:right;white-space:nowrap;font-size:15px}
+.trow.dev .tmin{color:#fff}
 .ladder{display:flex;height:22px;border-radius:999px;overflow:hidden;margin:14px 0 20px}
 </style>
 <section data-page="titles">
   <h1>Titles</h1>
-  <p class="lead">Every player has a title floating above their head. It depends on how many bugs you've caught in total and changes colour from light green to gold as you climb. When you reach a new title, the whole server is told.</p>
+  <p class="lead">Every player has a title floating just above their name, in slim, clean lettering with a soft outline. It depends on how many bugs you've caught in total and changes colour from light green to gold as you climb. When you reach a new title, the whole server is told.</p>
   <div class="ladder" id="ladder" aria-hidden="true"></div>
   <div class="titles" id="titlelist"></div>
   <h2>Developer title</h2>
-  <p>The game's owner gets a special dark blue <b>Developer</b> title with a white outline in place of a bug title. If the game belongs to a group, the group's owner gets it. While you're testing an unpublished place in Roblox Studio, you'll see it too.</p>
+  <p>The game's owner gets a special dark blue <b>Developer</b> title with a fine white edge in place of a bug title. If the game belongs to a group, the group's owner gets it. While you're testing an unpublished place in Roblox Studio, you'll see it too.</p>
   <div class="titles"><div class="trow dev"><span class="ttxt" style="color:#1e3caa">Developer</span><span class="tmin">Game owner</span></div></div>
   <h2>Good to know</h2>
   <ul>
     <li>Every bug you catch counts, including repeats, so you don't need new species to rank up.</li>
     <li>Your current title is also shown in the info box at the top left of your screen.</li>
-    <li>Titles shrink with distance like the name above them, and you can see other players' titles from up to 60 studs away.</li>
+    <li>Titles stay small and shrink with distance like the name below them, and you can see other players' titles from up to 60 studs away.</li>
+    <li>The top title, Legendary Lepidopterist, has a gentle gold shimmer.</li>
     <li>Titles are worked out from your saved total, so you keep yours between visits.</li>
   </ul>
 </section>
@@ -310,6 +319,14 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
 <section data-page="areas">
   <h1>Areas</h1>
   <p class="lead">The starting map is a fenced square about 500 studs across with the spawn plaza in the middle and four free areas. A gate in the middle of each fence leads to a locked area. Pay once to unlock it and it stays open forever. Bugs only appear in their own areas and stay inside them, even when they run away.</p>
+  <h2>Around the map</h2>
+  <ul>
+    <li>The ground rolls with gentle hills, and the dirt paths follow it up and down.</li>
+    <li>Snow-capped mountains and rocky peaks ring the whole map, with giant trees just outside every fence.</li>
+    <li>Hedges, flower patches, grass, mushrooms, rocks and trees fill every area.</li>
+    <li>Clouds drift across the sky and a light breeze sways the grass.</li>
+    <li>Invisible walls along the fences are far too tall to jump over, and anyone who falls off the map is put back at the spawn.</li>
+  </ul>
   <div class="scroll" style="margin:16px 0">
     <svg id="map" viewBox="0 0 500 500" style="width:min(100%,460px);display:block;border-radius:20px" role="img" aria-label="Map of the four areas around the spawn plaza"></svg>
   </div>
@@ -341,7 +358,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
       <div style="flex:1;background:#2b2a5c;color:#fff;display:grid;place-items:center">Night · 3:20</div>
     </div>
   </div>
-  <p>A message pops up for everyone when night falls and again in the morning. Your clock is in the top-left box on screen.</p>
+  <p>A message pops up for everyone when night falls and again in the morning. Your clock is in the top-left box on screen. At night the lamp posts along every path glow orange, and the birdsong of the day gives way to crickets.</p>
   <div class="cols" style="margin-top:18px">
     <div class="card"><h3>Daytime only</h3><div id="dayonly"></div></div>
     <div class="card"><h3>Night only</h3><div id="nightonly"></div></div>
@@ -671,8 +688,8 @@ facts('mutfacts',[[((1-day.Normal)*100).toFixed(1)+'%','of daytime bugs are muta
 /* titles */
 const T=[['Fresh Sprout',0,'#aff09b'],['Ant Apprentice',10,'#a0eb78'],['Beetle Buddy',25,'#afe85f'],['Net Ninja',50,'#c6e650'],['Buzz Chaser',100,'#dce246'],['Wing Wrangler',250,'#ecdc3c'],['Hive Hero',500,'#f5d437'],['Swarm Master',1000,'#facd32'],['Colony Commander',2500,'#ffc62d'],['Legendary Lepidopterist',5000,'#ffbe1e']];
 $('ladder').innerHTML=T.map(t=>`<div style="flex:1;background:${t[2]}"></div>`).join('');
-$('titlelist').innerHTML=T.map((t,i)=>{const top=i===T.length-1;const style=top?'color:#ffcd32;text-shadow:0 0 14px rgba(255,236,150,.95)':`color:${t[2]}`;
- return `<div class="trow"><span class="ttxt" style="${style}">${top?'\u{1F451} ':''}${t[0]}${top?' \u{1F451}':''}</span><span class="tmin">${fmt(t[1])}${i<T.length-1?'\u2013'+fmt(T[i+1][1]-1):'+'} bugs</span></div>`}).join('');
+$('titlelist').innerHTML=T.map((t,i)=>{const top=i===T.length-1;const style=top?'color:#ffd75a;text-shadow:0 0 10px rgba(255,236,150,.9)':`color:${t[2]}`;
+ return `<div class="trow"><span class="ttxt" style="${style}">${t[0]}</span><span class="tmin">${fmt(t[1])}${i<T.length-1?'\u2013'+fmt(T[i+1][1]-1):'+'} bugs</span></div>`}).join('');
 
 /* areas */
 (function(){
@@ -738,7 +755,7 @@ addEventListener('hashchange',route);route();
 
 /* search */
 const idx=[...B.map(b=>({t:b.name,s:b.rar+' bug · '+b.areas.map(a=>A[a].n).join(', '),h:b.id,b})),...pages.map(p=>({t:document.querySelector(`#nav a[href="#${p}"]`).textContent.trim(),s:'Page',h:p})),
- ...NETS.map(n=>({t:n[0],s:'Net',h:'nets'})),...AO.map(a=>({t:A[a].n,s:'Area',h:'areas'})),...T.map(t=>({t:t[0],s:'Title · '+fmt(t[1])+'+ bugs',h:'titles'})),{t:'Developer',s:'Title · game owner',h:'titles'},{t:'JadenAspen',s:'Staff · Owner',h:'staff'},...M.map(m=>({t:m.n+' mutation',s:'Mutation · ×'+m.m+' coins',h:'mutations'}))];
+ ...NETS.map(n=>({t:n[0],s:'Net',h:'nets'})),...AO.map(a=>({t:A[a].n,s:'Area',h:'areas'})),...T.map(t=>({t:t[0],s:'Title · '+fmt(t[1])+'+ bugs',h:'titles'})),{t:'Developer',s:'Title · game owner',h:'titles'},{t:'JadenAspen',s:'Staff · Owner',h:'staff'},{t:'Music and sounds',s:'How to play',h:'how-to-play'},...M.map(m=>({t:m.n+' mutation',s:'Mutation · ×'+m.m+' coins',h:'mutations'}))];
 const q=$('q'),res=$('res');let sel=0,hits=[];
 function showRes(){
   const v=q.value.trim().toLowerCase();
