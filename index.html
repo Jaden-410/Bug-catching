@@ -113,6 +113,16 @@ section[data-page]{display:none}section[data-page].show{display:block}
 .card{background:var(--paper);border:2px solid var(--line);border-radius:18px;padding:18px;text-decoration:none;color:var(--ink);display:block}
 a.card:hover{border-color:var(--leaf2)}
 .lead{font-size:18px;max-width:70ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 4px}
+.cbtn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:10px 22px 10px 16px;border-radius:999px;border:3px solid #2b1a3f;box-shadow:0 5px 0 #2b1a3f;font:600 20px Fredoka,Nunito,sans-serif;text-decoration:none;color:#fff!important;transition:transform .1s,box-shadow .1s}
+.cbtn svg{width:26px;height:26px;flex:none}
+.cbtn:hover{transform:translateY(-2px);box-shadow:0 7px 0 #2b1a3f}
+.cbtn:active{transform:translateY(3px);box-shadow:0 2px 0 #2b1a3f}
+.cbtn.play{background:#2fb84f}
+.cbtn.disc{background:#5865f2}
+footer .cta{margin:0 0 0 auto}
+footer .cbtn{min-height:44px;font-size:16px;padding:6px 16px 6px 12px;box-shadow:0 3px 0 #2b1a3f}
+footer .cbtn svg{width:20px;height:20px}
 .note{font-size:14px;color:var(--mute)}
 </style>
 <section data-page="home" class="show">
@@ -137,7 +147,11 @@ a.card:hover{border-color:var(--leaf2)}
       <div class="tag">Grab a net. Catch them all.</div>
     </div>
   </div>
-  <h1 style="margin-top:26px">Welcome to the Bug Catching Wiki</h1>
+  <div class="cta">
+    <a class="cbtn play" href="https://www.roblox.com/share?code=b4686c68ffbff44b97a40f01204e3331&amp;type=ExperienceDetails&amp;stamp=1797509960429" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg><span>Play on Roblox</span></a>
+    <a class="cbtn disc" href="https://discord.gg/hwAhEea47u" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="9" cy="11" r="1.4" fill="currentColor"/><circle cx="15" cy="11" r="1.4" fill="currentColor"/></svg><span>Join our Discord</span></a>
+  </div>
+  <h1 style="margin-top:22px">Welcome to the Bug Catching Wiki</h1>
   <p class="lead"><b>Bug Catching</b> is a Roblox game where you explore a sunny world with a bug net and catch the bugs that crawl, hop and fly around you. Each catch earns coins, and rare mutated bugs are worth up to 25 times more. Spend your coins on better nets, unlock new areas and fill your Bug Journal with every species.</p>
   <div class="facts" id="homefacts"></div>
   <h2>Start here</h2>
@@ -459,6 +473,10 @@ footer img{width:110px;height:auto}
 <footer><div class="in">
   <img src="logo.webp" width="110" height="83" alt="Bug Catching logo">
   <div><b style="font:600 20px Fredoka,sans-serif;color:#ffd23f">Bug Catching Wiki</b><br>A fan wiki for the Roblox game Bug Catching. Not affiliated with Roblox Corporation.</div>
+  <div class="cta">
+    <a class="cbtn play" href="https://www.roblox.com/share?code=b4686c68ffbff44b97a40f01204e3331&amp;type=ExperienceDetails&amp;stamp=1797509960429" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg><span>Play on Roblox</span></a>
+    <a class="cbtn disc" href="https://discord.gg/hwAhEea47u" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="9" cy="11" r="1.4" fill="currentColor"/><circle cx="15" cy="11" r="1.4" fill="currentColor"/></svg><span>Join our Discord</span></a>
+  </div>
 </div></footer>
 
 <script>
