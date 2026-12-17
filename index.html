@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bug Catching Wiki</title>
 <meta name="claude:search" content="A fan-style wiki website for the Roblox game Bug Catching, with its own logo. Readers browse pages on every bug species, mutations, the nets, the eight areas of the map, overhead player titles, the day and night cycle and catching mechanics, search for bugs and tick off a personal checklist. It looks like a sunny illustrated garden with leaf-green bands, sunflower yellow and ladybug red, similar to a Fandom game wiki.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%23ffc531' stroke='%23123d22' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='20' fill='%238fd3f0' stroke='%23123d22' stroke-width='3'/%3E%3Cellipse cx='31' cy='34' rx='10' ry='11' fill='%23e02b2b' stroke='%23123d22' stroke-width='2'/%3E%3Cpath d='M25 26a6 5 0 0 1 12 0z' fill='%23191919'/%3E%3Ccircle cx='27' cy='33' r='2' fill='%23191919'/%3E%3Ccircle cx='35' cy='33' r='2' fill='%23191919'/%3E%3Ccircle cx='28' cy='40' r='1.6' fill='%23191919'/%3E%3Ccircle cx='34' cy='40' r='1.6' fill='%23191919'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -29,7 +29,7 @@ table{border-collapse:collapse;width:100%;background:var(--paper)}th,td{text-ali
 header{background:var(--leaf);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 2px 0 rgba(0,0,0,.15)}
 .bar{max-width:1240px;margin:auto;padding:8px 16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:Fredoka,sans-serif;font-weight:700;font-size:22px}
-.brand svg{width:46px;height:46px;flex:none}
+.brand img{width:46px;height:46px;flex:none;object-fit:contain}
 .brand small{display:block;font-size:13px;font-weight:500;color:var(--sun);margin-top:-4px}
 .search{margin-left:auto;position:relative;flex:1 1 220px;max-width:340px}
 .search input{width:100%;font:16px Nunito,sans-serif;padding:10px 14px;border-radius:999px;border:0;min-height:44px;background:#fff;color:#1d2a1f}
@@ -37,12 +37,12 @@ header{background:var(--leaf);color:#fff;position:sticky;top:0;z-index:20;box-sh
 .results a{display:flex;align-items:center;gap:10px;padding:8px 12px;text-decoration:none;color:var(--ink)}
 .results a:hover,.results a.on{background:var(--soft)}
 .results svg{width:34px;height:34px;flex:none}
-@media(max-width:600px){.bar{flex-wrap:nowrap;gap:10px;padding:8px 10px}.brand{font-size:18px;flex:none}.brand small{display:none}.brand svg{width:42px;height:42px}.search{flex:1 1 0;margin-left:0}}
+@media(max-width:600px){.bar{flex-wrap:nowrap;gap:10px;padding:8px 10px}.brand{font-size:18px;flex:none}.brand small{display:none}.brand img{width:42px;height:42px}.search{flex:1 1 0;margin-left:0}}
 </style>
 <header>
   <div class="bar">
     <a class="brand" href="#home" aria-label="Bug Catching Wiki home">
-      <svg viewBox="0 0 240 240" aria-hidden="true"><use href="#logo-mark"/></svg>
+      <img src="icon.png" width="46" height="46" alt="">
       <span>Bug Catching<small>Fan wiki</small></span>
     </a>
     <div class="search">
@@ -57,53 +57,7 @@ header{background:var(--leaf);color:#fff;position:sticky;top:0;z-index:20;box-sh
     <pattern id="mesh" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
       <path d="M0 0H8M0 0V8" stroke="#ffffff" stroke-opacity=".75" stroke-width="1.4"/>
     </pattern>
-    <symbol id="logo-mark" viewBox="0 0 240 240">
-      <clipPath id="lm-outer"><circle cx="120" cy="120" r="112"/></clipPath>
-      <clipPath id="lm-inner"><circle cx="120" cy="120" r="84"/></clipPath>
-      <circle cx="120" cy="120" r="112" fill="#ffc531"/>
-      <g clip-path="url(#lm-outer)" fill="#ffe07a"><polygon points="120,120 250.0,120.0 248.9,137.0"/><polygon points="120,120 245.6,153.6 240.1,169.7"/><polygon points="120,120 232.6,185.0 223.1,199.1"/><polygon points="120,120 211.9,211.9 199.1,223.1"/><polygon points="120,120 185.0,232.6 169.7,240.1"/><polygon points="120,120 153.6,245.6 137.0,248.9"/><polygon points="120,120 120.0,250.0 103.0,248.9"/><polygon points="120,120 86.4,245.6 70.3,240.1"/><polygon points="120,120 55.0,232.6 40.9,223.1"/><polygon points="120,120 28.1,211.9 16.9,199.1"/><polygon points="120,120 7.4,185.0 -0.1,169.7"/><polygon points="120,120 -5.6,153.6 -8.9,137.0"/><polygon points="120,120 -10.0,120.0 -8.9,103.0"/><polygon points="120,120 -5.6,86.4 -0.1,70.3"/><polygon points="120,120 7.4,55.0 16.9,40.9"/><polygon points="120,120 28.1,28.1 40.9,16.9"/><polygon points="120,120 55.0,7.4 70.3,-0.1"/><polygon points="120,120 86.4,-5.6 103.0,-8.9"/><polygon points="120,120 120.0,-10.0 137.0,-8.9"/><polygon points="120,120 153.6,-5.6 169.7,-0.1"/><polygon points="120,120 185.0,7.4 199.1,16.9"/><polygon points="120,120 211.9,28.1 223.1,40.9"/><polygon points="120,120 232.6,55.0 240.1,70.3"/><polygon points="120,120 245.6,86.4 248.9,103.0"/></g>
-      <circle cx="120" cy="120" r="112" fill="none" stroke="#123d22" stroke-width="9"/>
-      <circle cx="120" cy="120" r="84" fill="#8fd3f0"/>
-      <g clip-path="url(#lm-inner)">
-        <ellipse cx="80" cy="70" rx="26" ry="9" fill="#fff" opacity=".9"/><ellipse cx="96" cy="64" rx="16" ry="8" fill="#fff" opacity=".9"/>
-        <ellipse cx="120" cy="232" rx="150" ry="72" fill="#5cae4a"/>
-        <ellipse cx="190" cy="222" rx="90" ry="58" fill="#4b9a3e"/>
-        <circle cx="66" cy="186" r="5" fill="#ff7aa8"/><circle cx="84" cy="196" r="4" fill="#fff"/><circle cx="160" cy="192" r="4.5" fill="#b98cff"/><circle cx="176" cy="182" r="4" fill="#ffd23f"/>
-      </g>
-      <circle cx="120" cy="120" r="84" fill="none" stroke="#123d22" stroke-width="6"/>
-      <path d="M152 146 L214 210" stroke="#123d22" stroke-width="20" stroke-linecap="round"/>
-      <path d="M152 146 L214 210" stroke="#a8692f" stroke-width="11" stroke-linecap="round"/>
-      <path d="M156 150 L190 185" stroke="#d39a5c" stroke-width="3.5" stroke-linecap="round"/>
-      <circle cx="112" cy="108" r="50" fill="#fff" fill-opacity=".28"/>
-      <circle cx="112" cy="108" r="50" fill="url(#mesh)"/>
-      <circle cx="112" cy="108" r="50" fill="none" stroke="#123d22" stroke-width="15"/>
-      <circle cx="112" cy="108" r="50" fill="none" stroke="#c98a4b" stroke-width="8"/>
-      <path d="M78 76 A46 46 0 0 1 138 66" fill="none" stroke="#f0c48c" stroke-width="3" stroke-linecap="round"/>
-      <g transform="rotate(-18 112 112)">
-        <path d="M104 86 q-6 -14 -16 -14 M120 86 q6 -14 16 -14" fill="none" stroke="#191919" stroke-width="3.5" stroke-linecap="round"/>
-        <circle cx="88" cy="72" r="3.5" fill="#191919"/><circle cx="136" cy="72" r="3.5" fill="#191919"/>
-        <ellipse cx="112" cy="118" rx="27" ry="29" fill="#e02b2b" stroke="#123d22" stroke-width="4"/>
-        <path d="M112 92 V146" stroke="#123d22" stroke-width="3"/>
-        <circle cx="99" cy="110" r="5.5" fill="#191919"/><circle cx="125" cy="110" r="5.5" fill="#191919"/><circle cx="101" cy="130" r="4.5" fill="#191919"/><circle cx="123" cy="130" r="4.5" fill="#191919"/>
-        <path d="M86 100 a26 26 0 0 1 12 -12" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="5" stroke-linecap="round"/>
-        <path d="M95 94 a17 14 0 0 1 34 0 Z" fill="#191919" stroke="#123d22" stroke-width="3"/>
-        <circle cx="105" cy="88" r="4" fill="#fff"/><circle cx="119" cy="88" r="4" fill="#fff"/><circle cx="106" cy="88.5" r="1.8" fill="#191919"/><circle cx="120" cy="88.5" r="1.8" fill="#191919"/>
-      </g>
-      <g transform="translate(184 66) rotate(18)">
-        <ellipse cx="-9" cy="-4" rx="10" ry="8" fill="#f58c1e" stroke="#123d22" stroke-width="2.5"/><ellipse cx="9" cy="-4" rx="10" ry="8" fill="#f58c1e" stroke="#123d22" stroke-width="2.5"/>
-        <ellipse cx="-6" cy="7" rx="6" ry="5" fill="#ffb347" stroke="#123d22" stroke-width="2.5"/><ellipse cx="6" cy="7" rx="6" ry="5" fill="#ffb347" stroke="#123d22" stroke-width="2.5"/>
-        <rect x="-2" y="-10" width="4" height="22" rx="2" fill="#123d22"/>
-      </g>
-      <path d="M200 30 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill="#fff" stroke="#123d22" stroke-width="2"/>
-      <path d="M38 52 l2.2 6 6 2.2 -6 2.2 -2.2 6 -2.2 -6 -6 -2.2 6 -2.2z" fill="#fff" stroke="#123d22" stroke-width="2"/>
-    </symbol>
-    <symbol id="logo-full" viewBox="-15 0 370 318">
-      <use href="#logo-mark" x="60" y="0" width="220" height="220"/>
-      <g font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="41" text-anchor="middle" stroke-linejoin="round" paint-order="stroke">
-        <text x="170" y="290" fill="#123d22" stroke="#123d22" stroke-width="10">BUG CATCHING</text>
-        <text x="170" y="284" fill="#ffd23f" stroke="#123d22" stroke-width="9">BUG CATCHING</text>
-      </g>
-    </symbol>
+    
   </defs>
 </svg>
 
@@ -146,7 +100,7 @@ section[data-page]{display:none}section[data-page].show{display:block}
 .hero svg.scene{display:block;width:100%;height:auto;aspect-ratio:16/8}
 .hero .over{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px}
 @media(max-width:600px){.hero svg.scene{aspect-ratio:4/3}}
-.hero .over svg.biglogo{width:auto;height:76%;max-width:92%}
+.hero .over img.biglogo{width:auto;height:80%;max-width:92%;object-fit:contain;filter:drop-shadow(0 4px 0 rgba(255,255,255,.35))}
 .hero .tag{margin-top:6px}
 .word{font:700 clamp(34px,7vw,74px)/1 Fredoka,sans-serif;color:#ffd23f;-webkit-text-stroke:clamp(5px,.9vw,9px) #123d22;paint-order:stroke fill;margin:6px 0 4px;letter-spacing:.5px}
 .tag{font:600 clamp(15px,2vw,20px) Fredoka,sans-serif;background:#fff;border-radius:999px;padding:6px 16px;border:3px solid #123d22}
@@ -177,7 +131,7 @@ a.card:hover{border-color:var(--leaf2)}
       <g transform="translate(560 300)"><ellipse cx="-10" cy="-3" rx="12" ry="5" fill="#e6f0ff" opacity=".8"/><ellipse cx="10" cy="-3" rx="12" ry="5" fill="#e6f0ff" opacity=".8"/><ellipse rx="7" ry="9" fill="#fac828"/><rect x="-7" y="-2" width="14" height="3" fill="#1e1914"/><rect x="-6" y="4" width="12" height="3" fill="#1e1914"/></g>
     </svg>
     <div class="over">
-      <svg class="biglogo" viewBox="0 0 370 318" role="img" aria-label="Bug Catching logo"><use href="#logo-full"/></svg>
+      <img class="biglogo" src="logo.webp" width="1100" height="833" alt="Bug Catching logo">
       <div class="tag">Grab a net. Catch them all.</div>
     </div>
   </div>
@@ -424,12 +378,12 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
 <style>
 footer{background:var(--leaf);color:#e8f3e0;padding:28px 16px;margin-top:20px}
 footer .in{max-width:1240px;margin:auto;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
-footer svg{width:54px;height:54px}
+footer img{width:110px;height:auto}
 </style>
 </main>
 </div>
 <footer><div class="in">
-  <svg viewBox="0 0 240 240" aria-hidden="true"><use href="#logo-mark"/></svg>
+  <img src="logo.webp" width="110" height="83" alt="Bug Catching logo">
   <div><b style="font:600 20px Fredoka,sans-serif;color:#ffd23f">Bug Catching Wiki</b><br>A fan wiki for the Roblox game Bug Catching. Not affiliated with Roblox Corporation.</div>
 </div></footer>
 
