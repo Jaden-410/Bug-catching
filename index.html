@@ -165,9 +165,9 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
   <p class="lead">You spawn in the plaza in the middle of the map holding a Twig Net. Head down any path, find a bug, get close and swing.</p>
   <ol class="steps">
     <li><b>Hold your net.</b> Press <kbd>1</kbd> on a computer, or tap the net in your hotbar on a phone or tablet.</li>
-    <li><b>Find a bug.</b> Each bug has a floating name tag in its rarity colour. You can see tags from up to 45 studs away, even through trees.</li>
+    <li><b>Find a bug.</b> Each bug has a floating name tag in its rarity colour. You can see tags from up to 45 studs away, even through trees. Tags get smaller the further away a bug is.</li>
     <li><b>Get in reach.</b> When a bug is close enough, a “in reach! Swing!” hint appears at the bottom of your screen.</li>
-    <li><b>Swing.</b> Click or tap. If the catch works, the bug disappears in a puff of sparkles and you earn coins. If it fails, the bug slips away and runs.</li>
+    <li><b>Swing.</b> Click or tap. If the catch works, the bug disappears in a puff of sparkles and you earn coins. If it fails, the bug slips away and runs. Your net then needs a moment to recharge (2 seconds on the Twig Net), plus 2 more seconds after a successful catch. A “⏳ Net ready in…” countdown shows at the bottom of the screen while you wait.</li>
     <li><b>Spend your coins.</b> Visit the Net Shop to buy a better net or unlock a new area, then check your Bug Journal to see what's still missing.</li>
     <li><b>Explore further.</b> Four gated areas sit beyond the fence: Tangled Jungle, Snowy Peaks, Ember Volcano and Crystal Grotto. Unlock them at their gates or in the shop's Areas section.</li>
   </ol>
@@ -183,18 +183,27 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
       <tr><td>Unlock a gate</td><td>Hold <kbd>E</kbd> at the gate</td><td>Hold the prompt</td></tr>
     </tbody>
   </table></div>
+  <h2>Your screen</h2>
+  <ul>
+    <li><b>Top left:</b> your coins, how many species you've found, your <a href="#titles">title</a> and the time of day.</li>
+    <li><b>Left side:</b> the Journal and Shop buttons.</li>
+    <li><b>Top middle:</b> catch messages, with server announcements just below.</li>
+    <li><b>Bottom middle:</b> the “in reach” hint and the net countdown.</li>
+  </ul>
+  <p>Everything shrinks to fit smaller screens, so it stays out of the way on phones.</p>
   <h2>The spawn plaza</h2>
-  <p>The round cobblestone plaza in the centre has a big <b>Bug Catching</b> sign to the north. The <b>Net Shop</b> stand (orange and white awning) is on the east side and the green <b>Bug Journal</b> board is on the west side. Signposts point down eight dirt paths: four diagonal paths to the free areas and four straight paths (north, south, east and west) to the gates of the locked areas.</p>
+  <p>The round cobblestone plaza in the centre has a big <b>Bug Catching</b> sign to the north. The <b>Net Shop</b> stand (orange and white awning) is on the east side and the green <b>Bug Journal</b> board is on the west side. The two <a href="#leaderboards">leaderboards</a> stand on the south side. Signposts point down eight dirt paths: four diagonal paths to the free areas and four straight paths (north, south, east and west) to the gates of the locked areas.</p>
   <h2>Earning coins</h2>
   <ul>
     <li>Every bug has a coin value, from 4 coins for an Ant up to 20,000 for the Celestial Beetle.</li>
     <li>A <a href="#mutations">mutated</a> bug multiplies its value, from ×1.5 for Big up to ×25 for Cosmic.</li>
     <li>The <b>first time</b> you catch a species you earn <b>double</b> coins and it's marked NEW! in your Journal. This stacks with mutations.</li>
     <li>The more bugs you catch, the higher your <a href="#titles">title</a> above your head, from Fresh Sprout up to Legendary Lepidopterist.</li>
+    <li>Finish in the top 3 on a <a href="#leaderboards">leaderboard</a> to win up to 50,000 coins every 12 hours.</li>
     <li>Catch all <span class="nbugs">39</span> species to finish the Bug Journal for a one-time <b>5,000 coin</b> bonus. The whole server is told when you do it.</li>
   </ul>
   <h2>Saving</h2>
-  <p>Your coins, nets, unlocked areas, mutations and Journal are saved automatically every 2 minutes and when you leave.</p>
+  <p>Your coins, nets, unlocked areas, mutations, Journal and leaderboard scores are saved automatically every 2 minutes and when you leave.</p>
 </section>
 
 <style>
@@ -279,6 +288,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
   <ul>
     <li>Every bug you catch counts, including repeats, so you don't need new species to rank up.</li>
     <li>Your current title is also shown in the info box at the top left of your screen.</li>
+    <li>Titles shrink with distance like the name above them, and you can see other players' titles from up to 60 studs away.</li>
     <li>Titles are worked out from your saved total, so you keep yours between visits.</li>
   </ul>
 </section>
@@ -574,7 +584,7 @@ document.querySelectorAll('.nbugs').forEach(e=>e.textContent=B.length);
 $('mutpairs').textContent=B.length*M.length;
 $('bugnav').innerHTML='<h4 style="margin-top:22px">Bugs by rarity</h4>'+RO.map(r=>`<h4>${r}</h4>`+B.filter(b=>b.rar===r).map(b=>`<a href="#${b.id}"><span class="r" style="background:${R[r].c}"></span>${b.name}</a>`).join('')).join('');
 const facts=(el,list)=>$(el).innerHTML=list.map(([a,b])=>`<div class="fact"><b>${a}</b>${b}</div>`).join('');
-facts('homefacts',[[B.length,'bug species'],[RO.length,'rarities'],[M.length,'mutations'],[AO.length,'areas to explore'],[NETS.length,'nets to unlock']]);
+facts('homefacts',[[B.length,'bug species'],[RO.length,'rarities'],[M.length,'mutations'],[AO.length,'areas to explore'],[NETS.length,'nets to unlock'],['2','leaderboards']]);
 const card=b=>`<a class="bugcard" href="#${b.id}" style="--rc:${R[b.rar].c}">${bugSvg(b)}<b>${b.name}</b><span class="pill">${b.rar}</span><div class="meta">${fmt(b.val)} coins · ${timeName(b.time)}<br>${b.areas.map(a=>A[a].n).join(', ')}</div></a>`;
 $('legends').innerHTML=B.filter(b=>R[b.rar].o>=5).map(card).join('');
 
