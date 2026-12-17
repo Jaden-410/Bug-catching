@@ -299,7 +299,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
   <ul>
     <li><b>Reach</b> is how far away (in studs) a bug can be when you swing. The game picks the closest bug in reach.</li>
     <li><b>Catch bonus</b> is added to every bug's base catch chance.</li>
-    <li><b>Swing time</b> is the wait before you can swing again.</li>
+    <li><b>Swing time</b> is the wait before you can swing again. After a <b>successful catch</b> you wait 2 extra seconds while you empty the net. A countdown at the bottom of the screen shows when your net is ready.</li>
   </ul>
   <h2>Catch chance with each net</h2>
   <p>Your chance to catch a bug is its base chance plus the net's bonus, never higher than 98%.</p>
@@ -328,7 +328,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
   <p class="lead">The numbers behind every swing, spawn and escape, taken from the game's settings.</p>
   <h2>Spawning</h2>
   <ul>
-    <li>Up to <b>90 bugs</b> live in the world at once. 60 appear when a server starts, then one more every 0.8 seconds until the limit.</li>
+    <li>Up to <b>70 bugs</b> live in the world at once. 45 appear when a server starts, then one more every 2.5 seconds until the limit.</li>
     <li>Each new bug first picks one of the 8 areas at random (locked areas too), then rolls a rarity, then picks a species of that rarity that lives there and can appear at the current time of day.</li>
     <li>Each area can have only <b>one Legendary</b> and <b>one Mythic</b> bug at a time. When one appears, everyone sees a message saying which area it's in.</li>
     <li>Finally the bug rolls for a <a href="#mutations">mutation</a>.</li>
@@ -342,6 +342,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <li>Your swing targets the closest living bug within your net's reach, in any direction. Bugs in areas you haven't unlocked are skipped.</li>
     <li>Catch chance = bug's base chance + net bonus, between 5% and 98%.</li>
     <li>A miss scares the bug, and it runs 18–28 studs away from you.</li>
+    <li>Every swing starts your net's cooldown (2 seconds on the Twig Net, down to 0.85 on the Celestial Net). A successful catch adds 2 more seconds, so you can't chain catches instantly.</li>
   </ul>
   <h2>Running away</h2>
   <ul>
@@ -429,7 +430,7 @@ Peaks:{n:'Snowy Peaks',x:0,z:-350,price:6000,col:'#dfeefc',dir:'Through the nort
 Volcano:{n:'Ember Volcano',x:350,z:0,price:15000,col:'#5a4440',dir:'Through the east gate',d:'Dark basalt ground, burnt trees and glowing embers around a smoking volcano with a lava crater. Walking bugs can’t cross lava, but the glowing flyers float right over it.'},
 Grotto:{n:'Crystal Grotto',x:0,z:350,price:40000,col:'#8a5fd0',dir:'Through the south gate',d:'Stone ground and tall rock pillars lit by glowing purple, blue and pink crystals and luminous mushrooms. The most expensive area, and home of the only Mythic bug.'}};
 const AO=['Meadow','Forest','Pond','Dunes','Jungle','Peaks','Volcano','Grotto'];
-const NETS=[['Twig Net',0,9,0,.8,'#a0784b'],['Sturdy Net',300,11,.08,.7,'#5faf50'],['Swift Net',1125,13,.15,.55,'#50a0ff'],['Golden Net',3750,15,.25,.45,'#ffc82d'],['Cosmic Net',12000,18,.35,.35,'#be64ff'],['Frostbite Net',30000,20,.42,.32,'#96dcff'],['Inferno Net',75000,22,.5,.3,'#ff6e1e'],['Crystal Net',180000,25,.58,.28,'#c878ff'],['Celestial Net',450000,28,.65,.25,'#ff78aa']];
+const NETS=[['Twig Net',0,9,0,2,'#a0784b'],['Sturdy Net',300,11,.08,1.8,'#5faf50'],['Swift Net',1125,13,.15,1.6,'#50a0ff'],['Golden Net',3750,15,.25,1.4,'#ffc82d'],['Cosmic Net',12000,18,.35,1.25,'#be64ff'],['Frostbite Net',30000,20,.42,1.15,'#96dcff'],['Inferno Net',75000,22,.5,1.05,'#ff6e1e'],['Crystal Net',180000,25,.58,.95,'#c878ff'],['Celestial Net',450000,28,.65,.85,'#ff78aa']];
 const M=[{n:'Big',c:.1,m:1.5,col:'#78dc78',d:'60% bigger than normal.'},{n:'Shiny',c:.05,m:2,col:'#cfe3ff',d:'Covered in white sparkles.'},{n:'Golden',c:.025,m:3,col:'#ffcd32',d:'Made of shining gold.'},{n:'Shadow',c:.03,m:4,night:1,col:'#965ae6',d:'Pitch black with glowing purple eyes. Night only.'},{n:'Glitched',c:.01,m:5,col:'#00e08c',d:'Flickers between random neon colours.'},{n:'Rainbow',c:.004,m:10,col:'#ff78c8',d:'Cycles through every colour of the rainbow.'},{n:'Cosmic',c:.001,m:25,col:'#6e8cff',d:'A glowing piece of outer space, trailing stars.'}];
 const B=[
 ['Ladybug','Common',5,'crawler','any',['Meadow','Forest'],.8,3,.92,.10,'#d72323','#191919',{spots:1},'A tiny red beetle with lucky black spots.'],
