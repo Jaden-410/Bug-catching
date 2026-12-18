@@ -36,7 +36,7 @@ header{background:var(--leaf);color:#fff;position:sticky;top:0;z-index:20;box-sh
 .results{position:absolute;top:50px;left:0;right:0;background:var(--paper);color:var(--ink);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25);overflow:hidden;display:none}
 .results a{display:flex;align-items:center;gap:10px;padding:8px 12px;text-decoration:none;color:var(--ink)}
 .results a:hover,.results a.on{background:var(--soft)}
-.results svg{width:34px;height:34px;flex:none}
+.results svg,.results .bugimg{width:34px;height:34px;flex:none}
 @media(max-width:600px){.bar{flex-wrap:nowrap;gap:10px;padding:8px 10px}.brand{font-size:18px;flex:none}.brand small{display:none}.brand img{width:42px;height:42px}.search{flex:1 1 0;margin-left:0}}
 </style>
 <header>
@@ -235,7 +235,13 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
 .bugcard{background:var(--paper);border:3px solid var(--rc);border-radius:18px;padding:12px;text-decoration:none;color:var(--ink);text-align:center}
 .bugcard:hover{transform:translateY(-2px)}
-.bugcard svg{width:96px;height:96px;display:block;margin:0 auto 4px}
+.bugimg{object-fit:contain;max-width:100%}
+.netimg{height:46px;width:auto;vertical-align:middle;margin-right:10px}
+.netrow{display:flex;gap:10px;margin:6px 0 20px;overflow-x:auto;padding-bottom:6px;-webkit-overflow-scrolling:touch}
+.netrow figure{margin:0;flex:none;background:var(--paper);border:3px solid var(--nc);border-radius:16px;padding:8px 6px 6px;text-align:center;width:86px}
+.netrow img{height:96px;width:auto;display:block;margin:0 auto}
+.netrow figcaption{font:600 13px Fredoka,sans-serif;margin-top:4px;line-height:1.15}
+.bugcard .bugimg{width:112px;height:112px;display:block;margin:0 auto 4px}
 .bugcard b{display:block;font:600 18px Fredoka,sans-serif}
 .pill{display:inline-block;font-size:13px;font-weight:800;padding:2px 10px;border-radius:999px;background:var(--rc);color:#1d1d1d}
 .meta{font-size:14px;color:var(--mute);margin-top:4px}
@@ -250,7 +256,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
 <style>
 .infobox{float:right;width:300px;margin:0 0 16px 22px;background:var(--paper);border:3px solid var(--rc);border-radius:20px;overflow:hidden}
 .infobox .pic{background:var(--soft);padding:14px;text-align:center}
-.infobox .pic svg{width:170px;height:170px}
+.infobox .pic .bugimg{width:200px;height:200px;display:block;margin:0 auto}
 .infobox h3{background:var(--rc);color:#1d1d1d;margin:0;padding:10px 14px;text-align:center}
 .infobox table{font-size:15px}.infobox th{width:42%;background:transparent}
 @media(max-width:700px){.infobox{float:none;width:100%;margin:0 0 18px}}
@@ -265,7 +271,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
 <style>
 .mutgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
 .mut{background:var(--paper);border:3px solid var(--mc);border-radius:18px;padding:14px;text-align:center}
-.mut svg{width:100px;height:100px;display:block;margin:0 auto}
+.mut .bugimg{width:120px;height:120px;display:block;margin:0 auto}
 .mut b{display:block;font:700 34px Fredoka,sans-serif;color:var(--ink)}
 .mut h3{margin:6px 0 2px}
 </style>
@@ -337,6 +343,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
   <h1>Nets &amp; shop</h1>
   <p class="lead">Buy nets at the Net Shop stand in the plaza or with the Shop button. Nets unlock in order, and once you own one you can switch back to any earlier net for free.</p>
   <div class="facts" id="netfacts"></div>
+  <div class="netrow" id="netrow"></div>
   <div class="scroll"><table class="stack" id="nettable"></table></div>
   <h2>What the stats mean</h2>
   <ul>
@@ -405,8 +412,9 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
 .check{display:grid;gap:8px}
 .check label{display:flex;align-items:center;gap:12px;background:var(--paper);border:2px solid var(--line);border-radius:14px;padding:8px 14px;min-height:56px;cursor:pointer;font-weight:700}
 .check input{width:24px;height:24px;accent-color:var(--leaf2);flex:none}
-.check svg{width:42px;height:42px;flex:none}
-.check .pill{margin-left:auto}
+.check svg,.check .bugimg{width:42px;height:42px;flex:none}
+.check .pill{margin-left:auto;flex:none}
+@media(max-width:480px){.check label{gap:8px;padding:8px 10px}.check .pill{font-size:12px;padding:2px 8px}.check svg,.check .bugimg{width:36px;height:36px}}
 .prog{height:22px;background:var(--soft);border-radius:999px;overflow:hidden;margin:10px 0 18px}
 .prog div{height:100%;background:var(--sun);transition:width .3s}
 .btn{font:700 15px Nunito,sans-serif;border:2px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:8px 16px;min-height:44px;cursor:pointer}
@@ -509,6 +517,7 @@ Peaks:{n:'Snowy Peaks',x:0,z:-350,price:6000,col:'#dfeefc',dir:'Through the nort
 Volcano:{n:'Ember Volcano',x:350,z:0,price:15000,col:'#5a4440',dir:'Through the east gate',d:'Dark basalt ground, burnt trees and glowing embers around a smoking volcano with a lava crater. Walking bugs can’t cross lava, but the glowing flyers float right over it.'},
 Grotto:{n:'Crystal Grotto',x:0,z:350,price:40000,col:'#8a5fd0',dir:'Through the south gate',d:'Stone ground and tall rock pillars lit by glowing purple, blue and pink crystals and luminous mushrooms. The most expensive area, and home of the only Mythic bug.'}};
 const AO=['Meadow','Forest','Pond','Dunes','Jungle','Peaks','Volcano','Grotto'];
+const netPic=n=>'bugs/net-'+n[0].split(' ')[0].toLowerCase()+'.webp';
 const NETS=[['Twig Net',0,9,0,2,'#a0784b'],['Sturdy Net',300,11,.08,1.8,'#5faf50'],['Swift Net',1125,13,.15,1.6,'#50a0ff'],['Golden Net',3750,15,.25,1.4,'#ffc82d'],['Cosmic Net',12000,18,.35,1.25,'#be64ff'],['Frostbite Net',30000,20,.42,1.15,'#96dcff'],['Inferno Net',75000,22,.5,1.05,'#ff6e1e'],['Crystal Net',180000,25,.58,.95,'#c878ff'],['Celestial Net',450000,28,.65,.85,'#ff78aa']];
 const M=[{n:'Big',c:.1,m:1.5,col:'#78dc78',d:'60% bigger than normal.'},{n:'Shiny',c:.05,m:2,col:'#cfe3ff',d:'Covered in white sparkles.'},{n:'Golden',c:.025,m:3,col:'#ffcd32',d:'Made of shining gold.'},{n:'Shadow',c:.03,m:4,night:1,col:'#965ae6',d:'Pitch black with glowing purple eyes. Night only.'},{n:'Glitched',c:.01,m:5,col:'#00e08c',d:'Flickers between random neon colours.'},{n:'Rainbow',c:.004,m:10,col:'#ff78c8',d:'Cycles through every colour of the rainbow.'},{n:'Cosmic',c:.001,m:25,col:'#6e8cff',d:'A glowing piece of outer space, trailing stars.'}];
 const B=[
@@ -558,48 +567,11 @@ const fmt=n=>Math.round(n).toLocaleString('en-US');
 const timeName=t=>t==='any'?'Any time':t==='day'?'Daytime only':'Night only';
 const kindName={crawler:'Crawler',hopper:'Hopper',flyer:'Flyer'};
 const RO=Object.keys(R);
-let gid=0;
 
-/* draws a bug from above; `mut` recolours it for a mutation */
+/* picture of the bug's in-game 3D model; `mut` shows the ladybug with that mutation */
 function bugSvg(b,mut){
-  const g='g'+(gid++),o=[],L='#191919';
-  let x=Object.assign({},b.x),body=b.body,acc=b.acc;
-  if(mut==='Golden'){body='#ffc328';acc='#e0a21c';x.wc='#ffe178';x.shine=1;x.rainbow=0}
-  if(mut==='Shadow'){body='#16121f';acc='#221a30';x.wc='#2a2238';x.eye='#c06eff';x.rainbow=0;x.glow=0;x.spots=0}
-  if(mut==='Glitched'){body='#00ff8c';acc='#ff00c8';x.wc='#00d2ff';x.rainbow=0}
-  if(mut==='Cosmic'){body='#141946';acc='#1e2564';x.wc='#5a78ff';x.stars=1;x.rainbow=0}
-  if(mut==='Shiny')x.sparkle=1;
-  const rbFill=mut==='Rainbow';
-  o.push(`<defs><radialGradient id="${g}h"><stop offset="0" stop-color="${x.glow||'#fff'}" stop-opacity=".9"/><stop offset="1" stop-color="${x.glow||'#fff'}" stop-opacity="0"/></radialGradient><linearGradient id="${g}r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a7a"/><stop offset=".25" stop-color="#ffb43c"/><stop offset=".5" stop-color="#ffe84a"/><stop offset=".75" stop-color="#5fd38c"/><stop offset="1" stop-color="#6aa8ff"/></linearGradient><linearGradient id="${g}s" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>`);
-  if(rbFill){body=`url(#${g}r)`;acc=`url(#${g}r)`;x.wc=`url(#${g}r)`}
-  if(x.glow)o.push(`<circle cx="50" cy="74" r="30" fill="url(#${g}h)"/>`);
-  if(mut==='Cosmic')o.push(`<circle cx="50" cy="55" r="46" fill="#6e8cff" opacity=".18"/>`);
-  if(mut==='Shadow')o.push(`<circle cx="50" cy="55" r="44" fill="#965ae6" opacity=".14"/>`);
-  const wc=x.rainbow?`url(#${g}r)`:x.wc,wo=x.wo?` fill-opacity="${x.wo}"`:'';
-  const mirror=s=>s+`<g transform="translate(100 0) scale(-1 1)">${s}</g>`;
-  if(x.wings==='fly'){o.push(mirror(`<ellipse cx="30" cy="42" rx="24" ry="17" transform="rotate(-25 30 42)" fill="${wc}"${wo} stroke="${L}" stroke-width="2.5"/><ellipse cx="34" cy="66" rx="17" ry="14" transform="rotate(20 34 66)" fill="${wc}"${wo} stroke="${L}" stroke-width="2.5"/><circle cx="20" cy="36" r="3" fill="#fff" opacity=".8"/>`+(x.tails?`<path d="M38 76 Q34 92 40 96" stroke="${wc}" stroke-width="5" fill="none" stroke-linecap="round"/>`:'')))}
-  if(x.wings==='dragon')o.push(mirror(`<ellipse cx="25" cy="45" rx="23" ry="5.5" fill="${wc}" fill-opacity=".75" stroke="${L}" stroke-width="1.5"/><ellipse cx="27" cy="56" rx="21" ry="5.5" fill="${wc}" fill-opacity=".75" stroke="${L}" stroke-width="1.5"/>`));
-  if(b.kind!=='flyer'){const lg=[40,55,68].map(y=>`<path d="M${50-(x.thin?8:22)} ${y} l-10 ${y<50?-6:6}" stroke="${L}" stroke-width="3" stroke-linecap="round" fill="none"/>`).join('');o.push(mirror(lg))}
-  if(x.big)o.push(mirror(`<path d="M${x.thin?44:34} 66 L18 58 L14 86" stroke="${acc}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`));
-  if(x.mantis)o.push(mirror(`<path d="M46 34 L30 28 L36 16" stroke="${acc}" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`));
-  const rx=x.thin?7:x.ant?11:20,ry=x.thin?28:24,cy=x.thin?60:58;
-  if(x.ant)o.push(`<ellipse cx="50" cy="72" rx="15" ry="17" fill="${body}" stroke="${L}" stroke-width="2.5"/><ellipse cx="50" cy="48" rx="8" ry="10" fill="${acc}" stroke="${L}" stroke-width="2.5"/>`);
-  else o.push(`<ellipse cx="50" cy="${cy}" rx="${rx}" ry="${ry}" fill="${body}" stroke="${L}" stroke-width="2.5"/>`);
-  if(x.glow)o.push(`<ellipse cx="50" cy="74" rx="11" ry="10" fill="${x.glow}"/>`);
-  if(x.stripes)[50,62,73].forEach(y=>o.push(`<rect x="${50-rx+3}" y="${y}" width="${2*rx-6}" height="5" rx="2.5" fill="${acc}"/>`));
-  if(b.kind==='crawler'&&!x.ant&&!x.thin)o.push(`<path d="M50 ${cy-ry+3}V${cy+ry-2}" stroke="${L}" stroke-opacity=".6" stroke-width="2"/>`);
-  if(x.spots)[[42,52],[58,52],[41,66],[59,66],[50,76]].forEach(([a,c])=>o.push(`<circle cx="${a}" cy="${c}" r="4.2" fill="${acc}"/>`));
-  if(x.shine)o.push(`<ellipse cx="44" cy="${cy-6}" rx="${rx*.55}" ry="${ry*.55}" fill="url(#${g}s)"/>`);
-  if(x.mand)o.push(mirror(`<path d="M46 26 Q34 16 40 6" stroke="${acc}" stroke-width="5" stroke-linecap="round" fill="none"/>`));
-  const hy=x.thin?30:x.ant?31:33,hr=x.thin?8:x.ant?9:11;
-  o.push(mirror(`<path d="M47 ${hy-hr+2} Q40 ${hy-hr-10} 32 ${hy-hr-12}" stroke="${L}" stroke-width="2.2" stroke-linecap="round" fill="none"/>`));
-  o.push(`<circle cx="50" cy="${hy}" r="${hr}" fill="${acc}" stroke="${L}" stroke-width="2.5"/>`);
-  o.push(mirror(`<circle cx="${50-hr*.5}" cy="${hy-hr*.25}" r="${hr*.32}" fill="${x.eye||'#fff'}"/><circle cx="${50-hr*.5}" cy="${hy-hr*.25}" r="${hr*.15}" fill="${L}"/>`));
-  if(x.wings==='small')o.push(mirror(`<ellipse cx="33" cy="58" rx="17" ry="8" transform="rotate(35 33 58)" fill="${wc}" fill-opacity=".7" stroke="${L}" stroke-width="1.5"/>`));
-  if(x.stars)[[22,20],[80,28],[14,70],[86,78],[60,92],[34,90]].forEach(([a,c])=>o.push(`<circle cx="${a}" cy="${c}" r="2" fill="#dfe6ff"/>`));
-  if(x.sparkle)[[18,22],[82,30],[84,80],[16,76]].forEach(([a,c])=>o.push(`<path d="M${a} ${c-7}L${a+2} ${c-2}L${a+7} ${c}L${a+2} ${c+2}L${a} ${c+7}L${a-2} ${c+2}L${a-7} ${c}L${a-2} ${c-2}Z" fill="#fff" stroke="#9fb8d8" stroke-width="1"/>`));
-  const sc=mut==='Big'?'':' transform="translate(9 9) scale(.82)"';
-  return `<svg viewBox="0 0 100 100" aria-hidden="true"><g${sc}>${o.join('')}</g></svg>`;
+  const f=mut?'ladybug-'+mut.toLowerCase():b.id;
+  return `<img class="bugimg" src="bugs/${f}.webp" alt="" loading="lazy" decoding="async">`;
 }
 
 /* odds */
@@ -713,13 +685,14 @@ $('titlelist').innerHTML=T.map((t,i)=>{const top=i===T.length-1;const style=top?
 /* nets */
 const total=NETS.reduce((s,n)=>s+n[1],0);
 facts('netfacts',[[NETS.length,'nets to collect'],[fmt(total),'coins to buy them all'],[NETS.at(-1)[2],'studs of reach on the '+NETS.at(-1)[0]],['+'+pct(NETS.at(-1)[3]),'catch bonus on the '+NETS.at(-1)[0]]]);
+$('netrow').innerHTML=NETS.map(n=>`<figure style="--nc:${n[5]}"><img src="${netPic(n)}" alt="${n[0]}" loading="lazy"><figcaption>${n[0]}</figcaption></figure>`).join('');
 $('nettable').innerHTML=`<thead><tr><th>Net</th><th>Price</th><th>Reach</th><th>Catch bonus</th><th>Swing time</th></tr></thead><tbody>`+
- NETS.map(n=>`<tr><td><span style="display:inline-block;width:14px;height:14px;border-radius:50%;background:${n[5]};margin-right:8px;vertical-align:-2px"></span><b>${n[0]}</b></td><td>${n[1]?fmt(n[1])+' coins':'Free (starter)'}</td><td>${n[2]} studs</td><td>+${pct(n[3])}</td><td>${n[4]} s</td></tr>`).join('')+'</tbody>';
+ NETS.map(n=>`<tr><td><img class="netimg" src="${netPic(n)}" alt="" loading="lazy"><b>${n[0]}</b></td><td>${n[1]?fmt(n[1])+' coins':'Free (starter)'}</td><td>${n[2]} studs</td><td>+${pct(n[3])}</td><td>${n[4]} s</td></tr>`).join('')+'</tbody>';
 $('chancetable').innerHTML=`<thead><tr><th>Bug</th>${NETS.map(n=>`<th>${n[0].replace(' Net','')}</th>`).join('')}</tr></thead><tbody>`+
  B.map(b=>`<tr><td><a href="#${b.id}">${b.name}</a></td>${NETS.map(n=>`<td>${pct(Math.min(.98,Math.max(.05,b.catch+n[3])))}</td>`).join('')}</tr>`).join('')+'</tbody>';
 
 /* day/night */
-const mini=b=>`<a href="#${b.id}" style="display:flex;align-items:center;gap:10px;padding:4px 0;text-decoration:none;color:inherit;font-weight:700"><span style="width:40px;height:40px;flex:none;display:block">${bugSvg(b)}</span>${b.name}<span class="pill" style="--rc:${R[b.rar].c};margin-left:auto">${b.rar}</span></a>`;
+const mini=b=>`<a href="#${b.id}" style="display:flex;align-items:center;gap:10px;padding:4px 0;text-decoration:none;color:inherit;font-weight:700"><span style="width:44px;height:44px;flex:none;display:block">${bugSvg(b)}</span>${b.name}<span class="pill" style="--rc:${R[b.rar].c};margin-left:auto">${b.rar}</span></a>`;
 $('dayonly').innerHTML=B.filter(b=>b.time==='day').map(mini).join('');
 $('nightonly').innerHTML=B.filter(b=>b.time==='night').map(mini).join('')+'<p class="note">Shadow mutations also only appear at night.</p>';
 
