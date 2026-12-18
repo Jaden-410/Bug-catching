@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bug Catching Wiki</title>
-<meta name="claude:search" content="A fan-style wiki website for the Roblox game Bug Catching, with its own logo. Readers browse pages on every bug species, mutations, the nets, the eight areas of the map, overhead player titles, music and sounds, the staff list, 12-hour leaderboards, the day and night cycle and catching mechanics, search for bugs and tick off a personal checklist. It looks like a sunny illustrated garden with leaf-green bands, sunflower yellow and ladybug red, similar to a Fandom game wiki.">
+<meta name="claude:search" content="A fan-style wiki website for the Roblox game Bug Catching, with its own logo. Readers browse pages on every bug species, mutations, the nets and net skins, the eight areas of the map, quest givers and bounties, the bag and selling, overhead player titles, music and sounds, the staff list, 12-hour leaderboards, the day and night cycle and catching mechanics, search for bugs and tick off a personal checklist. It looks like a sunny illustrated garden with leaf-green bands, sunflower yellow and ladybug red, similar to a Fandom game wiki.">
 <link rel="icon" type="image/png" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
@@ -83,6 +83,8 @@ section[data-page]{display:none}section[data-page].show{display:block}
 <aside id="nav" aria-label="Wiki pages">
   <a href="#home" title="Home" style="--ic:#2f8a4c"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7"/><path d="M6 10v9h12v-9"/><path d="M10 19v-5h4v5"/></svg><span>Home</span></a>
   <a href="#how-to-play" title="How to play" style="--ic:#e0752b"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="10" rx="5"/><path d="M8 11v4M6 13h4"/><circle cx="15.5" cy="12" r=".6" fill="currentColor"/><circle cx="17.5" cy="14" r=".6" fill="currentColor"/></svg><span>How to play</span></a>
+  <a href="#quests" title="Quests" style="--ic:#b5482a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M12 8v3.6"/><circle cx="12" cy="14.2" r=".7" fill="currentColor"/></svg><span>Quests</span></a>
+  <a href="#bag" title="Bag &amp; selling" style="--ic:#2f8f86"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 7V5.5a3.5 3.5 0 0 1 7 0V7"/><rect x="4.5" y="7" width="15" height="14" rx="4"/><path d="M9 13h6v4H9z"/></svg><span>Bag &amp; selling</span></a>
   <a href="#bugs" title="All bugs" style="--ic:#d72323"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="14" rx="5" ry="6"/><path d="M12 8v12"/><path d="M9 8a3 3 0 0 1 6 0"/><path d="M10 6 8 3M14 6l2-3M7 12H4M17 12h3M7 16l-3 1M17 16l3 1"/></svg><span>All bugs</span></a>
   <a href="#mutations" title="Mutations" style="--ic:#8a4fd8"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.6L12 15l-1.8-4.4L5.5 9l4.7-1.4z"/><path d="M18 15l.8 2 2 .8-2 .7L18 21l-.8-2.5-2-.7 2-.8z"/></svg><span>Mutations</span></a>
   <a href="#titles" title="Titles" style="--ic:#d9a011"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M9 13.5 7.5 21l4.5-2.5 4.5 2.5-1.5-7.5"/><path d="M12 6.5l.8 1.6 1.7.2-1.3 1.2.3 1.7-1.5-.8-1.5.8.3-1.7-1.3-1.2 1.7-.2z"/></svg><span>Titles</span></a>
@@ -124,6 +126,10 @@ footer .cta{margin:0 0 0 auto}
 footer .cbtn{min-height:44px;font-size:16px;padding:6px 16px 6px 12px;box-shadow:0 3px 0 #2b1a3f}
 footer .cbtn svg{width:20px;height:20px}
 .note{font-size:14px;color:var(--mute)}
+.news{display:flex;gap:14px;align-items:flex-start;margin:18px 0 0;padding:14px 18px;border-radius:18px;background:var(--paper);border:3px solid var(--sun);color:var(--ink);text-decoration:none}
+.news:hover{border-color:var(--leaf2)}
+@media(max-width:600px){.news{flex-direction:column;gap:8px}}
+.newsbadge{flex:none;background:var(--red);color:#fff;font:700 14px Fredoka,sans-serif;border-radius:999px;padding:3px 12px;margin-top:2px}
 </style>
 <section data-page="home" class="show">
   <div class="hero">
@@ -152,15 +158,18 @@ footer .cbtn svg{width:20px;height:20px}
     <a class="cbtn disc" href="https://discord.gg/8xUMw8Vu4z" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="9" cy="11" r="1.4" fill="currentColor"/><circle cx="15" cy="11" r="1.4" fill="currentColor"/></svg><span>Join our Discord</span></a>
   </div>
   <h1 style="margin-top:22px">Welcome to the Bug Catching Wiki</h1>
-  <p class="lead"><b>Bug Catching</b> is a Roblox game where you explore a sunny world with a bug net and catch the bugs that crawl, hop and fly around you. Each catch earns coins, and rare mutated bugs are worth up to 25 times more. Spend your coins on better nets, unlock new areas and fill your Bug Journal with every species.</p>
+  <p class="lead"><b>Bug Catching</b> is a Roblox game where you explore a sunny world with a bug net and catch the bugs that crawl, hop and fly around you. Your catches go into your bag, and you sell them at the shop for coins. Rare mutated bugs are worth up to 25 times more. Help the quest givers, upgrade your net, open four big areas one after another and fill your Bug Journal with every species.</p>
+  <a class="news" href="#quests"><span class="newsbadge">New</span><span><b>The Quests update is here!</b> Bags and selling, five quest givers with bounties, much bigger outer areas, net upgrades that need bugs, Gold, Silver and Bronze net skins and an all-time leaderboard. Everyone starts fresh.</span></a>
   <div class="facts" id="homefacts"></div>
   <h2>Start here</h2>
   <div class="cols">
-    <a class="card" href="#how-to-play"><h3>How to play</h3>Controls, your first catch and how to earn coins.</a>
-    <a class="card" href="#bugs"><h3>All bugs</h3>Every species with where to find it, its value and how hard it is to catch.</a>
-    <a class="card" href="#areas"><h3>Areas</h3>Sunny Meadow, Whispering Woods, Lily Pond and Sandy Dunes.</a>
-    <a class="card" href="#nets"><h3>Nets &amp; shop</h3>All nine nets, their stats and what they cost.</a>
-    <a class="card" href="#leaderboards"><h3>Leaderboards</h3>Top 3 every 12 hours win up to 50,000 coins.</a>
+    <a class="card" href="#how-to-play"><h3>How to play</h3>Controls, the tutorial, your first catch and how to earn coins.</a>
+    <a class="card" href="#quests"><h3>Quests</h3>Ranger Rosa and the four camp quest givers, their quests and their bounties.</a>
+    <a class="card" href="#bag"><h3>Bag &amp; selling</h3>Your 100-slot bag, favourites, sorting and the Sell crate.</a>
+    <a class="card" href="#bugs"><h3>All bugs</h3>Every species with where to find it, what it sells for and how hard it is to catch.</a>
+    <a class="card" href="#areas"><h3>Areas</h3>Four free areas, then the Jungle, Peaks, Volcano and Grotto, opened in order.</a>
+    <a class="card" href="#nets"><h3>Nets &amp; shop</h3>All nine nets, the coins and bugs each upgrade needs, and net skins.</a>
+    <a class="card" href="#leaderboards"><h3>Leaderboards</h3>Win a Gold, Silver or Bronze net skin every 12 hours, or climb the all-time board.</a>
     <a class="card" href="#titles"><h3>Titles</h3>Ten overhead titles from Fresh Sprout to Legendary Lepidopterist.</a>
     <a class="card" href="#mutations"><h3>Mutations</h3>Big, Shiny, Golden, Shadow, Glitched, Rainbow and Cosmic bugs, and what they pay.</a>
   </div>
@@ -176,14 +185,15 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
 </style>
 <section data-page="how-to-play">
   <h1>How to play</h1>
-  <p class="lead">You spawn in the plaza in the middle of the map holding a Twig Net. Head down any path, find a bug, get close and swing.</p>
+  <p class="lead">You spawn in the plaza in the middle of the map holding a Twig Net. New players get a short tutorial from Ranger Rosa, who stands in the plaza near the big sign.</p>
   <ol class="steps">
+    <li><b>Talk to Ranger Rosa.</b> Walk up to 🧢 Ranger Rosa and press <kbd>E</kbd> (or tap <b>Talk</b>). A bouncing arrow shows you where to go, and the goal box under your coins always tells you what to do next.</li>
     <li><b>Hold your net.</b> Press <kbd>1</kbd> on a computer, or tap the net in your hotbar on a phone or tablet.</li>
     <li><b>Find a bug.</b> Each bug has a floating name tag in its rarity colour. You can see tags from up to 45 studs away, even through trees. Tags get smaller the further away a bug is.</li>
     <li><b>Get in reach.</b> When a bug is close enough, a “in reach! Swing!” hint appears at the bottom of your screen.</li>
-    <li><b>Swing.</b> Click or tap. If the catch works, the bug disappears in a puff of sparkles and you earn coins. If it fails, the bug slips away and runs. Your net then needs a moment to recharge (2 seconds on the Twig Net), plus 2 more seconds after a successful catch. A “⏳ Net ready in…” countdown shows at the bottom of the screen while you wait.</li>
-    <li><b>Spend your coins.</b> Visit the Net Shop to buy a better net or unlock a new area, then check your Bug Journal to see what's still missing.</li>
-    <li><b>Explore further.</b> Four gated areas sit beyond the fence: Tangled Jungle, Snowy Peaks, Ember Volcano and Crystal Grotto. Unlock them at their gates or in the shop's Areas section.</li>
+    <li><b>Swing.</b> Click or tap. If the catch works, the bug disappears in a puff of sparkles and goes into your <a href="#bag">bag</a>, and a message shows what it's worth. If it fails, the bug slips away and runs. Your net then needs a moment to recharge (2 seconds on the Twig Net), plus 2 more seconds after a successful catch. A “⏳ Net ready in…” countdown shows at the bottom of the screen while you wait.</li>
+    <li><b>Sell your bugs.</b> Walk to the 💰 <b>Sell crate</b> beside the Net Shop and press <kbd>E</kbd> to open your bag, then sell. Go back to Rosa to finish the tutorial: you get 100 coins and her first <a href="#quests">quest</a>.</li>
+    <li><b>Upgrade and explore.</b> Use coins and bugs to <a href="#nets">upgrade your net</a>, finish quests and open the four big areas in order: Tangled Jungle, Snowy Peaks, Ember Volcano and Crystal Grotto.</li>
   </ol>
   <h2>Controls</h2>
   <div class="scroll"><table class="stack">
@@ -192,7 +202,10 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
       <tr><td>Hold or put away net</td><td><kbd>1</kbd></td><td>Tap the net in the hotbar</td></tr>
       <tr><td>Swing net</td><td>Left click</td><td>Tap the screen</td></tr>
       <tr><td>Open Bug Journal</td><td><kbd>J</kbd> or Journal button</td><td>Journal button</td></tr>
+      <tr><td>Open your bag</td><td><kbd>I</kbd>, <kbd>G</kbd> or Bag button</td><td>Bag button</td></tr>
       <tr><td>Open Net Shop</td><td><kbd>B</kbd> or Shop button</td><td>Shop button</td></tr>
+      <tr><td>Talk to a quest giver</td><td><kbd>E</kbd></td><td>Tap <b>Talk</b></td></tr>
+      <tr><td>Sell bugs</td><td><kbd>E</kbd> at the Sell crate</td><td>Tap the Sell crate's prompt</td></tr>
       <tr><td>Use a stand in the plaza</td><td><kbd>E</kbd></td><td>Tap the prompt</td></tr>
       <tr><td>Unlock a gate</td><td>Hold <kbd>E</kbd> at the gate</td><td>Hold the prompt</td></tr>
       <tr><td>Music and nature sounds on or off</td><td><kbd>M</kbd> or Music button</td><td>Music button</td></tr>
@@ -200,10 +213,11 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
   </table></div>
   <h2>Your screen</h2>
   <ul>
-    <li><b>Top left:</b> your coins, how many species you've found, your <a href="#titles">title</a> and the time of day.</li>
-    <li><b>Left side:</b> the Journal, Shop and Music buttons.</li>
+    <li><b>Top left:</b> your coins, how many species you've found, how full your bag is, your <a href="#titles">title</a> and the time of day. Below it, the goal box shows your next step: a tutorial step, a quest or the next area to open.</li>
+    <li><b>Left side:</b> the Journal, Bag, Shop and Music buttons.</li>
     <li><b>Top middle:</b> catch messages, with server announcements just below.</li>
     <li><b>Bottom middle:</b> the “in reach” hint and the net countdown.</li>
+    <li><b>Over quest givers:</b> ❗ means they have something for you, ❓ means you have every bug they asked for.</li>
   </ul>
   <p>Everything shrinks to fit smaller screens, so it stays out of the way on phones.</p>
   <h2>Music and sounds</h2>
@@ -214,19 +228,107 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <li>Turn the music and nature sounds off with the <b>🎵 Music</b> button or <kbd>M</kbd>. Sound effects stay on.</li>
   </ul>
   <h2>The spawn plaza</h2>
-  <p>The round cobblestone plaza in the centre has a big <b>Bug Catching</b> sign to the north. The <b>Net Shop</b> stand (orange and white awning) is on the east side and the green <b>Bug Journal</b> board is on the west side. The two <a href="#leaderboards">leaderboards</a> stand on the south side. Eight wooden <b>arrow signposts</b> point down eight dirt paths: four diagonal paths to the free areas and four straight paths (north, south, east and west) to the gates of the locked areas. Locked areas show their price on the sign. Lamp posts line every path and light up at night.</p>
+  <p>The round cobblestone plaza in the centre has a big <b>Bug Catching</b> sign to the north. The <b>Net Shop</b> stand (orange and white awning) is on the east side, with the 💰 <b>Sell crate</b> right beside it, and the green <b>Bug Journal</b> board is on the west side. 🧢 <b>Ranger Rosa</b> stands near the big sign. The three <a href="#leaderboards">leaderboards</a> stand on the south and south-west side. Eight wooden <b>arrow signposts</b> point down eight dirt paths: four diagonal paths to the free areas and four straight paths (north, south, east and west) to the gates of the locked areas. The signs for locked areas show what you need: a quest and coins. Lamp posts line every path and light up at night.</p>
   <h2>Earning coins</h2>
   <ul>
-    <li>Every bug has a coin value, from 4 coins for an Ant up to 20,000 for the Celestial Beetle.</li>
-    <li>A <a href="#mutations">mutated</a> bug multiplies its value, from ×1.5 for Big up to ×25 for Cosmic.</li>
-    <li>The <b>first time</b> you catch a species you earn <b>double</b> coins and it's marked NEW! in your Journal. This stacks with mutations.</li>
+    <li>Bugs don't pay when you catch them. They go into your <a href="#bag">bag</a>, and you <b>sell</b> them at the 💰 Sell crate by the shop.</li>
+    <li>Every bug has a value, from 4 coins for an Ant up to 20,000 for the Celestial Beetle. A <a href="#mutations">mutated</a> bug sells for more, from ×1.5 for Big up to ×25 for Cosmic.</li>
+    <li>The <b>first time</b> you catch a species you get a <b>discovery bonus</b> equal to its value straight away, and it's marked NEW! in your Journal.</li>
+    <li><a href="#quests">Quest givers</a> pay 400 to 100,000 coins for their main quests, and their bounties pay 2.5 times what the bugs would sell for.</li>
     <li>The more bugs you catch, the higher your <a href="#titles">title</a> above your head, from Fresh Sprout up to Legendary Lepidopterist.</li>
-    <li>Finish in the top 3 on a <a href="#leaderboards">leaderboard</a> to win up to 50,000 coins every 12 hours.</li>
+    <li>Finish in the top 3 on a 12-hour <a href="#leaderboards">leaderboard</a> to win a Gold, Silver or Bronze net skin.</li>
     <li>Catch all <span class="nbugs">39</span> species to finish the Bug Journal for a one-time <b>5,000 coin</b> bonus. The whole server is told when you do it.</li>
     <li>The Bug Journal shows a 3D model of every bug you've caught. Bugs you haven't caught yet are dark silhouettes with a hint about where to find them.</li>
   </ul>
   <h2>Saving</h2>
-  <p>Your coins, nets, unlocked areas, mutations, Journal and leaderboard scores are saved automatically every 2 minutes and when you leave.</p>
+  <p>Your coins, bag, favourites, nets, net skins, quests, bounties, unlocked areas, mutations, Journal and leaderboard scores are saved automatically every 2 minutes and when you leave.</p>
+  <p class="note">The Quests update started everyone fresh, so progress from before it doesn't carry over.</p>
+</section>
+
+<style>
+.qgrid{display:grid;gap:16px}
+.qcard{background:var(--paper);border:3px solid var(--qc);border-radius:20px;overflow:hidden}
+.qhead{display:flex;gap:14px;align-items:center;background:var(--qc);color:#fff;padding:12px 16px}
+.qicon{font-size:30px;line-height:1;width:54px;height:54px;display:grid;place-items:center;background:#fff;border-radius:50%;flex:none}
+.qhead b{font:600 22px Fredoka,sans-serif;display:block;line-height:1.15}
+.qhead small{font-weight:700;opacity:.92}
+.qbody{padding:14px 18px 16px}
+.qbody h3{margin:0 0 4px}
+.say{font-style:italic;color:var(--mute);margin:0 0 6px}
+.needs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 12px;padding:0;list-style:none}
+.needs a{display:flex;align-items:center;gap:6px;background:var(--soft);border:2px solid var(--rc);border-radius:14px;padding:3px 12px 3px 4px;text-decoration:none;color:var(--ink);font-weight:700;min-height:44px}
+.needs .bugimg{width:38px;height:38px}
+.needs .x{font:700 17px Fredoka,sans-serif}
+.reward{display:flex;flex-wrap:wrap;gap:6px 18px;font-weight:800}
+.more{margin:14px 0}
+.more summary{cursor:pointer;font-weight:800;color:var(--leaf2);min-height:44px;display:flex;align-items:center}
+</style>
+<section data-page="quests">
+  <h1>Quests</h1>
+  <p class="lead">Five quest givers help you through the game. Each one has a main quest: bring them certain bugs from your bag. Finishing it pays coins and lets you unlock the next area. After that, they give you bounties forever.</p>
+  <h2>The tutorial</h2>
+  <p>Brand-new players start with four quick steps. A bouncing ⬇️ arrow floats over where you need to go next.</p>
+  <ol class="steps">
+    <li>Talk to 🧢 <b>Ranger Rosa</b> in the plaza.</li>
+    <li>Catch <b>3 bugs</b> with your net.</li>
+    <li>Sell your bugs at the 💰 <b>Sell crate</b> by the shop.</li>
+    <li>Go back to Ranger Rosa. You get <b>100 coins</b> and her first quest.</li>
+  </ol>
+  <h2>Quest givers</h2>
+  <p>The quests go in order. Each one lets you unlock the next area, and the next quest giver lives in that area's camp, just inside its gate.</p>
+  <div class="qgrid" id="qgrid"></div>
+  <h2>How quests work</h2>
+  <ul>
+    <li>Walk up to a quest giver and press <kbd>E</kbd> (or tap <b>Talk</b>) to see their quest. You have to stand close to them to hand bugs in.</li>
+    <li>Rosa's quest opens once you finish the tutorial. Kai, Mo, Ash and Cora give theirs once you've unlocked the area they live in.</li>
+    <li>❗ over a quest giver means they have something for you. ❓ means you have every bug they asked for.</li>
+    <li>Any mutation counts. Quests take your cheapest copies first, so your mutated bugs stay in your bag to sell.</li>
+    <li>Starred ⭐ bugs are never handed in. Take the star off a bug if you want to use it.</li>
+    <li>Nothing is taken until you have every bug on the list.</li>
+    <li>The whole server sees a message when you finish a quest.</li>
+  </ul>
+  <h2>Bounties</h2>
+  <ul>
+    <li>Once you've finished a quest giver's main quest, they offer a <b>bounty</b>: bring them a number of one bug from their area.</li>
+    <li>How many depends on the bug's rarity: <b>8</b> Common, <b>5</b> Uncommon, <b>3</b> Rare or <b>1</b> Epic. Legendary and Mythic bugs are never asked for.</li>
+    <li>A bounty pays <b>2.5 times</b> what the bugs would sell for, so it always beats selling them.</li>
+    <li>Hand one in and you get a new one straight away, never for the same bug twice in a row.</li>
+    <li>Rosa asks for bugs from the four starting areas. Each camp asks for bugs from its own area.</li>
+  </ul>
+  <details class="more"><summary>See every possible bounty</summary><div class="scroll"><table class="stack" id="bountytable"></table></div></details>
+</section>
+
+<section data-page="bag">
+  <h1>Bag &amp; selling</h1>
+  <p class="lead">Every bug you catch goes into your bag. Sell bugs at the shop for coins, keep the ones you need for quests and net upgrades, and star your favourites so they never get sold.</p>
+  <div class="facts" id="bagfacts"></div>
+  <h2>Your bag</h2>
+  <ul>
+    <li>Open it anywhere with the <b>🎒 Bag</b> button, or <kbd>I</kbd> or <kbd>G</kbd> on a computer.</li>
+    <li>Each bug shows its name, any mutation, its rarity colour and what it sells for.</li>
+    <li>Your bag count is in the top-left box and in every catch message, like “🎒 12/100”.</li>
+    <li><b>When your bag is full</b>, you can't catch anything else until you sell bugs or hand some in. The “in reach” hint changes to “🎒 Bag full!”.</li>
+  </ul>
+  <h2>Sorting</h2>
+  <p>Tap the <b>Sort</b> button to switch between <b>Rarity</b>, <b>Value</b>, <b>Newest</b> and <b>Name</b>. Your favourites always stay at the top.</p>
+  <h2>Favourites</h2>
+  <p>Tap the faded ⭐ in the corner of a bug to star it. Starred bugs are <b>never sold</b>, not even with Sell all, and never used for quests, bounties or net upgrades. Tap the star again to take it off.</p>
+  <h2>Selling</h2>
+  <p>You can only sell at the 💰 <b>Sell crate</b> beside the Net Shop in the plaza. Stand within 30 studs of it, or walk up and press <kbd>E</kbd> to open your bag. Away from the crate, the sell buttons are greyed out.</p>
+  <div class="cols">
+    <div class="card"><h3>Sell all</h3>Sells everything in your bag except your favourites.</div>
+    <div class="card"><h3>Sell a rarity</h3>One button for each rarity, from Common to Mythic.</div>
+    <div class="card"><h3>Sell selected</h3>Tap bugs to tick ✔ them, then sell just those.</div>
+  </div>
+  <p>Sell all and the rarity buttons ask you to tap twice, so you can't empty your bag by accident.</p>
+  <h2>What bugs sell for</h2>
+  <p>A bug sells for its value times its <a href="#mutations">mutation</a> multiplier. A Ladybug sells for 5 coins, a Golden Ladybug for 15 and a Cosmic Ladybug for 125. Every <a href="#bugs">bug's page</a> shows its price.</p>
+  <h2>Tips</h2>
+  <ul>
+    <li>Before you press Sell all, check what your next <a href="#quests">quest</a> and <a href="#nets">net upgrade</a> need.</li>
+    <li>A star protects a bug from selling, but it also keeps it out of quests. Take the star off when you're ready to hand it in.</li>
+    <li>If a quest giver's bounty wants a bug you have, hand it in instead of selling it. Bounties pay 2.5 times as much.</li>
+  </ul>
 </section>
 
 <style>
@@ -238,6 +340,11 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
 .bugcard:hover{transform:translateY(-2px)}
 .bugimg{object-fit:contain;max-width:100%}
 .netimg{height:46px;width:auto;vertical-align:middle;margin-right:10px}
+.need{display:inline-flex;align-items:center;gap:4px;margin:2px 10px 2px 0;white-space:nowrap;font-weight:700;text-decoration:none;color:var(--ink)}
+.need .bugimg{width:30px;height:30px}
+@media(min-width:601px){#nettable td:first-child,#nettable td:nth-child(4){white-space:nowrap}}
+.skin{border:3px solid var(--kc)}
+.sk{font-size:36px;line-height:1;display:block;margin-bottom:8px}
 .netrow{display:flex;gap:10px;margin:6px 0 20px;overflow-x:auto;padding-bottom:6px;-webkit-overflow-scrolling:touch}
 .netrow figure{margin:0;flex:none;background:var(--paper);border:3px solid var(--nc);border-radius:16px;padding:8px 6px 6px;text-align:center;width:86px}
 .netrow img{height:96px;width:auto;display:block;margin:0 auto}
@@ -278,7 +385,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
 </style>
 <section data-page="mutations">
   <h1>Mutations</h1>
-  <p class="lead">Any bug can spawn with a mutation. Mutated bugs look different, show the mutation in their name tag (for example “Golden Ladybug”) and pay a coin multiplier when you catch them.</p>
+  <p class="lead">Any bug can spawn with a mutation. Mutated bugs look different, show the mutation in their name tag (for example “Golden Ladybug”) and sell for more coins at the shop.</p>
   <div class="mutgrid" id="mutgrid"></div>
   <h2>Chance of each mutation</h2>
   <p>Every new bug rolls for a mutation, starting with the rarest one. The chances are the same for every species and every area.</p>
@@ -286,7 +393,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
   <div class="facts" id="mutfacts"></div>
   <h2>How mutations work</h2>
   <ul>
-    <li>The multiplier stacks with the first-catch bonus. Your first ever Cosmic Ladybug would pay 5 × 25 × 2 = 250 coins.</li>
+    <li>The multiplier sets what the bug sells for. A Cosmic Ladybug sells for 5 × 25 = 125 coins. The first-catch discovery bonus is always the bug's normal value.</li>
     <li><b>Shadow</b> bugs only spawn at night, and they wander off when the sun comes up.</li>
     <li><b>Big</b> bugs are 60% larger, which makes them easier to spot.</li>
     <li>Mutations don't change how hard a bug is to catch or how likely it is to run.</li>
@@ -319,15 +426,21 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <li>Your current title is also shown in the info box at the top left of your screen.</li>
     <li>Titles stay small and shrink with distance like the name below them, and you can see other players' titles from up to 60 studs away.</li>
     <li>The top title, Legendary Lepidopterist, has a gentle gold shimmer.</li>
+    <li>The top 10 players on the all-time <a href="#leaderboards">leaderboard</a> get an extra line above their title, from 🏆 All-Time #1 to #10.</li>
     <li>Titles are worked out from your saved total, so you keep yours between visits.</li>
   </ul>
 </section>
 
 <section data-page="areas">
   <h1>Areas</h1>
-  <p class="lead">The starting map is a fenced square about 500 studs across with the spawn plaza in the middle and four free areas. A gate in the middle of each fence leads to a locked area. Pay once to unlock it and it stays open forever. Bugs only appear in their own areas and stay inside them, even when they run away.</p>
+  <p class="lead">The starting map is a fenced square about 500 studs across, with the spawn plaza in the middle and four free areas. A gate in the middle of each fence leads to a much bigger locked area. The locked areas open in a set order, and each one needs a finished quest as well as coins. Once an area is open, it stays open forever. Bugs only appear in their own areas and stay inside them, even when they run away.</p>
+  <h2>Unlock order</h2>
+  <div class="scroll"><table class="stack" id="ordertable"></table></div>
+  <p>Unlock an area at its gate or in the shop's Areas section. If something is missing, the gate tells you what, for example “Unlock ❄️ Snowy Peaks first” or “Finish 🧭 Explorer Kai's quest”.</p>
   <h2>Around the map</h2>
   <ul>
+    <li>The four outer areas are each about 390 by 310 studs, more than three times the size of a starting area, so there's room for a whole server to spread out.</li>
+    <li>Each outer area has a camp just inside its gate, with a tent, a campfire and that area's <a href="#quests">quest giver</a>.</li>
     <li>The ground rolls with gentle hills, and the dirt paths follow it up and down.</li>
     <li>Snow-capped mountains and rocky peaks ring the whole map, with giant trees just outside every fence.</li>
     <li>Hedges, flower patches, grass, mushrooms, rocks and trees fill every area.</li>
@@ -335,17 +448,28 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <li>Invisible walls along the fences are far too tall to jump over, and anyone who falls off the map is put back at the spawn.</li>
   </ul>
   <div class="scroll" style="margin:16px 0">
-    <svg id="map" viewBox="0 0 500 500" style="width:min(100%,460px);display:block;border-radius:20px" role="img" aria-label="Map of the four areas around the spawn plaza"></svg>
+    <svg id="map" viewBox="0 0 500 500" style="width:min(100%,520px);display:block;border-radius:20px" role="img" aria-label="Map of the eight areas around the spawn plaza"></svg>
+    <p class="note" style="margin:6px 0 0">Yellow squares are gates, orange triangles are quest giver camps and the numbers show the unlock order.</p>
   </div>
   <div id="arealist"></div>
 </section>
 
 <section data-page="nets">
   <h1>Nets &amp; shop</h1>
-  <p class="lead">Buy nets at the Net Shop stand in the plaza or with the Shop button. Nets unlock in order, and once you own one you can switch back to any earlier net for free.</p>
+  <p class="lead">Upgrade your net at the Net Shop stand in the plaza or with the Shop button. Nets go up one step at a time, and each upgrade costs coins plus a few bugs from your bag. Your old net is traded in, so you always hold your best one.</p>
   <div class="facts" id="netfacts"></div>
   <div class="netrow" id="netrow"></div>
   <div class="scroll"><table class="stack" id="nettable"></table></div>
+  <h2>How upgrading works</h2>
+  <ul>
+    <li>The shop shows your next net with an <b>⬆️ Upgrade</b> button, how many of each bug you have and how many coins you still need.</li>
+    <li>The bugs are taken from your <a href="#bag">bag</a>, cheapest copies first, so mutated bugs are kept. Starred ⭐ bugs are never used.</li>
+    <li>Later nets need bugs from the outer areas, so you'll need to open those first. See <a href="#areas">Areas</a>.</li>
+    <li>Earlier nets show “Traded in”. Your skin stays on when you upgrade.</li>
+  </ul>
+  <h2>Net skins</h2>
+  <p>Skins change how your net looks, not how it works. They fit every net and you keep them forever. Win them on the 12-hour <a href="#leaderboards">leaderboards</a>, then put one on or take it off in the shop's Net skins section.</p>
+  <div class="cols" id="skins"></div>
   <h2>What the stats mean</h2>
   <ul>
     <li><b>Reach</b> is how far away (in studs) a bug can be when you swing. The game picks the closest bug in reach.</li>
@@ -379,8 +503,9 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
   <p class="lead">The numbers behind every swing, spawn and escape, taken from the game's settings.</p>
   <h2>Spawning</h2>
   <ul>
-    <li>Up to <b>140 bugs</b> live in the world at once, about 17 per area. 45 appear when a server starts, then one more every <b>1.5 seconds</b> until the limit, so a full map takes a little over 2 minutes to fill up.</li>
-    <li>Each new bug first picks one of the 8 areas at random (locked areas too), then rolls a rarity, then picks a species of that rarity that lives there and can appear at the current time of day.</li>
+    <li>Up to <b>220 bugs</b> live in the world at once. 70 appear when a server starts, then one more every <b>1.5 seconds</b> until the limit, so a full map takes a little under 4 minutes to fill up.</li>
+    <li>Each new bug first picks an area. Bigger areas get more bugs, so the four outer areas get most of them. An outer area only gets its full share when everyone in the server can enter it. If nobody can, it gets about 8% of its share.</li>
+    <li>Then the bug rolls a rarity and picks a species of that rarity that lives there and can appear at the current time of day.</li>
     <li>Each area can have only <b>one Legendary</b> and <b>one Mythic</b> bug at a time. When one appears, everyone sees a message saying which area it's in.</li>
     <li>Finally the bug rolls for a <a href="#mutations">mutation</a>.</li>
     <li>Bugs leave after <b>1½ to 3⅓ minutes</b>, but never while a player is within 40 studs.</li>
@@ -393,6 +518,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <li>Your swing targets the closest living bug within your net's reach, in any direction. Bugs in areas you haven't unlocked are skipped.</li>
     <li>Catch chance = bug's base chance + net bonus, between 5% and 98%.</li>
     <li>A miss scares the bug, and it runs 18–28 studs away from you.</li>
+    <li>If your <a href="#bag">bag</a> is full (100 bugs), you can't catch anything until you sell or hand in some bugs.</li>
     <li>Every swing starts your net's cooldown (2 seconds on the Twig Net, down to 0.85 on the Celestial Net). A successful catch adds 2 more seconds, so you can't chain catches instantly.</li>
   </ul>
   <h2>Running away</h2>
@@ -450,25 +576,28 @@ a.staff:hover{transform:translateY(-2px)}
 </style>
 <section data-page="leaderboards">
   <h1>Leaderboards</h1>
-  <p class="lead">Two leaderboards stand on the south side of the spawn plaza, either side of the path to the Crystal Grotto gate. They show the top 10 players from every server and reset every 12 hours. When a board resets, its top 3 players win coins.</p>
+  <p class="lead">Three leaderboards stand on the south side of the spawn plaza, showing the top 10 players from every server. Two of them reset every 12 hours and give net skins to their top 3. The all-time board never resets.</p>
   <div class="lbcards">
-    <div class="lbc" style="background:#46963f"><h3>Most Bugs Caught</h3>Every bug you catch in the 12 hours counts as one, repeats included.</div>
-    <div class="lbc" style="background:#d9822a"><h3>Most Coins Earned</h3>All the coins you earn from catches in the 12 hours, mutation and first-catch bonuses included.</div>
+    <div class="lbc" style="background:#46963f"><h3>🐞 Most Bugs Caught</h3>Every bug you catch in the 12 hours counts as one, repeats included. Resets every 12 hours.</div>
+    <div class="lbc" style="background:#d9822a"><h3>💰 Most Coins Earned</h3>All the coins you earn in the 12 hours: selling bugs, quests, bounties and bonuses. Resets every 12 hours.</div>
+    <div class="lbc" style="background:#6e50be"><h3>🏆 All-Time Top Catchers</h3>Every bug you've ever caught. Never resets. The top 10 get a badge over their head.</div>
   </div>
-  <h2>Rewards</h2>
+  <h2>12-hour rewards</h2>
   <div class="podium">
-    <div class="pod" style="background:#d8e1eb;height:150px"><b>2nd</b>25,000 coins</div>
-    <div class="pod" style="background:#ffcd32;height:190px"><b>1st</b>50,000 coins</div>
-    <div class="pod" style="background:#e1965a;height:120px"><b>3rd</b>10,000 coins</div>
+    <div class="pod" style="background:#d8e1eb;height:150px"><b>2nd</b>🥈 Silver net skin</div>
+    <div class="pod" style="background:#ffcd32;height:190px"><b>1st</b>🥇 Gold net skin</div>
+    <div class="pod" style="background:#e1965a;height:120px"><b>3rd</b>🥉 Bronze net skin</div>
   </div>
-  <p>Rewards are given on <b>both</b> boards, so one player could win up to 100,000 coins in a single reset.</p>
+  <p>Both 12-hour boards give rewards, so you can win on each. Skins are yours forever and fit every net. The Gold skin sparkles. Put one on in the shop: see <a href="#nets">Net skins</a>.</p>
+  <h2>All-time badges</h2>
+  <p>The top 10 players on the all-time board get a <b>🏆 All-Time #1</b> to <b>#10</b> line above their <a href="#titles">title</a>, which everyone in the server can see. It updates as the board changes.</p>
   <h2>When do they reset?</h2>
-  <p>Every day at <b>00:00 and 12:00 UTC</b>, which is 7:00 AM and 7:00 PM Eastern (Toronto) time in winter. Each board has a countdown at the bottom.</p>
-  <h2>How rewards are paid</h2>
+  <p>The two 12-hour boards reset every day at <b>00:00 and 12:00 UTC</b>, which is 7:00 AM and 7:00 PM Eastern (Toronto) time in winter. Each has a countdown at the bottom.</p>
+  <h2>How rewards are given</h2>
   <ul>
     <li>About 2 minutes after a reset, every server checks the final top 3. That gives every server time to save its players' last scores.</li>
-    <li>If you're in the game, the coins arrive within a minute and the whole server sees a message.</li>
-    <li>If you're offline, you get your reward the next time you join, as long as it's within 36 hours of that reset.</li>
+    <li>If you're in the game, the skin is yours within a minute and the whole server sees a message.</li>
+    <li>If you're offline, you get it the next time you join, as long as it's within 36 hours of that reset.</li>
   </ul>
 </section>
 
@@ -509,17 +638,28 @@ footer img{width:110px;height:auto}
 {
 const R={Common:{c:'#d7d7d7',w:55,o:1},Uncommon:{c:'#5fd269',w:27,o:2},Rare:{c:'#50a0ff',w:12,o:3},Epic:{c:'#be64ff',w:5,o:4},Legendary:{c:'#ffc82d',w:1,o:5},Mythic:{c:'#ff508c',w:.4,o:6}};
 const A={
-Meadow:{n:'Sunny Meadow',x:135,z:-135,price:0,col:'#8fd16b',dir:'North-east of the plaza',d:'Rolling green hills covered in hundreds of colourful flowers, with bushes and a few trees. The busiest area for butterflies, bees and grasshoppers.'},
-Forest:{n:'Whispering Woods',x:-135,z:-135,price:0,col:'#3f8f4a',dir:'North-west of the plaza',d:'A thick forest of tall trees with red mushrooms, fallen logs and small hills. Trees block your view, but name tags show through them. Home of the Stag Beetle and, at night, the Starlight Firefly.'},
-Pond:{n:'Lily Pond',x:-135,z:135,price:0,col:'#4fb3c9',dir:'South-west of the plaza',d:'A big round pond with lily pads, reeds, rocks and a wooden dock you can walk out on. Walking bugs stay on the muddy bank, but flyers like the Dragonfly hover over the water.'},
-Dunes:{n:'Sandy Dunes',x:135,z:135,price:0,col:'#e7c98a',dir:'South-east of the plaza',d:'Hot sand hills dotted with cacti, rocks and a lone palm tree. Desert bugs blend into the sand, so watch for name tags. The only home of the Golden Scarab.'},
-Jungle:{n:'Tangled Jungle',x:-350,z:0,price:2000,col:'#1f8a4c',dir:'Through the west gate',d:'Giant trees with wide leafy canopies and hanging vines, huge leaves and bright flowers. The first locked area, packed with big butterflies and beetles.'},
-Peaks:{n:'Snowy Peaks',x:0,z:-350,price:6000,col:'#dfeefc',dir:'Through the north gate',d:'Snowy hills with icy glacier patches, frosted pine trees, ice crystals and a few snowmen. Look up for the Aurora Butterfly at night.'},
-Volcano:{n:'Ember Volcano',x:350,z:0,price:15000,col:'#5a4440',dir:'Through the east gate',d:'Dark basalt ground, burnt trees and glowing embers around a smoking volcano with a lava crater. Walking bugs can’t cross lava, but the glowing flyers float right over it.'},
-Grotto:{n:'Crystal Grotto',x:0,z:350,price:40000,col:'#8a5fd0',dir:'Through the south gate',d:'Stone ground and tall rock pillars lit by glowing purple, blue and pink crystals and luminous mushrooms. The most expensive area, and home of the only Mythic bug.'}};
+Meadow:{n:'Sunny Meadow',x:135,z:-135,w:190,h:190,price:0,col:'#8fd16b',dir:'North-east of the plaza',d:'Rolling green hills covered in hundreds of colourful flowers, with bushes and a few trees. The busiest area for butterflies, bees and grasshoppers.'},
+Forest:{n:'Whispering Woods',x:-135,z:-135,w:190,h:190,price:0,col:'#3f8f4a',dir:'North-west of the plaza',d:'A thick forest of tall trees with red mushrooms, fallen logs and small hills. Trees block your view, but name tags show through them. Home of the Stag Beetle and, at night, the Starlight Firefly.'},
+Pond:{n:'Lily Pond',x:-135,z:135,w:190,h:190,price:0,col:'#4fb3c9',dir:'South-west of the plaza',d:'A big round pond with lily pads, reeds, rocks and a wooden dock you can walk out on. Walking bugs stay on the muddy bank, but flyers like the Dragonfly hover over the water.'},
+Dunes:{n:'Sandy Dunes',x:135,z:135,w:190,h:190,price:0,col:'#e7c98a',dir:'South-east of the plaza',d:'Hot sand hills dotted with cacti, rocks and a lone palm tree. Desert bugs blend into the sand, so watch for name tags. The only home of the Golden Scarab.'},
+Jungle:{n:'Tangled Jungle',i:'🌴',x:-450,z:0,w:390,h:310,price:3000,order:1,quest:'Rosa',req:null,col:'#1f8a4c',dir:'Through the west gate',d:'Giant trees with wide leafy canopies and hanging vines, huge leaves and bright flowers. The first locked area, packed with big butterflies and beetles.'},
+Peaks:{n:'Snowy Peaks',i:'❄️',x:0,z:-450,w:310,h:390,price:22000,order:2,quest:'Kai',req:'Jungle',col:'#dfeefc',dir:'Through the north gate',d:'Snowy hills with icy glacier patches, frosted pine trees, ice crystals and a few snowmen. Look up for the Aurora Butterfly at night.'},
+Volcano:{n:'Ember Volcano',i:'🌋',x:450,z:0,w:390,h:310,price:40000,order:3,quest:'Mo',req:'Peaks',col:'#5a4440',dir:'Through the east gate',d:'Dark basalt ground, burnt trees and glowing embers around a smoking volcano with a lava crater. Walking bugs can’t cross lava, but the glowing flyers float right over it.'},
+Grotto:{n:'Crystal Grotto',i:'💎',x:0,z:450,w:310,h:390,price:90000,order:4,quest:'Ash',req:'Volcano',col:'#8a5fd0',dir:'Through the south gate',d:'Stone ground and tall rock pillars lit by glowing purple, blue and pink crystals and luminous mushrooms. The last area to open, and home of the only Mythic bug.'}};
 const AO=['Meadow','Forest','Pond','Dunes','Jungle','Peaks','Volcano','Grotto'];
 const netPic=n=>'bugs/net-'+n[0].split(' ')[0].toLowerCase()+'.webp';
-const NETS=[['Twig Net',0,9,0,2,'#a0784b'],['Sturdy Net',300,11,.08,1.8,'#5faf50'],['Swift Net',1125,13,.15,1.6,'#50a0ff'],['Golden Net',3750,15,.25,1.4,'#ffc82d'],['Cosmic Net',12000,18,.35,1.25,'#be64ff'],['Frostbite Net',30000,20,.42,1.15,'#96dcff'],['Inferno Net',75000,22,.5,1.05,'#ff6e1e'],['Crystal Net',180000,25,.58,.95,'#c878ff'],['Celestial Net',450000,28,.65,.85,'#ff78aa']];
+const NETS=[['Twig Net',0,9,0,2,'#a0784b',[]],['Sturdy Net',750,11,.08,1.8,'#5faf50',[['Ant',5]]],['Swift Net',2000,13,.15,1.6,'#50a0ff',[['Housefly',3],['Grasshopper',2]]],['Golden Net',15000,15,.25,1.4,'#ffc82d',[['Bumblebee',3],['Jewel Beetle',1]]],['Cosmic Net',35000,18,.35,1.25,'#be64ff',[['Luna Moth',2],['Blue Morpho',2]]],['Frostbite Net',70000,20,.42,1.15,'#96dcff',[['Ice Crawler',3],['Frost Moth',2]]],['Inferno Net',500000,22,.5,1.05,'#ff6e1e',[['Fire Ant',4],['Ember Fly',2],['Lava Moth',1]]],['Crystal Net',800000,25,.58,.95,'#c878ff',[['Crystal Wasp',3],['Amethyst Beetle',1]]],['Celestial Net',1100000,28,.65,.85,'#ff78aa',[['Prism Butterfly',1],['Aurora Butterfly',1],['Starlight Firefly',1]]]];
+/* quest givers, bounties and net skins (from the game's BugConfig) */
+const Q=[
+{id:'Rosa',n:'Ranger Rosa',i:'🧢',col:'#4f8a3c',home:null,where:'In the spawn plaza, near the big sign',opens:'Jungle',g:"Hi there, bug catcher! I look after the four meadows around the plaza.",t:'The Meadow Survey',txt:"Bring me a few bugs from around the plaza so I know you're ready for the jungle.",needs:[['Ladybug',5],['Grasshopper',3],['Dragonfly',2],['Monarch Butterfly',1]],reward:400,ba:['Meadow','Forest','Pond','Dunes']},
+{id:'Kai',n:'Explorer Kai',i:'🧭',col:'#9a6a2e',home:'Jungle',where:'At the camp just inside the Tangled Jungle gate',opens:'Peaks',g:"Welcome to the jungle! Watch your step, the vines bite. Not really.",t:'Jungle Specimens',txt:"The mountain pass is snowed in. Help with my research and I'll show you the way.",needs:[['Leafcutter Ant',6],['Glasswing Butterfly',3],['Blue Morpho',2],['Hercules Beetle',1]],reward:3000,ba:['Jungle']},
+{id:'Mo',n:'Mountaineer Mo',i:'🧗',col:'#3f6fc0',home:'Peaks',where:'At the camp just inside the Snowy Peaks gate',opens:'Volcano',g:"Brrr! Nice to see a warm face up here in the snow.",t:'Frozen Finds',txt:"Bring me these icy critters and I'll tell you the way down to the volcano.",needs:[['Snow Flea',6],['Ice Crawler',4],['Frost Moth',2],['Yeti Beetle',1]],reward:6000,ba:['Peaks']},
+{id:'Ash',n:'Professor Ash',i:'🥽',col:'#5a5a5a',home:'Volcano',where:'At the camp just inside the Ember Volcano gate',opens:'Grotto',g:"Careful, it's hot! I study bugs that love the heat.",t:'Hot Samples',txt:"I need samples for my lab. Bring them and I'll give you the key to the Crystal Grotto.",needs:[['Ash Beetle',6],['Fire Ant',4],['Ember Fly',2],['Lava Moth',1]],reward:12000,ba:['Volcano']},
+{id:'Cora',n:'Crystal Cora',i:'💎',col:'#8550c4',home:'Grotto',where:'At the camp just inside the Crystal Grotto gate',opens:null,g:"Few catchers make it this deep. The crystals hum for you.",t:'The Crystal Collection',txt:"Help me complete the grotto's collection, the rarest bugs of all.",needs:[['Glow Worm',6],['Crystal Wasp',3],['Amethyst Beetle',2],['Prism Butterfly',1]],reward:100000,ba:['Grotto']}];
+const QBY=Object.fromEntries(Q.map(q=>[q.id,q]));
+const BC={Common:8,Uncommon:5,Rare:3,Epic:1};
+const bountyPay=b=>Math.max(10,Math.floor(b.val*BC[b.rar]*2.5/10+.5)*10);
+const SKINS=[{n:'Gold',i:'🥇',col:'#ffc82d',how:'Win 1st place on a 12-hour leaderboard.',look:'Shiny gold foil that sparkles.'},{n:'Silver',i:'🥈',col:'#cdd7e4',how:'Win 2nd place on a 12-hour leaderboard.',look:'Shiny silver foil.'},{n:'Bronze',i:'🥉',col:'#cd7f3c',how:'Win 3rd place on a 12-hour leaderboard.',look:'Shiny bronze foil.'}];
 const M=[{n:'Big',c:.1,m:1.5,col:'#78dc78',d:'60% bigger than normal.'},{n:'Shiny',c:.05,m:2,col:'#cfe3ff',d:'Covered in white sparkles.'},{n:'Golden',c:.025,m:3,col:'#ffcd32',d:'Made of shining gold.'},{n:'Shadow',c:.03,m:4,night:1,col:'#965ae6',d:'Pitch black with glowing purple eyes. Night only.'},{n:'Glitched',c:.01,m:5,col:'#00e08c',d:'Flickers between random neon colours.'},{n:'Rainbow',c:.004,m:10,col:'#ff78c8',d:'Cycles through every colour of the rainbow.'},{n:'Cosmic',c:.001,m:25,col:'#6e8cff',d:'A glowing piece of outer space, trailing stars.'}];
 const B=[
 ['Ladybug','Common',5,'crawler','any',['Meadow','Forest'],.8,3,.92,.10,'#d72323','#191919',{spots:1},'A tiny red beetle with lucky black spots.'],
@@ -568,6 +708,9 @@ const fmt=n=>Math.round(n).toLocaleString('en-US');
 const timeName=t=>t==='any'?'Any time':t==='day'?'Daytime only':'Night only';
 const kindName={crawler:'Crawler',hopper:'Hopper',flyer:'Flyer'};
 const RO=Object.keys(R);
+const BN=Object.fromEntries(B.map(b=>[b.name,b]));
+const needList=needs=>'<ul class="needs">'+needs.map(([n,c])=>{const b=BN[n];return `<li><a href="#${b.id}" style="--rc:${R[b.rar].c}">${bugSvg(b)}<span><span class="x">${c}×</span> ${n}</span></a></li>`}).join('')+'</ul>';
+const bountyFrom=b=>BC[b.rar]?Q.filter(q=>q.ba.some(a=>b.areas.includes(a))):[];
 
 /* picture of the bug's in-game 3D model; `mut` shows the ladybug with that mutation */
 function bugSvg(b,mut){
@@ -592,7 +735,7 @@ document.querySelectorAll('.nbugs').forEach(e=>e.textContent=B.length);
 $('mutpairs').textContent=B.length*M.length;
 $('bugnav').innerHTML='<h4 style="margin-top:22px">Bugs by rarity</h4>'+RO.map(r=>`<h4>${r}</h4>`+B.filter(b=>b.rar===r).map(b=>`<a href="#${b.id}"><span class="r" style="background:${R[r].c}"></span>${b.name}</a>`).join('')).join('');
 const facts=(el,list)=>$(el).innerHTML=list.map(([a,b])=>`<div class="fact"><b>${a}</b>${b}</div>`).join('');
-facts('homefacts',[[B.length,'bug species'],[RO.length,'rarities'],[M.length,'mutations'],[AO.length,'areas to explore'],[NETS.length,'nets to unlock'],['2','leaderboards']]);
+facts('homefacts',[[B.length,'bug species'],[RO.length,'rarities'],[M.length,'mutations'],[AO.length,'areas to explore'],[NETS.length,'nets to unlock'],[Q.length,'quest givers'],['100','bag slots'],['3','leaderboards']]);
 const card=b=>`<a class="bugcard" href="#${b.id}" style="--rc:${R[b.rar].c}">${bugSvg(b)}<b>${b.name}</b><span class="pill">${b.rar}</span><div class="meta">${fmt(b.val)} coins · ${timeName(b.time)}<br>${b.areas.map(a=>A[a].n).join(', ')}</div></a>`;
 $('legends').innerHTML=B.filter(b=>R[b.rar].o>=5).map(card).join('');
 
@@ -619,9 +762,16 @@ function tips(b){
   if(b.time==='night')t.push('Wait for night. It vanishes when the sun comes up.');
   if(b.time==='day')t.push('Look for it in daytime. It wanders off at night.');
   const locked=b.areas.filter(a=>A[a].price);
-  if(locked.length)t.push(`You need to unlock ${A[locked[0]].n} (${fmt(A[locked[0]].price)} coins) before you can catch it.`);
+  if(locked.length){const a=A[locked[0]];t.push(`You need to open ${a.n} first. It's number ${a.order} in the unlock order and needs ${QBY[a.quest].n}'s quest plus ${fmt(a.price)} coins.`)}
   if(R[b.rar].o>=5)t.push('Watch for the server message telling you which area it appeared in.');
   return t;
+}
+function usesHtml(b){
+  const u=[];
+  for(const q of Q)for(const [n,c] of q.needs)if(n===b.name)u.push(`<li><a href="#quests">${q.i} ${q.n}'s quest</a> (${q.t}) needs ${c}.</li>`);
+  for(const n of NETS)for(const [x,c] of n[6])if(x===b.name)u.push(`<li>The <a href="#nets">${n[0]}</a> upgrade needs ${c}, plus ${fmt(n[1])} coins.</li>`);
+  for(const q of bountyFrom(b))u.push(`<li><a href="#quests">${q.i} ${q.n}</a> can ask for ${BC[b.rar]} as a bounty, paying ${fmt(bountyPay(b))} coins.</li>`);
+  return u.length?`<h2>What it's used for</h2><ul>${u.join('')}</ul><p class="note">Starred ⭐ bugs are never handed in, so take the star off first.</p>`:'';
 }
 const bar=(label,v,max,color,txt)=>`<div class="brow"><span>${label}</span><div class="track"><div class="fill" style="width:${Math.min(100,v/max*100)}%;background:${color}"></div></div><span>${txt}</span></div>`;
 function bugPage(b){
@@ -630,7 +780,7 @@ function bugPage(b){
   const mo=mutOdds(true);
   return `<div class="crumb"><a href="#bugs">All bugs</a> › ${b.rar}</div>
   <div class="infobox" style="--rc:${r.c}"><h3>${b.name}</h3><div class="pic">${bugSvg(b)}</div>
-  <table><tr><th>Rarity</th><td>${b.rar}</td></tr><tr><th>Value</th><td>${fmt(b.val)} coins<br><span class="note">${fmt(b.val*2)} on first catch</span></td></tr>
+  <table><tr><th>Rarity</th><td>${b.rar}</td></tr><tr><th>Sells for</th><td>${fmt(b.val)} coins<br><span class="note">+${fmt(b.val)} discovery bonus on your first catch</span></td></tr>
   <tr><th>Type</th><td>${kindName[b.kind]}</td></tr><tr><th>Active</th><td>${timeName(b.time)}</td></tr><tr><th>Found in</th><td>${areas}</td></tr>
   <tr><th>Base catch</th><td>${pct(b.catch)}</td></tr><tr><th>Skittishness</th><td>${pct(b.skit)} a second</td></tr><tr><th>Speed</th><td>${b.speed} studs/s</td></tr><tr><th>Size</th><td>${b.size} studs</td></tr></table></div>
   <h1>${b.name}</h1><p class="lead">The <b>${b.name}</b> is a <span class="pill" style="--rc:${r.c}">${b.rar}</span> ${kindName[b.kind].toLowerCase()} found in ${areas}. Journal entry: “${b.desc}”</p>
@@ -641,9 +791,10 @@ function bugPage(b){
   <div class="bars">${NETS.map(n=>{const c=Math.min(.98,Math.max(.05,b.catch+n[3]));return bar(n[0],c,1,n[5],pct(c))}).join('')}</div>
   <h2>Mutations</h2>
   <p>Like every bug, the ${b.name} can spawn mutated. Click a mutation to learn more.</p>
-  <div class="scroll"><table class="stack"><thead><tr><th>Mutation</th><th>Coins</th><th>First catch</th><th>Chance (night)</th></tr></thead><tbody>
-  <tr><td>Normal</td><td>${fmt(b.val)}</td><td>${fmt(b.val*2)}</td><td>${oddsTxt(mo.Normal)}</td></tr>
-  ${M.map(m=>`<tr><td><a href="#mutations">${m.n} ${b.name}</a></td><td>${fmt(b.val*m.m)}</td><td>${fmt(b.val*m.m*2)}</td><td>${oneIn(mo[m.n])}</td></tr>`).join('')}</tbody></table></div>
+  <div class="scroll"><table class="stack"><thead><tr><th>Mutation</th><th>Sells for</th><th>Chance (night)</th></tr></thead><tbody>
+  <tr><td>Normal</td><td>${fmt(b.val)} coins</td><td>${oddsTxt(mo.Normal)}</td></tr>
+  ${M.map(m=>`<tr><td><a href="#mutations">${m.n} ${b.name}</a></td><td>${fmt(b.val*m.m)} coins</td><td>${oneIn(mo[m.n])}</td></tr>`).join('')}</tbody></table></div>
+  ${usesHtml(b)}
   <h2>Catching tips</h2><ul>${tips(b).map(t=>`<li>${t}</li>`).join('')}</ul>
   <p style="clear:both;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:28px"><a href="#${prev.id}">‹ ${prev.name}</a><a href="#${next.id}">${next.name} ›</a></p>`;
 }
@@ -666,31 +817,61 @@ $('titlelist').innerHTML=T.map((t,i)=>{const top=i===T.length-1;const style=top?
 
 /* areas */
 (function(){
-  const s=v=>250+v*0.52,sz=190*0.52;
-  let m=`<rect width="500" height="500" fill="#355e3b"/><rect x="${s(-250)}" y="${s(-250)}" width="${500*.52}" height="${500*.52}" fill="#6cbf55"/>`;
-  for(const k of AO)if(A[k].price)m+=`<rect x="${s(A[k].x)-52}" y="${s(A[k].z)-52}" width="104" height="104" fill="#6cbf55"/>`;
-  for(const k of AO){const a=A[k];
-    m+=`<line x1="250" y1="250" x2="${s(a.x)}" y2="${s(a.z)}" stroke="#c9a46a" stroke-width="5" stroke-linecap="round"/>`;
-    m+=`<rect x="${s(a.x)-sz/2}" y="${s(a.z)-sz/2}" width="${sz}" height="${sz}" rx="10" fill="${a.col}" fill-opacity=".92"/>`;
-    if(k==='Pond')m+=`<circle cx="${s(a.x)}" cy="${s(a.z)}" r="23" fill="#2f8fb3"/>`;
-    if(a.price){const gx=s(a.x*250/350),gy=s(a.z*250/350);m+=`<rect x="${gx-8}" y="${gy-8}" width="16" height="16" rx="4" fill="#ffd23f" stroke="#123d22" stroke-width="2.5"/>`}}
-  for(const k of AO){const a=A[k];m+=`<text x="${s(a.x)}" y="${s(a.z)+(k==='Pond'?38:4)}" text-anchor="middle" font-family="Fredoka" font-weight="600" font-size="12" fill="#123d22" stroke="#fff" stroke-width="3" paint-order="stroke">${a.n}</text>`+(a.price?`<text x="${s(a.x)}" y="${s(a.z)+19}" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="11" fill="#123d22" stroke="#fff" stroke-width="3" paint-order="stroke">${fmt(a.price)} coins</text>`:'')}
-  m+=`<circle cx="250" cy="250" r="17" fill="#b7b0a0" stroke="#123d22" stroke-width="2.5"/><text x="250" y="254" text-anchor="middle" font-family="Fredoka" font-weight="600" font-size="10" fill="#123d22">Spawn</text>`;
-  m+=`<text x="250" y="16" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="13" fill="#fff">N</text>`;
-  $('map').setAttribute('aria-label','Map of the eight areas around the spawn plaza; yellow squares are gates');
+  const k=.36,s=v=>250+v*k,T=(x,y,txt,size,w,extra='')=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="${w>700?'Nunito':'Fredoka'}" font-weight="${w}" font-size="${size}" fill="#123d22" stroke="#fff" stroke-width="2.6" stroke-linejoin="round" paint-order="stroke"${extra}>${txt}</text>`;
+  let m=`<rect width="500" height="500" fill="#355e3b"/><rect x="${s(-250)}" y="${s(-250)}" width="${500*k}" height="${500*k}" fill="#6cbf55"/>`;
+  const locked=AO.filter(a=>A[a].price);
+  for(const key of locked){const a=A[key],hx=Math.sign(a.x),hz=Math.sign(a.z);
+    const x0=hx?Math.min(hx*250,hx*650):-160,x1=hx?Math.max(hx*250,hx*650):160,z0=hz?Math.min(hz*250,hz*650):-160,z1=hz?Math.max(hz*250,hz*650):160;
+    m+=`<rect x="${s(x0)}" y="${s(z0)}" width="${(x1-x0)*k}" height="${(z1-z0)*k}" fill="#6cbf55"/>`}
+  for(const key of AO){const a=A[key];
+    if(!a.price)m+=`<line x1="250" y1="250" x2="${s(a.x)}" y2="${s(a.z)}" stroke="#c9a46a" stroke-width="5" stroke-linecap="round"/>`;}
+  for(const key of AO){const a=A[key];
+    m+=`<rect x="${s(a.x-a.w/2)}" y="${s(a.z-a.h/2)}" width="${a.w*k}" height="${a.h*k}" rx="9" fill="${a.col}" fill-opacity=".9"/>`;
+    if(key==='Pond')m+=`<circle cx="${s(a.x)}" cy="${s(a.z)}" r="16" fill="#2f8fb3"/>`;}
+  for(const key of locked){const a=A[key],dx=Math.sign(a.x),dz=Math.sign(a.z);
+    const gx=s(dx*250),gy=s(dz*250),cx=s(dx*336+(dz?14:0)),cy=s(dz*336+(dx?14:0));
+    m+=`<line x1="250" y1="250" x2="${s(dx*318)}" y2="${s(dz*318)}" stroke="#c9a46a" stroke-width="5" stroke-linecap="round"/>`;
+    m+=`<rect x="${gx-7}" y="${gy-7}" width="14" height="14" rx="4" fill="#ffd23f" stroke="#123d22" stroke-width="2.5"/>`;
+    m+=`<path d="M${cx} ${cy-8}L${cx+8} ${cy+6}H${cx-8}Z" fill="#f08a24" stroke="#123d22" stroke-width="2" stroke-linejoin="round"/>`;}
+  for(const key of AO){const a=A[key],big=!!a.price,y=s(a.z)+(key==='Pond'?30:(big?-6:4)),x=s(a.x+(big&&!a.z?Math.sign(a.x)*40:0));
+    m+=T(x,y,a.n,big?14:11,600);
+    if(big)m+=T(x,y+17,`#${a.order} · ${fmt(a.price)} coins`,11.5,800);}
+  m+=`<circle cx="250" cy="250" r="14" fill="#b7b0a0" stroke="#123d22" stroke-width="2.5"/><text x="250" y="253" text-anchor="middle" font-family="Fredoka" font-weight="600" font-size="8.5" fill="#123d22">Spawn</text>`;
+  m+=`<text x="482" y="22" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="14" fill="#fff">N↑</text>`;
+  $('map').setAttribute('aria-label','Map of the eight areas around the spawn plaza; yellow squares are gates and orange triangles are quest giver camps');
   $('map').innerHTML=m;
-  $('arealist').innerHTML=AO.map(k=>{const a=A[k],bs=B.filter(b=>b.areas.includes(k));
-    return `<h2>${a.n}</h2><p><b>Where:</b> ${a.dir}. <b>Unlock cost:</b> ${a.price?fmt(a.price)+' coins':'Free'}. <b>Bugs:</b> ${bs.length}.</p><p>${a.d}</p><div class="grid">${bs.map(card).join('')}</div>`}).join('');
+  $('ordertable').innerHTML=`<thead><tr><th>#</th><th>Area</th><th>You need</th><th>Coins</th><th>Quest giver there</th></tr></thead><tbody>`+
+   locked.map(key=>{const a=A[key],q=QBY[a.quest],here=Q.find(x=>x.home===key);
+     return `<tr><td><b>${a.order}</b></td><td>${a.i} ${a.n}</td><td>${a.req?A[a.req].n+' open, and ':''}${q.i} ${q.n}'s quest</td><td>${fmt(a.price)}</td><td>${here.i} ${here.n}</td></tr>`}).join('')+'</tbody>';
+  $('arealist').innerHTML=AO.map(key=>{const a=A[key],bs=B.filter(b=>b.areas.includes(key)),here=Q.find(x=>x.home===key);
+    const unlock=a.price?`Number ${a.order} in the unlock order. Needs ${a.req?A[a.req].n+' open, ':''}${QBY[a.quest].n}'s quest and ${fmt(a.price)} coins.`:'Free.';
+    const size=a.price?` <b>Size:</b> about ${a.w} by ${a.h} studs.`:'';
+    const camp=here?`<p><b>Camp:</b> ${here.i} <a href="#quests">${here.n}</a> waits by the tent just inside the gate.</p>`:'';
+    return `<h2>${a.n}</h2><p><b>Where:</b> ${a.dir}. <b>Unlock:</b> ${unlock}${size} <b>Bugs:</b> ${bs.length}.</p><p>${a.d}</p>${camp}<div class="grid">${bs.map(card).join('')}</div>`}).join('');
 })();
 
 /* nets */
 const total=NETS.reduce((s,n)=>s+n[1],0);
-facts('netfacts',[[NETS.length,'nets to collect'],[fmt(total),'coins to buy them all'],[NETS.at(-1)[2],'studs of reach on the '+NETS.at(-1)[0]],['+'+pct(NETS.at(-1)[3]),'catch bonus on the '+NETS.at(-1)[0]]]);
+facts('netfacts',[[NETS.length,'nets to collect'],[fmt(total),'coins for every upgrade'],[NETS.at(-1)[2],'studs of reach on the '+NETS.at(-1)[0]],['+'+pct(NETS.at(-1)[3]),'catch bonus on the '+NETS.at(-1)[0]]]);
 $('netrow').innerHTML=NETS.map(n=>`<figure style="--nc:${n[5]}"><img src="${netPic(n)}" alt="${n[0]}" loading="lazy"><figcaption>${n[0]}</figcaption></figure>`).join('');
-$('nettable').innerHTML=`<thead><tr><th>Net</th><th>Price</th><th>Reach</th><th>Catch bonus</th><th>Swing time</th></tr></thead><tbody>`+
- NETS.map(n=>`<tr><td><img class="netimg" src="${netPic(n)}" alt="" loading="lazy"><b>${n[0]}</b></td><td>${n[1]?fmt(n[1])+' coins':'Free (starter)'}</td><td>${n[2]} studs</td><td>+${pct(n[3])}</td><td>${n[4]} s</td></tr>`).join('')+'</tbody>';
+const needTxt=needs=>needs.map(([x,c])=>`<a class="need" href="#${BN[x].id}">${bugSvg(BN[x])}${c}× ${x}</a>`).join('');
+$('nettable').innerHTML=`<thead><tr><th>Net</th><th>Coins</th><th>Bugs needed</th><th>Reach</th><th>Catch bonus</th><th>Swing time</th></tr></thead><tbody>`+
+ NETS.map(n=>`<tr><td><img class="netimg" src="${netPic(n)}" alt="" loading="lazy"><b>${n[0]}</b></td><td>${n[1]?fmt(n[1]):'Free (starter)'}</td><td>${n[6].length?needTxt(n[6]):'—'}</td><td>${n[2]} studs</td><td>+${pct(n[3])}</td><td>${n[4]} s</td></tr>`).join('')+'</tbody>';
+$('skins').innerHTML=SKINS.map(k=>`<div class="card skin" style="--kc:${k.col}"><span class="sk">${k.i}</span><h3>${k.n} net skin</h3>${k.look}<br><span class="note">${k.how}</span></div>`).join('');
 $('chancetable').innerHTML=`<thead><tr><th>Bug</th>${NETS.map(n=>`<th>${n[0].replace(' Net','')}</th>`).join('')}</tr></thead><tbody>`+
  B.map(b=>`<tr><td><a href="#${b.id}">${b.name}</a></td>${NETS.map(n=>`<td>${pct(Math.min(.98,Math.max(.05,b.catch+n[3])))}</td>`).join('')}</tr>`).join('')+'</tbody>';
+
+/* quests */
+$('qgrid').innerHTML=Q.map((q,i)=>{
+  const opens=q.opens?`<span>🔓 Lets you unlock <a href="#areas">${A[q.opens].n}</a> (${fmt(A[q.opens].price)} coins)</span>`:'<span>🏁 The last main quest</span>';
+  const when=q.home?`Opens once you unlock ${A[q.home].n}.`:'Opens after the tutorial.';
+  return `<div class="qcard" style="--qc:${q.col}"><div class="qhead"><span class="qicon" aria-hidden="true">${q.i}</span><span><b>${i+1}. ${q.n}</b><small>${q.where}</small></span></div>
+  <div class="qbody"><p class="say">“${q.g}”</p><h3>${q.t}</h3><p style="margin:0">${q.txt} <span class="note">${when}</span></p>${needList(q.needs)}
+  <div class="reward"><span>💰 ${fmt(q.reward)} coins</span>${opens}</div></div></div>`}).join('');
+$('bountytable').innerHTML=`<thead><tr><th>Quest giver</th><th>Bug</th><th>Bring</th><th>Reward</th></tr></thead><tbody>`+
+ Q.flatMap(q=>B.filter(b=>BC[b.rar]&&q.ba.some(a=>b.areas.includes(a))).sort((x,y)=>R[x.rar].o-R[y.rar].o||x.val-y.val)
+  .map(b=>`<tr><td>${q.i} ${q.n}</td><td><a href="#${b.id}">${b.name}</a> <span class="pill" style="--rc:${R[b.rar].c}">${b.rar}</span></td><td>${BC[b.rar]}</td><td>${fmt(bountyPay(b))} coins</td></tr>`)).join('')+'</tbody>';
+facts('bagfacts',[['100','bag slots'],['4','ways to sort'],['3','ways to sell'],['⭐','starred bugs are never sold']]);
 
 /* day/night */
 const mini=b=>`<a href="#${b.id}" style="display:flex;align-items:center;gap:10px;padding:4px 0;text-decoration:none;color:inherit;font-weight:700"><span style="width:44px;height:44px;flex:none;display:block">${bugSvg(b)}</span>${b.name}<span class="pill" style="--rc:${R[b.rar].c};margin-left:auto">${b.rar}</span></a>`;
@@ -714,7 +895,7 @@ $('clear').addEventListener('click',()=>{got={};try{localStorage.removeItem(KEY)
 drawChecks();
 
 /* routing */
-const pages=['home','how-to-play','bugs','mutations','titles','leaderboards','staff','areas','nets','day-night','mechanics','checklist'];
+const pages=['home','how-to-play','quests','bag','bugs','mutations','titles','leaderboards','staff','areas','nets','day-night','mechanics','checklist'];
 function route(){
   const h=location.hash.slice(1)||'home',bug=B.find(b=>b.id===h);
   const page=bug?'bug':pages.includes(h)?h:'home';
@@ -729,7 +910,7 @@ addEventListener('hashchange',route);route();
 
 /* search */
 const idx=[...B.map(b=>({t:b.name,s:b.rar+' bug · '+b.areas.map(a=>A[a].n).join(', '),h:b.id,b})),...pages.map(p=>({t:document.querySelector(`#nav a[href="#${p}"]`).textContent.trim(),s:'Page',h:p})),
- ...NETS.map(n=>({t:n[0],s:'Net',h:'nets'})),...AO.map(a=>({t:A[a].n,s:'Area',h:'areas'})),...T.map(t=>({t:t[0],s:'Title · '+fmt(t[1])+'+ bugs',h:'titles'})),{t:'Developer',s:'Title · game owner',h:'titles'},{t:'JadenAspen',s:'Staff · Owner',h:'staff'},{t:'Music and sounds',s:'How to play',h:'how-to-play'},...M.map(m=>({t:m.n+' mutation',s:'Mutation · ×'+m.m+' coins',h:'mutations'}))];
+ ...NETS.map(n=>({t:n[0],s:'Net',h:'nets'})),...AO.map(a=>({t:A[a].n,s:'Area',h:'areas'})),...T.map(t=>({t:t[0],s:'Title · '+fmt(t[1])+'+ bugs',h:'titles'})),{t:'Developer',s:'Title · game owner',h:'titles'},{t:'JadenAspen',s:'Staff · Owner',h:'staff'},{t:'Music and sounds',s:'How to play',h:'how-to-play'},...Q.map(q=>({t:q.n,s:'Quest giver · '+q.t,h:'quests'})),{t:'Tutorial',s:'Quests',h:'quests'},{t:'Bounties',s:'Quests',h:'quests'},{t:'Sell crate',s:'Bag & selling',h:'bag'},{t:'Favourites',s:'Bag & selling',h:'bag'},...SKINS.map(k=>({t:k.n+' net skin',s:'Net skin · '+k.how.replace('.',''),h:'nets'})),{t:'All-Time Top Catchers',s:'Leaderboard',h:'leaderboards'},...M.map(m=>({t:m.n+' mutation',s:'Mutation · ×'+m.m+' coins',h:'mutations'}))];
 const q=$('q'),res=$('res');let sel=0,hits=[];
 function showRes(){
   const v=q.value.trim().toLowerCase();
