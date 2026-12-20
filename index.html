@@ -486,7 +486,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <li>The four outer areas are each about 390 by 310 studs, more than three times the size of a starting area, so there's room for a whole server to spread out.</li>
     <li>Each outer area has a camp just inside its gate, with a tent, a campfire and that area's <a href="#quests">quest giver</a>.</li>
     <li>The ground rolls with gentle hills, and the dirt paths follow it up and down.</li>
-    <li>Snow-capped mountains and rocky peaks ring the whole map, with giant trees just outside every fence.</li>
+    <li>Rocky mountain ranges ring the whole map, with snow on the high tops (and dark rock by the volcano), and giant trees just outside every fence.</li>
     <li>Hedges, flower patches, grass, mushrooms, rocks and trees fill every area.</li>
     <li>Clouds drift across the sky and a light breeze sways the grass.</li>
     <li>Invisible walls along the fences are far too tall to jump over, and anyone who falls off the map is put back at the spawn.</li>
@@ -690,7 +690,7 @@ Dunes:{n:'Sandy Dunes',x:135,z:135,w:190,h:190,price:0,col:'#e7c98a',dir:'South-
 Jungle:{n:'Tangled Jungle',i:'🌴',x:-450,z:0,w:390,h:310,price:3000,order:1,quest:'Rosa',req:null,col:'#1f8a4c',dir:'Through the west gate',d:'Giant trees with wide leafy canopies and hanging vines, huge leaves and bright flowers. The first locked area, packed with big butterflies and beetles.'},
 Peaks:{n:'Snowy Peaks',i:'❄️',x:0,z:-450,w:310,h:390,price:22000,order:2,quest:'Kai',req:'Jungle',col:'#dfeefc',dir:'Through the north gate',d:'Snowy hills with icy glacier patches, frosted pine trees, ice crystals and a few snowmen. Look up for the Aurora Butterfly at night.'},
 Volcano:{n:'Ember Volcano',i:'🌋',x:450,z:0,w:390,h:310,price:40000,order:3,quest:'Mo',req:'Peaks',col:'#5a4440',dir:'Through the east gate',d:'Dark basalt ground, burnt trees and glowing embers around a smoking volcano with a lava crater. Walking bugs can’t cross lava, but the glowing flyers float right over it.'},
-Grotto:{n:'Crystal Grotto',i:'💎',x:0,z:450,w:310,h:390,price:90000,order:4,quest:'Ash',req:'Volcano',col:'#8a5fd0',dir:'Through the south gate',d:'Stone ground and tall rock pillars lit by glowing purple, blue and pink crystals and luminous mushrooms. The last area to open, and home of the only Mythic bug.'}};
+Grotto:{n:'Crystal Grotto',i:'💎',x:0,z:450,w:310,h:390,price:90000,order:4,quest:'Ash',req:'Volcano',col:'#8a5fd0',dir:'Through the south gate',d:'Stone ground, rocky outcrops and tall rock pillars lit by glowing purple, blue and pink crystals and luminous mushrooms. The last area to open, and home of the only Mythic bug.'}};
 const AO=['Meadow','Forest','Pond','Dunes','Jungle','Peaks','Volcano','Grotto'];
 const netPic=n=>'bugs/net-'+n[0].split(' ')[0].toLowerCase()+'.webp';
 const NETS=[['Twig Net',0,9,0,2,'#a0784b',[]],['Sturdy Net',250,11,.08,1.8,'#5faf50',[]],['Swift Net',2000,13,.15,1.6,'#50a0ff',[['Housefly',3],['Grasshopper',2]]],['Golden Net',15000,15,.25,1.4,'#ffc82d',[['Bumblebee',3],['Jewel Beetle',1]]],['Cosmic Net',35000,18,.35,1.25,'#be64ff',[['Luna Moth',2],['Blue Morpho',2]]],['Frostbite Net',70000,20,.42,1.15,'#96dcff',[['Ice Crawler',3],['Frost Moth',2]]],['Inferno Net',500000,22,.5,1.05,'#ff6e1e',[['Fire Ant',4],['Ember Fly',2],['Lava Moth',1]]],['Crystal Net',800000,25,.58,.95,'#c878ff',[['Crystal Wasp',3],['Amethyst Beetle',1]]],['Celestial Net',1100000,28,.65,.85,'#ff78aa',[['Prism Butterfly',1],['Aurora Butterfly',1],['Starlight Firefly',1]]]];
