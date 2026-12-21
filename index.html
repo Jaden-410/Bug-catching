@@ -166,7 +166,7 @@ footer .cbtn svg{width:20px;height:20px}
   <div class="cols">
     <a class="card" href="#how-to-play"><h3>How to play</h3>Controls, the tutorial, your first catch and how to earn coins.</a>
     <a class="card" href="#quests"><h3>Quests</h3>Ranger Rosa and the four camp quest givers, their quests and their bounties.</a>
-    <a class="card" href="#bag"><h3>Bag &amp; selling</h3>Your 100-slot bag, favourites, sorting and the Bug Buyer.</a>
+    <a class="card" href="#bag"><h3>Bag &amp; selling</h3>Bag sizes, favourites, sorting, showing off bugs and the Bug Buyer.</a>
     <a class="card" href="#bugs"><h3>All bugs</h3>Every species with where to find it, what it sells for and how hard it is to catch.</a>
     <a class="card" href="#areas"><h3>Areas</h3>Four free areas, then the Jungle, Peaks, Volcano and Grotto, opened in order.</a>
     <a class="card" href="#nets"><h3>Nets &amp; shop</h3>All nine nets, the coins and bugs each upgrade needs, and net skins.</a>
@@ -248,7 +248,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <li>Turn the music and nature sounds off in <b>⚙️ Settings</b> or with <kbd>M</kbd>. Sound effects stay on.</li>
   </ul>
   <h2>The spawn plaza</h2>
-  <p>The round cobblestone plaza in the centre has a big <b>Bug Catching</b> sign to the north. On the east side, the <b>Net Shop</b> (orange and white awning, with a shopkeeper) and the <b>Bug Buyer</b>'s stand (yellow and white awning, with jars of bugs) stand on either side of the path, and the green <b>Bug Journal</b> board is on the west side. 🧢 <b>Ranger Rosa</b> stands on a little wooden stage near the big sign. Like all the people in the game, she waves when you walk up. The three <a href="#leaderboards">leaderboards</a> stand on the south and south-west side. Eight wooden <b>arrow signposts</b> point down eight dirt paths: four diagonal paths to the free areas and four straight paths (north, south, east and west) to the gates of the locked areas. The signs for locked areas show what you need: a quest and coins. Lamp posts line every path and light up at night.</p>
+  <p>The round cobblestone plaza in the centre has a big <b>Bug Catching</b> sign to the north. On the east side, the <b>Net Shop</b> (orange and white awning, with a shopkeeper) and the <b>Bug Buyer</b>'s stand (yellow and white awning, with jars of bugs) stand on either side of the path, and the green <b>Bug Journal</b> board is on the west side, next to the <b>Bag Maker</b>'s stall (purple and white awning). 🧢 <b>Ranger Rosa</b> stands on a little wooden stage near the big sign. Like all the people in the game, she waves when you walk up. The three <a href="#leaderboards">leaderboards</a> stand on the south and south-west side. Eight wooden <b>arrow signposts</b> point down eight dirt paths: four diagonal paths to the free areas and four straight paths (north, south, east and west) to the gates of the locked areas. The signs for locked areas show what you need: a quest and coins. Lamp posts line every path and light up at night.</p>
   <h2>Earning coins</h2>
   <ul>
     <li>Bugs don't pay when you catch them. They go into your <a href="#bag">bag</a>, and you <b>sell</b> them to the Bug Buyer, across the path from the shop.</li>
@@ -327,10 +327,25 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
   <h2>Your bag</h2>
   <ul>
     <li>Open it anywhere with the <b>🎒 Bag</b> button, or <kbd>I</kbd> or <kbd>G</kbd> on a computer.</li>
-    <li>Each bug shows its name, any mutation, its rarity colour and what it sells for.</li>
-    <li>Your bag count is in the bar at the top of the screen and in every catch message, like “🎒 12/100”.</li>
-    <li><b>When your bag is full</b>, you can't catch anything else until you sell bugs or hand some in. The “in reach” hint changes to “🎒 Bag full!”.</li>
+    <li>Each bug shows a 3D model of itself in its mutation's colours, its name, any mutation, its rarity colour and what it sells for.</li>
+    <li>Your bag count is in the bar at the top of the screen and in every catch message, like “🎒 12/20”.</li>
+    <li><b>When your bag is full</b>, you can't catch anything else until you sell bugs, hand some in or buy a bigger bag. The “in reach” hint changes to “🎒 Bag full!”.</li>
   </ul>
+  <h2 id="bag-sizes">Bag sizes</h2>
+  <p>Everyone starts with a 20-slot bag. The <b>Bag Maker</b> in the plaza (purple awning, between the Bug Journal and Ranger Rosa) sells bigger ones, one size at a time. You need to be near his stall to buy.</p>
+  <table class="stack">
+    <thead><tr><th>Bag</th><th>Slots</th><th>Price</th></tr></thead>
+    <tbody>
+      <tr><td>Pocket Pouch</td><td>20</td><td>Free</td></tr>
+      <tr><td>Canvas Satchel</td><td>40</td><td>💰 500</td></tr>
+      <tr><td>Trail Backpack</td><td>60</td><td>💰 2,500</td></tr>
+      <tr><td>Explorer Pack</td><td>80</td><td>💰 10,000</td></tr>
+      <tr><td>Bug Vault</td><td>100</td><td>💰 30,000</td></tr>
+    </tbody>
+  </table>
+  <p>Had more than 20 bugs before bags had sizes? You keep them all, but you need to sell some or get a bigger bag before you can catch more.</p>
+  <h2>Showing off a bug</h2>
+  <p>Press <b>Hold</b> on a bug in your bag to carry it in your hand. Everyone can see it, bigger than in the wild, with its name, mutation and rarity above it. It stays in your bag. Press <b>Put away</b> or take out your net to stop.</p>
   <h2>Sorting</h2>
   <p>Tap the <b>Sort</b> button to switch between <b>Rarity</b>, <b>Value</b>, <b>Newest</b> and <b>Name</b>. Your favourites always stay at the top.</p>
   <h2>Favourites</h2>
@@ -563,7 +578,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <li>If the closest bug is a few studs further out (up to 7 past your reach), the swing misses and tells you to get closer. The bug isn't scared.</li>
     <li>Catch chance = bug's base chance + net bonus, between 5% and 98%.</li>
     <li>A miss scares the bug, and it runs 18–28 studs away from you.</li>
-    <li>If your <a href="#bag">bag</a> is full (100 bugs), you can't catch anything until you sell or hand in some bugs.</li>
+    <li>If your <a href="#bag">bag</a> is full (20 bugs at first, up to 100), you can't catch anything until you sell or hand in some bugs, or buy a bigger bag.</li>
     <li>Every swing starts your net's cooldown (2 seconds on the Twig Net, down to 0.85 on the Celestial Net). A successful catch adds 2 more seconds, so you can't chain catches instantly.</li>
   </ul>
   <h2>Running away</h2>
@@ -780,7 +795,7 @@ document.querySelectorAll('.nbugs').forEach(e=>e.textContent=B.length);
 $('mutpairs').textContent=B.length*M.length;
 $('bugnav').innerHTML='<h4 style="margin-top:22px">Bugs by rarity</h4>'+RO.map(r=>`<h4>${r}</h4>`+B.filter(b=>b.rar===r).map(b=>`<a href="#${b.id}"><span class="r" style="background:${R[r].c}"></span>${b.name}</a>`).join('')).join('');
 const facts=(el,list)=>$(el).innerHTML=list.map(([a,b])=>`<div class="fact"><b>${a}</b>${b}</div>`).join('');
-facts('homefacts',[[B.length,'bug species'],[RO.length,'rarities'],[M.length,'mutations'],[AO.length,'areas to explore'],[NETS.length,'nets to unlock'],[Q.length,'quest givers'],['100','bag slots'],['3','leaderboards']]);
+facts('homefacts',[[B.length,'bug species'],[RO.length,'rarities'],[M.length,'mutations'],[AO.length,'areas to explore'],[NETS.length,'nets to unlock'],[Q.length,'quest givers'],['20–100','bag slots'],['3','leaderboards']]);
 const card=b=>`<a class="bugcard" href="#${b.id}" style="--rc:${R[b.rar].c}">${bugSvg(b)}<b>${b.name}</b><span class="pill">${b.rar}</span><div class="meta">${fmt(b.val)} coins · ${timeName(b.time)}<br>${b.areas.map(a=>A[a].n).join(', ')}</div></a>`;
 $('legends').innerHTML=B.filter(b=>R[b.rar].o>=5).map(card).join('');
 
@@ -919,7 +934,7 @@ $('qgrid').innerHTML=Q.map((q,i)=>{
 $('bountytable').innerHTML=`<thead><tr><th>Quest giver</th><th>Bug</th><th>Bring</th><th>Reward</th></tr></thead><tbody>`+
  Q.flatMap(q=>B.filter(b=>BC[b.rar]&&q.ba.some(a=>b.areas.includes(a))).sort((x,y)=>R[x.rar].o-R[y.rar].o||x.val-y.val)
   .map(b=>`<tr><td>${q.i} ${q.n}</td><td><a href="#${b.id}">${b.name}</a> <span class="pill" style="--rc:${R[b.rar].c}">${b.rar}</span></td><td>${BC[b.rar]}</td><td>${fmt(bountyPay(b))} coins</td></tr>`)).join('')+'</tbody>';
-facts('bagfacts',[['100','bag slots'],['4','ways to sort'],['3','ways to sell'],['⭐','starred bugs are never sold']]);
+facts('bagfacts',[['20–100','bag slots'],['4','ways to sort'],['3','ways to sell'],['⭐','starred bugs are never sold']]);
 
 /* day/night */
 const mini=b=>`<a href="#${b.id}" style="display:flex;align-items:center;gap:10px;padding:4px 0;text-decoration:none;color:inherit;font-weight:700"><span style="width:44px;height:44px;flex:none;display:block">${bugSvg(b)}</span>${b.name}<span class="pill" style="--rc:${R[b.rar].c};margin-left:auto">${b.rar}</span></a>`;
@@ -958,7 +973,7 @@ addEventListener('hashchange',route);route();
 
 /* search */
 const idx=[...B.map(b=>({t:b.name,s:b.rar+' bug · '+b.areas.map(a=>A[a].n).join(', '),h:b.id,b})),...pages.map(p=>({t:document.querySelector(`#nav a[href="#${p}"]`).textContent.trim(),s:'Page',h:p})),
- ...NETS.map(n=>({t:n[0],s:'Net',h:'nets'})),...AO.map(a=>({t:A[a].n,s:'Area',h:'areas'})),...T.map(t=>({t:t[0],s:'Title · '+fmt(t[1])+'+ bugs',h:'titles'})),{t:'Developer',s:'Title · game owner',h:'titles'},{t:'JadenAspen',s:'Staff · Owner',h:'staff'},{t:'Music and sounds',s:'How to play',h:'how-to-play'},...Q.map(q=>({t:q.n,s:'Quest giver · '+q.t,h:'quests'})),{t:'Tutorial',s:'Quests',h:'quests'},{t:'Initial Supporter',s:'Special title',h:'titles'},{t:'Mythic Hunter',s:'Special title',h:'titles'},{t:'Mutation Master',s:'Special title',h:'titles'},{t:'Settings',s:'How to play',h:'how-to-play'},{t:'Sprint',s:'How to play',h:'how-to-play'},{t:'Bounties',s:'Quests',h:'quests'},{t:'Bug Buyer',s:'Bag & selling',h:'bag'},{t:'Favourites',s:'Bag & selling',h:'bag'},...SKINS.map(k=>({t:k.n+' net skin',s:'Net skin · '+k.how.replace('.',''),h:'nets'})),{t:'All-Time Top Catchers',s:'Leaderboard',h:'leaderboards'},...M.map(m=>({t:m.n+' mutation',s:'Mutation · ×'+m.m+' coins',h:'mutations'}))];
+ ...NETS.map(n=>({t:n[0],s:'Net',h:'nets'})),...AO.map(a=>({t:A[a].n,s:'Area',h:'areas'})),...T.map(t=>({t:t[0],s:'Title · '+fmt(t[1])+'+ bugs',h:'titles'})),{t:'Developer',s:'Title · game owner',h:'titles'},{t:'JadenAspen',s:'Staff · Owner',h:'staff'},{t:'Music and sounds',s:'How to play',h:'how-to-play'},...Q.map(q=>({t:q.n,s:'Quest giver · '+q.t,h:'quests'})),{t:'Tutorial',s:'Quests',h:'quests'},{t:'Initial Supporter',s:'Special title',h:'titles'},{t:'Mythic Hunter',s:'Special title',h:'titles'},{t:'Mutation Master',s:'Special title',h:'titles'},{t:'Settings',s:'How to play',h:'how-to-play'},{t:'Sprint',s:'How to play',h:'how-to-play'},{t:'Bounties',s:'Quests',h:'quests'},{t:'Bug Buyer',s:'Bag & selling',h:'bag'},{t:'Bag Maker',s:'Bag & selling',h:'bag'},{t:'Bag sizes',s:'Bag & selling',h:'bag'},{t:'Favourites',s:'Bag & selling',h:'bag'},...SKINS.map(k=>({t:k.n+' net skin',s:'Net skin · '+k.how.replace('.',''),h:'nets'})),{t:'All-Time Top Catchers',s:'Leaderboard',h:'leaderboards'},...M.map(m=>({t:m.n+' mutation',s:'Mutation · ×'+m.m+' coins',h:'mutations'}))];
 const q=$('q'),res=$('res');let sel=0,hits=[];
 function showRes(){
   const v=q.value.trim().toLowerCase();
