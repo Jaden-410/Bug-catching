@@ -159,8 +159,8 @@ footer .cbtn svg{width:20px;height:20px}
   </div>
   <h1 style="margin-top:22px">Welcome to the Bug Catching Wiki</h1>
   <p class="lead"><b>Bug Catching</b> is a Roblox game where you explore a sunny world with a bug net and catch the bugs that crawl, hop and fly around you. Your catches go into your bag, and you sell them at the shop for coins. Rare mutated bugs are worth up to 25 times more. Help the quest givers, upgrade your net, open four big areas one after another and fill your Bug Journal with every species.</p>
-  <a class="news" href="#quests"><span class="newsbadge">New</span><span><b>A better start!</b> Rosa now pays 250 coins after the tutorial, just right for the Sturdy Net (250 coins, no bugs). Quests show where and when to find each bug, finishing a quest is a big moment, and Sell all keeps the bugs you still need.</span></a>
-  <a class="news" href="#quests" style="margin-top:10px"><span class="newsbadge">New</span><span><b>The Quests update is here!</b> Bags and selling, five quest givers with bounties, much bigger outer areas, net upgrades that need bugs, Gold, Silver and Bronze net skins and an all-time leaderboard. Everyone starts fresh.</span></a>
+  <a class="news" href="#nets"><span class="newsbadge">New</span><span><b>The Traveling Merchant is here!</b> Every 30 minutes he sets up his cart in another area with three net skins for sale. There are 12 to collect, each with its own shape and effects. The leaderboard skins have a new look too.</span></a>
+  <a class="news" href="#quests" style="margin-top:10px"><span class="newsbadge">New</span><span><b>A better start!</b> Rosa now pays 250 coins after the tutorial, just right for the Sturdy Net (250 coins, no bugs). Quests show where and when to find each bug, finishing a quest is a big moment, and Sell all keeps the bugs you still need.</span></a>
   <div class="facts" id="homefacts"></div>
   <h2>Start here</h2>
   <div class="cols">
@@ -169,7 +169,7 @@ footer .cbtn svg{width:20px;height:20px}
     <a class="card" href="#bag"><h3>Bag &amp; selling</h3>Bag sizes, favourites, sorting, showing off bugs and the Bug Buyer.</a>
     <a class="card" href="#bugs"><h3>All bugs</h3>Every species with where to find it, what it sells for and how hard it is to catch.</a>
     <a class="card" href="#areas"><h3>Areas</h3>Four free areas, then the Jungle, Peaks, Volcano and Grotto, opened in order.</a>
-    <a class="card" href="#nets"><h3>Nets &amp; shop</h3>All nine nets, the coins and bugs each upgrade needs, and net skins.</a>
+    <a class="card" href="#nets"><h3>Nets &amp; shop</h3>All nine nets, the coins and bugs each upgrade needs, net skins and the Traveling Merchant.</a>
     <a class="card" href="#leaderboards"><h3>Leaderboards</h3>Win a Gold, Silver or Bronze net skin every 12 hours, or climb the all-time board.</a>
     <a class="card" href="#titles"><h3>Titles</h3>Pick the title over your head: rank titles, special titles and how to earn them.</a>
     <a class="card" href="#mutations"><h3>Mutations</h3>Big, Shiny, Golden, Shadow, Glitched, Rainbow and Cosmic bugs, and what they pay.</a>
@@ -210,7 +210,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
       <tr><td>Sell bugs</td><td><kbd>E</kbd> at the Bug Buyer's stand</td><td>Tap the Bug Buyer's prompt</td></tr>
       <tr><td>Use a stand in the plaza</td><td><kbd>E</kbd></td><td>Tap the prompt</td></tr>
       <tr><td>Unlock a gate</td><td>Hold <kbd>E</kbd> at the gate</td><td>Hold the prompt</td></tr>
-      <tr><td>Sprint</td><td>Hold <kbd>Shift</kbd>, or click 🏃</td><td>Tap 🏃 (tap again to walk)</td></tr>
+      <tr><td>Sprint</td><td>Hold <kbd>Shift</kbd></td><td>Tap 🏃 (tap again to walk)</td></tr>
       <tr><td>Settings</td><td>⚙️ button</td><td>⚙️ button</td></tr>
       <tr><td>Music and nature sounds on or off</td><td><kbd>M</kbd>, or in ⚙️ Settings</td><td>In ⚙️ Settings</td></tr>
     </tbody>
@@ -222,7 +222,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <li><b>Left side:</b> the Journal, Bag and Shop buttons, and the ⚙️ settings button.</li>
     <li><b>Chat:</b> big moments are announced here: rare catches, new titles, finished quests, leaderboard winners, nightfall and morning.</li>
     <li><b>Bottom middle:</b> the “in reach” hint and the net countdown.</li>
-    <li><b>Bottom right:</b> the 🏃 sprint button. On phones and tablets it sits just above the jump button.</li>
+    <li><b>Bottom right</b> (phones and tablets only): the 🏃 sprint button, just above the jump button.</li>
     <li><b>Over players:</b> each player's name, with their chosen <a href="#titles">title</a> just above it.</li>
     <li><b>Over quest givers:</b> ❗ means they have something for you, ❓ means you have every bug they asked for.</li>
   </ul>
@@ -235,11 +235,12 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
       <tr><td>🎵 Music</td><td>Turns the music and the nature sounds on or off. Sound effects stay on.</td></tr>
       <tr><td>💬 Pop-up messages</td><td>Turns off the catch messages and tips at the top of the screen. Answers to buttons you press, like “You need 200 more coins”, still show.</td></tr>
       <tr><td>✨ Bug effects</td><td>Turns off the sparkles, glows and particles on bugs, and the sparkle when one is caught. Handy on slower devices.</td></tr>
+      <tr><td>🎯 Goal box</td><td>Hides the box at the top with your quest or next goal.</td></tr>
       <tr><td>🙈 Hide UI</td><td>Hides everything except the ⚙️ button, great for screenshots. Tap ⚙️ and switch it off to bring everything back.</td></tr>
     </tbody>
   </table></div>
   <h2>Sprinting</h2>
-  <p>Sprinting takes you from Roblox's normal walking speed of 16 to <b>25</b> studs a second. On a computer, hold <kbd>Shift</kbd>, or click the 🏃 button to keep sprinting. On a phone or tablet, tap 🏃 to start and tap it again to walk. On a controller, press the left stick.</p>
+  <p>Sprinting takes you from Roblox's normal walking speed of 16 to <b>25</b> studs a second. On a computer, hold <kbd>Shift</kbd>. On a phone or tablet, tap 🏃 to start and tap it again to walk. On a controller, press the left stick.</p>
   <h2>Music and sounds</h2>
   <ul>
     <li><b>Music:</b> three calm tracks play on a loop, including Roblox's own gentle chime tune.</li>
@@ -537,8 +538,20 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <li>Earlier nets show “Traded in”. Your skin stays on when you upgrade.</li>
   </ul>
   <h2>Net skins</h2>
-  <p>Skins change how your net looks, not how it works. They fit every net and you keep them forever. Win them on the 12-hour <a href="#leaderboards">leaderboards</a>, then put one on or take it off in the shop's Net skins section.</p>
+  <p>Skins change how your net looks, not how it works. They fit every net and you keep them forever. Win three of them on the 12-hour <a href="#leaderboards">leaderboards</a> and buy twelve more from the Traveling Merchant. Put one on or take it off in the shop, which lists all of them.</p>
+  <h3>Leaderboard prizes</h3>
   <div class="cols" id="skins"></div>
+  <h2>The Traveling Merchant</h2>
+  <p><img src="bugs/merchant-cart.webp" alt="The Traveling Merchant's cart: a wooden wagon with a teal and white striped canopy and three nets standing on the counter" loading="lazy" style="display:block;width:100%;max-width:520px;height:auto;margin:0 auto"></p>
+  <ul>
+    <li>He moves to another <a href="#areas">area</a> every <b>30 minutes</b>, on the hour and at half past. A message in the chat says where he is and what he sells.</li>
+    <li>He can turn up in any of the eight areas, next to the path. You need to have an area unlocked to reach him there.</li>
+    <li>He has <b>three net skins</b> each time, for <b>100,000 coins</b> each. The three nets for sale stand on his cart.</li>
+    <li>All 12 skins come by once every 2 hours, in a new random order each time.</li>
+    <li>He's in the same place with the same skins in every server, so switching servers won't change what he sells.</li>
+    <li>The Net Shop shows which skins are on sale right now and where he is. You can only buy them at his cart.</li>
+  </ul>
+  <div class="cols" id="mskins"></div>
   <h2>What the stats mean</h2>
   <ul>
     <li><b>Reach</b> is how far away (in studs) a bug can be when you swing. The game picks the closest bug in reach.</li>
@@ -658,7 +671,7 @@ a.staff:hover{transform:translateY(-2px)}
     <div class="pod" style="background:#ffcd32;height:190px"><b>1st</b>🥇 Gold net skin</div>
     <div class="pod" style="background:#e1965a;height:120px"><b>3rd</b>🥉 Bronze net skin</div>
   </div>
-  <p>Both 12-hour boards give rewards, so you can win on each. Skins are yours forever and fit every net. The Gold skin sparkles. Put one on in the shop: see <a href="#nets">Net skins</a>.</p>
+  <p>Both 12-hour boards give rewards, so you can win on each. Skins are yours forever and fit every net. Each has its own shape and effects. Put one on in the shop: see <a href="#nets">Net skins</a>.</p>
   <h2>All-time badges</h2>
   <p>The top 10 players on the all-time board get a <b>🏆 All-Time #1</b> to <b>#10</b> line above their <a href="#titles">title</a>, which everyone in the server can see. It updates as the board changes.</p>
   <h2>When do they reset?</h2>
@@ -729,7 +742,9 @@ const Q=[
 const QBY=Object.fromEntries(Q.map(q=>[q.id,q]));
 const BC={Common:8,Uncommon:5,Rare:3,Epic:1};
 const bountyPay=b=>Math.max(10,Math.floor(b.val*BC[b.rar]*2.5/10+.5)*10);
-const SKINS=[{n:'Gold',i:'🥇',col:'#ffc82d',how:'Win 1st place on a 12-hour leaderboard.',look:'Shiny gold foil that sparkles.'},{n:'Silver',i:'🥈',col:'#cdd7e4',how:'Win 2nd place on a 12-hour leaderboard.',look:'Shiny silver foil.'},{n:'Bronze',i:'🥉',col:'#cd7f3c',how:'Win 3rd place on a 12-hour leaderboard.',look:'Shiny bronze foil.'}];
+const SKINS=[{n:'Gold',i:'🥇',col:'#ffc82d',how:'Win 1st place on a 12-hour leaderboard.',look:'A crown, a golden laurel wreath and rubies, with golden twinkles.'},{n:'Silver',i:'🥈',col:'#cdd7e4',how:'Win 2nd place on a 12-hour leaderboard.',look:'Feathered wings and sapphires, with drifting feathers.'},{n:'Bronze',i:'🥉',col:'#cd7f3c',how:'Win 3rd place on a 12-hour leaderboard.',look:'Clockwork gears and pipes, with sparks and little puffs of steam.'}];
+const MSKINS=[['Honeycomb','🍯','#f0a01e','Dripping with honey, with bees buzzing around it.'],['Spider Silk','🕸️','#8c50c8','A real web that glints, with its spider still on it.'],['Monarch','🦋','#fa8c1e','Butterfly wings that leave orange flecks behind.'],['Blossom','🌸','#ffa5c8','A flowering branch that drops pink petals.'],['Snowflake','❄️','#96d7ff','Ice crystals, falling snow and a cold glow.'],['Magma','🌋','#ff6e19','Glowing lava, dark rock and rising embers.'],['Candy Cane','🍬','#e1323c','Stripes, gumdrops and a shower of sprinkles.'],['Firefly Lantern','🏮','#5f964b','Jars of fireflies that light your way.'],['Stargazer','🌙','#4a42a0','A moon, a planet and a trail of stars.'],['Coral Reef','🐚','#3cbebe','Coral, pearls and bubbles floating up.'],['Thunderstorm','⛈️','#586484','A tiny storm with rain and lightning flashes.'],['Pixel','👾','#7d5aeb','Made of squares, and some are glitching off.']];
+const skinPic=n=>`<img src="bugs/skin-${n.toLowerCase().replace(/ /g,'-')}.webp" alt="${n} net skin" width="300" height="460" loading="lazy" style="display:block;width:auto;height:200px;margin:0 auto 8px">`;
 const M=[{n:'Big',c:.1,m:1.5,col:'#78dc78',d:'60% bigger than normal.'},{n:'Shiny',c:.05,m:2,col:'#cfe3ff',d:'Twinkles with little white stars.'},{n:'Golden',c:.025,m:3,col:'#ffcd32',d:'Made of shining gold.'},{n:'Shadow',c:.03,m:4,night:1,col:'#965ae6',d:'Pitch black with glowing purple eyes. Night only.'},{n:'Glitched',c:.01,m:5,col:'#00e08c',d:'Flickers between random neon colours.'},{n:'Rainbow',c:.004,m:10,col:'#ff78c8',d:'Cycles through every colour of the rainbow.'},{n:'Cosmic',c:.001,m:25,col:'#6e8cff',d:'A glowing piece of outer space, trailing stars.'}];
 const B=[
 ['Ladybug','Common',5,'crawler','any',['Meadow','Forest'],.8,3,.92,.10,'#d72323','#191919',{spots:1},'A tiny red beetle with lucky black spots.'],
@@ -930,7 +945,8 @@ $('netrow').innerHTML=NETS.map(n=>`<figure style="--nc:${n[5]}"><img src="${netP
 const needTxt=needs=>needs.map(([x,c])=>`<a class="need" href="#${BN[x].id}">${bugSvg(BN[x])}${c}× ${x}</a>`).join('');
 $('nettable').innerHTML=`<thead><tr><th>Net</th><th>Coins</th><th>Bugs needed</th><th>Reach</th><th>Catch bonus</th><th>Swing time</th></tr></thead><tbody>`+
  NETS.map(n=>`<tr><td><img class="netimg" src="${netPic(n)}" alt="" loading="lazy"><b>${n[0]}</b></td><td>${n[1]?fmt(n[1]):'Free (starter)'}</td><td>${n[6].length?needTxt(n[6]):'—'}</td><td>${n[2]} studs</td><td>+${pct(n[3])}</td><td>${n[4]} s</td></tr>`).join('')+'</tbody>';
-$('skins').innerHTML=SKINS.map(k=>`<div class="card skin" style="--kc:${k.col}"><span class="sk">${k.i}</span><h3>${k.n} net skin</h3>${k.look}<br><span class="note">${k.how}</span></div>`).join('');
+$('skins').innerHTML=SKINS.map(k=>`<div class="card skin" style="--kc:${k.col}">${skinPic(k.n)}<h3>${k.i} ${k.n}</h3>${k.look}<br><span class="note">${k.how}</span></div>`).join('');
+$('mskins').innerHTML=MSKINS.map(k=>`<div class="card skin" style="--kc:${k[2]}">${skinPic(k[0])}<h3>${k[1]} ${k[0]}</h3>${k[3]}</div>`).join('');
 $('chancetable').innerHTML=`<thead><tr><th>Bug</th>${NETS.map(n=>`<th>${n[0].replace(' Net','')}</th>`).join('')}</tr></thead><tbody>`+
  B.map(b=>`<tr><td><a href="#${b.id}">${b.name}</a></td>${NETS.map(n=>`<td>${pct(Math.min(.98,Math.max(.05,b.catch+n[3])))}</td>`).join('')}</tr>`).join('')+'</tbody>';
 
@@ -983,7 +999,7 @@ addEventListener('hashchange',route);route();
 
 /* search */
 const idx=[...B.map(b=>({t:b.name,s:b.rar+' bug · '+b.areas.map(a=>A[a].n).join(', '),h:b.id,b})),...pages.map(p=>({t:document.querySelector(`#nav a[href="#${p}"]`).textContent.trim(),s:'Page',h:p})),
- ...NETS.map(n=>({t:n[0],s:'Net',h:'nets'})),...AO.map(a=>({t:A[a].n,s:'Area',h:'areas'})),...T.map(t=>({t:t[0],s:'Title · '+fmt(t[1])+'+ bugs',h:'titles'})),{t:'Developer',s:'Title · game owner',h:'titles'},{t:'JadenAspen',s:'Staff · Owner',h:'staff'},{t:'Music and sounds',s:'How to play',h:'how-to-play'},...Q.map(q=>({t:q.n,s:'Quest giver · '+q.t,h:'quests'})),{t:'Tutorial',s:'Quests',h:'quests'},{t:'Initial Supporter',s:'Special title',h:'titles'},...ST.slice(1,-1).map(t=>({t:t[0],s:'Special title',h:'titles'})),{t:'Settings',s:'How to play',h:'how-to-play'},{t:'Sprint',s:'How to play',h:'how-to-play'},{t:'Bounties',s:'Quests',h:'quests'},{t:'Bug Buyer',s:'Bag & selling',h:'bag'},{t:'Bag Maker',s:'Bag & selling',h:'bag'},{t:'Bag sizes',s:'Bag & selling',h:'bag'},{t:'Favourites',s:'Bag & selling',h:'bag'},...SKINS.map(k=>({t:k.n+' net skin',s:'Net skin · '+k.how.replace('.',''),h:'nets'})),{t:'All-Time Top Catchers',s:'Leaderboard',h:'leaderboards'},...M.map(m=>({t:m.n+' mutation',s:'Mutation · ×'+m.m+' coins',h:'mutations'}))];
+ ...NETS.map(n=>({t:n[0],s:'Net',h:'nets'})),{t:'Traveling Merchant',s:'Net skins',h:'nets'},...SKINS.map(k=>({t:k.n+' net skin',s:'Leaderboard prize',h:'nets'})),...MSKINS.map(k=>({t:k[0]+' net skin',s:'Traveling Merchant',h:'nets'})),...AO.map(a=>({t:A[a].n,s:'Area',h:'areas'})),...T.map(t=>({t:t[0],s:'Title · '+fmt(t[1])+'+ bugs',h:'titles'})),{t:'Developer',s:'Title · game owner',h:'titles'},{t:'JadenAspen',s:'Staff · Owner',h:'staff'},{t:'Music and sounds',s:'How to play',h:'how-to-play'},...Q.map(q=>({t:q.n,s:'Quest giver · '+q.t,h:'quests'})),{t:'Tutorial',s:'Quests',h:'quests'},{t:'Initial Supporter',s:'Special title',h:'titles'},...ST.slice(1,-1).map(t=>({t:t[0],s:'Special title',h:'titles'})),{t:'Settings',s:'How to play',h:'how-to-play'},{t:'Sprint',s:'How to play',h:'how-to-play'},{t:'Bounties',s:'Quests',h:'quests'},{t:'Bug Buyer',s:'Bag & selling',h:'bag'},{t:'Bag Maker',s:'Bag & selling',h:'bag'},{t:'Bag sizes',s:'Bag & selling',h:'bag'},{t:'Favourites',s:'Bag & selling',h:'bag'},...SKINS.map(k=>({t:k.n+' net skin',s:'Net skin · '+k.how.replace('.',''),h:'nets'})),{t:'All-Time Top Catchers',s:'Leaderboard',h:'leaderboards'},...M.map(m=>({t:m.n+' mutation',s:'Mutation · ×'+m.m+' coins',h:'mutations'}))];
 const q=$('q'),res=$('res');let sel=0,hits=[];
 function showRes(){
   const v=q.value.trim().toLowerCase();
