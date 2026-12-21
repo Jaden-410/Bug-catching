@@ -85,6 +85,7 @@ section[data-page]{display:none}section[data-page].show{display:block}
   <a href="#how-to-play" title="How to play" style="--ic:#e0752b"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="10" rx="5"/><path d="M8 11v4M6 13h4"/><circle cx="15.5" cy="12" r=".6" fill="currentColor"/><circle cx="17.5" cy="14" r=".6" fill="currentColor"/></svg><span>How to play</span></a>
   <a href="#quests" title="Quests" style="--ic:#b5482a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M12 8v3.6"/><circle cx="12" cy="14.2" r=".7" fill="currentColor"/></svg><span>Quests</span></a>
   <a href="#bag" title="Bag &amp; selling" style="--ic:#2f8f86"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 7V5.5a3.5 3.5 0 0 1 7 0V7"/><rect x="4.5" y="7" width="15" height="14" rx="4"/><path d="M9 13h6v4H9z"/></svg><span>Bag &amp; selling</span></a>
+  <a href="#glasshouse" title="Glasshouse" style="--ic:#3f9e78"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21v-8a8 8 0 0 1 16 0v8z"/><path d="M12 5v16M4 13h16M8 6.5V21M16 6.5V21"/></svg><span>Glasshouse</span></a>
   <a href="#bugs" title="All bugs" style="--ic:#d72323"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="14" rx="5" ry="6"/><path d="M12 8v12"/><path d="M9 8a3 3 0 0 1 6 0"/><path d="M10 6 8 3M14 6l2-3M7 12H4M17 12h3M7 16l-3 1M17 16l3 1"/></svg><span>All bugs</span></a>
   <a href="#mutations" title="Mutations" style="--ic:#8a4fd8"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.6L12 15l-1.8-4.4L5.5 9l4.7-1.4z"/><path d="M18 15l.8 2 2 .8-2 .7L18 21l-.8-2.5-2-.7 2-.8z"/></svg><span>Mutations</span></a>
   <a href="#titles" title="Titles" style="--ic:#d9a011"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M9 13.5 7.5 21l4.5-2.5 4.5 2.5-1.5-7.5"/><path d="M12 6.5l.8 1.6 1.7.2-1.3 1.2.3 1.7-1.5-.8-1.5.8.3-1.7-1.3-1.2 1.7-.2z"/></svg><span>Titles</span></a>
@@ -159,8 +160,8 @@ footer .cbtn svg{width:20px;height:20px}
   </div>
   <h1 style="margin-top:22px">Welcome to the Bug Catching Wiki</h1>
   <p class="lead"><b>Bug Catching</b> is a Roblox game where you explore a sunny world with a bug net and catch the bugs that crawl, hop and fly around you. Your catches go into your bag, and you sell them at the shop for coins. Rare mutated bugs are worth up to 25 times more. Help the quest givers, upgrade your net, open four big areas one after another and fill your Bug Journal with every species.</p>
-  <a class="news" href="#nets"><span class="newsbadge">New</span><span><b>The Traveling Merchant is here!</b> Every 30 minutes he sets up his cart in another area with three net skins for sale. There are 12 to collect, each with its own shape and effects. The leaderboard skins have a new look too.</span></a>
-  <a class="news" href="#quests" style="margin-top:10px"><span class="newsbadge">New</span><span><b>A better start!</b> Rosa now pays 250 coins after the tutorial, just right for the Sturdy Net (250 coins, no bugs). Quests show where and when to find each bug, finishing a quest is a big moment, and Sell all keeps the bugs you still need.</span></a>
+  <a class="news" href="#glasshouse"><span class="newsbadge">New</span><span><b>Your own Glasshouse!</b> Every player gets a glass dome next to the plaza. Show off your favourite bugs in it, and visitors leave you coins, even while you're offline.</span></a>
+  <a class="news" href="#nets" style="margin-top:10px"><span class="newsbadge">New</span><span><b>The Traveling Merchant is here!</b> Every 30 minutes he sets up his cart in another area with three net skins for sale. There are 12 to collect, each with its own shape and effects. The leaderboard skins have a new look too.</span></a>
   <div class="facts" id="homefacts"></div>
   <h2>Start here</h2>
   <div class="cols">
@@ -169,6 +170,7 @@ footer .cbtn svg{width:20px;height:20px}
     <a class="card" href="#bag"><h3>Bag &amp; selling</h3>Bag sizes, favourites, sorting, showing off bugs and the Bug Buyer.</a>
     <a class="card" href="#bugs"><h3>All bugs</h3>Every species with where to find it, what it sells for and how hard it is to catch.</a>
     <a class="card" href="#areas"><h3>Areas</h3>Four free areas, then the Jungle, Peaks, Volcano and Grotto, opened in order.</a>
+    <a class="card" href="#glasshouse"><h3>Glasshouse</h3>Your own glass dome to show off bugs and earn coins while you're away.</a>
     <a class="card" href="#nets"><h3>Nets &amp; shop</h3>All nine nets, the coins and bugs each upgrade needs, net skins and the Traveling Merchant.</a>
     <a class="card" href="#leaderboards"><h3>Leaderboards</h3>Win a Gold, Silver or Bronze net skin every 12 hours, or climb the all-time board.</a>
     <a class="card" href="#titles"><h3>Titles</h3>Pick the title over your head: rank titles, special titles and how to earn them.</a>
@@ -262,7 +264,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <li>The Bug Journal shows a 3D model of every bug you've caught. Bugs you haven't caught yet are dark silhouettes. Every card says where (and when) to find the bug, even after you've caught it.</li>
   </ul>
   <h2>Saving</h2>
-  <p>Your coins, bag, favourites, nets, net skins, quests, bounties, unlocked areas, mutations, Journal and leaderboard scores are saved automatically every 2 minutes and when you leave.</p>
+  <p>Your coins, bag, favourites, nets, net skins, quests, bounties, unlocked areas, mutations, Glasshouse, Journal and leaderboard scores are saved automatically every 2 minutes and when you leave.</p>
   <p class="note">The Quests update started everyone fresh, so progress from before it doesn't carry over.</p>
 </section>
 
@@ -394,6 +396,41 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
 .pill{display:inline-block;font-size:13px;font-weight:800;padding:2px 10px;border-radius:999px;background:var(--rc);color:#1d1d1d}
 .meta{font-size:14px;color:var(--mute);margin-top:4px}
 </style>
+<section data-page="glasshouse">
+  <h1>Glasshouse</h1>
+  <p class="lead">Every player has their own Glasshouse: a glass dome with a tiny world inside, right next to the plaza. Your favourite bugs live in it for everyone to see, and they earn you coins, even while you're offline.</p>
+  <p><img src="bugs/glasshouse.webp" alt="A Glasshouse: a glass dome with a tree, flowers and six bugs inside, a wooden fence around it and a blue mailbox" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:0 auto"></p>
+  <h2>Finding yours</h2>
+  <ul>
+    <li>You get a plot when you join a server, so it can be in a different place each time. Your bugs always come along.</li>
+    <li>Look for the 🏡 floating over it, and the sign with your name by the fence.</li>
+    <li>Walk up to the blue <b>mailbox</b> and press <kbd>E</kbd> (or tap the prompt) to open your Glasshouse.</li>
+  </ul>
+  <h2>Showing off bugs</h2>
+  <ul>
+    <li>Pick an empty spot, then choose any bug from your bag. Beetles crawl around, grasshoppers hop, and butterflies and dragonflies fly.</li>
+    <li>Bugs in your Glasshouse <b>don't take up space</b> in your bag. They can't be sold and quests won't use them.</li>
+    <li>You can take a bug back at any time, even when your bag is full.</li>
+    <li>You start with <b>3 spots</b> and can buy 3 more:</li>
+  </ul>
+  <div class="scroll"><table class="stack"><thead><tr><th>Spot</th><th>Price</th></tr></thead><tbody>
+    <tr><td>1 to 3</td><td>Free</td></tr><tr><td>4</td><td>5,000 coins</td></tr><tr><td>5</td><td>25,000 coins</td></tr><tr><td>6</td><td>100,000 coins</td></tr>
+  </tbody></table></div>
+  <h2>Coins in the mailbox</h2>
+  <p>Visitors leave coins for every bug on show. It depends on how rare the bug is, and a mutated bug earns <b>1.5 times</b> as much.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Rarity</th><th>Coins an hour</th><th>With a mutation</th></tr></thead><tbody>
+    <tr><td>Common</td><td>10</td><td>15</td></tr><tr><td>Uncommon</td><td>20</td><td>30</td></tr><tr><td>Rare</td><td>40</td><td>60</td></tr><tr><td>Epic</td><td>80</td><td>120</td></tr><tr><td>Legendary</td><td>150</td><td>225</td></tr><tr><td>Mythic</td><td>300</td><td>450</td></tr>
+  </tbody></table></div>
+  <ul>
+    <li>The mailbox fills for up to <b>8 hours</b>, whether you're playing or not. Then it's full, and you need to empty it before it earns more.</li>
+    <li>A pile of coins under the mailbox means there's something to collect.</li>
+    <li>Which mutation a bug has makes no difference here, so a Big bug earns as much as a Cosmic one of the same rarity.</li>
+    <li>These coins don't count for the 12-hour <a href="#leaderboards">Most Coins leaderboard</a>.</li>
+  </ul>
+  <h2>Visiting others</h2>
+  <p>You can walk into anyone's Glasshouse. Use the mailbox to leave a ❤️ like, once a day for each player. The sign shows how many likes a Glasshouse has.</p>
+  <p><img src="bugs/glasshouse-inside.webp" alt="Inside a Glasshouse in the game: a Celestial Beetle and a Hercules Beetle walking on the moss, a Jade Dragonfly and a Cosmic Luna Moth flying" loading="lazy" style="display:block;width:100%;max-width:720px;height:auto;margin:0 auto;border-radius:16px"></p>
+</section>
 <section data-page="bugs">
   <h1>All bugs</h1>
   <p class="lead">There are <span class="nbugs">39</span> species in 6 rarities across 8 areas. Rarer bugs are worth more but are harder to catch and quicker to run away.</p>
@@ -510,6 +547,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
   <h2>Around the map</h2>
   <ul>
     <li>The four outer areas are each about 390 by 310 studs, more than three times the size of a starting area, so there's room for a whole server to spread out.</li>
+    <li>Eight plots around the plaza, between the paths, are for the players' <a href="#glasshouse">Glasshouses</a>.</li>
     <li>Each outer area has a camp just inside its gate, with a tent, a campfire and that area's <a href="#quests">quest giver</a>.</li>
     <li>The ground rolls with gentle hills, and the dirt paths follow it up and down.</li>
     <li>Rocky mountain ranges ring the whole map, with snow on the high tops (and dark rock by the volcano), and giant trees just outside every fence.</li>
@@ -984,7 +1022,7 @@ $('clear').addEventListener('click',()=>{got={};try{localStorage.removeItem(KEY)
 drawChecks();
 
 /* routing */
-const pages=['home','how-to-play','quests','bag','bugs','mutations','titles','leaderboards','staff','areas','nets','day-night','mechanics','checklist'];
+const pages=['home','how-to-play','quests','bag','glasshouse','bugs','mutations','titles','leaderboards','staff','areas','nets','day-night','mechanics','checklist'];
 function route(){
   const h=location.hash.slice(1)||'home',bug=B.find(b=>b.id===h);
   const page=bug?'bug':pages.includes(h)?h:'home';
@@ -999,7 +1037,7 @@ addEventListener('hashchange',route);route();
 
 /* search */
 const idx=[...B.map(b=>({t:b.name,s:b.rar+' bug · '+b.areas.map(a=>A[a].n).join(', '),h:b.id,b})),...pages.map(p=>({t:document.querySelector(`#nav a[href="#${p}"]`).textContent.trim(),s:'Page',h:p})),
- ...NETS.map(n=>({t:n[0],s:'Net',h:'nets'})),{t:'Traveling Merchant',s:'Net skins',h:'nets'},...SKINS.map(k=>({t:k.n+' net skin',s:'Leaderboard prize',h:'nets'})),...MSKINS.map(k=>({t:k[0]+' net skin',s:'Traveling Merchant',h:'nets'})),...AO.map(a=>({t:A[a].n,s:'Area',h:'areas'})),...T.map(t=>({t:t[0],s:'Title · '+fmt(t[1])+'+ bugs',h:'titles'})),{t:'Developer',s:'Title · game owner',h:'titles'},{t:'JadenAspen',s:'Staff · Owner',h:'staff'},{t:'Music and sounds',s:'How to play',h:'how-to-play'},...Q.map(q=>({t:q.n,s:'Quest giver · '+q.t,h:'quests'})),{t:'Tutorial',s:'Quests',h:'quests'},{t:'Initial Supporter',s:'Special title',h:'titles'},...ST.slice(1,-1).map(t=>({t:t[0],s:'Special title',h:'titles'})),{t:'Settings',s:'How to play',h:'how-to-play'},{t:'Sprint',s:'How to play',h:'how-to-play'},{t:'Bounties',s:'Quests',h:'quests'},{t:'Bug Buyer',s:'Bag & selling',h:'bag'},{t:'Bag Maker',s:'Bag & selling',h:'bag'},{t:'Bag sizes',s:'Bag & selling',h:'bag'},{t:'Favourites',s:'Bag & selling',h:'bag'},...SKINS.map(k=>({t:k.n+' net skin',s:'Net skin · '+k.how.replace('.',''),h:'nets'})),{t:'All-Time Top Catchers',s:'Leaderboard',h:'leaderboards'},...M.map(m=>({t:m.n+' mutation',s:'Mutation · ×'+m.m+' coins',h:'mutations'}))];
+ ...NETS.map(n=>({t:n[0],s:'Net',h:'nets'})),{t:'Glasshouse',s:'Your own bug house',h:'glasshouse'},{t:'Bug hut',s:'Glasshouse',h:'glasshouse'},{t:'Offline coins',s:'Glasshouse',h:'glasshouse'},{t:'Traveling Merchant',s:'Net skins',h:'nets'},...SKINS.map(k=>({t:k.n+' net skin',s:'Leaderboard prize',h:'nets'})),...MSKINS.map(k=>({t:k[0]+' net skin',s:'Traveling Merchant',h:'nets'})),...AO.map(a=>({t:A[a].n,s:'Area',h:'areas'})),...T.map(t=>({t:t[0],s:'Title · '+fmt(t[1])+'+ bugs',h:'titles'})),{t:'Developer',s:'Title · game owner',h:'titles'},{t:'JadenAspen',s:'Staff · Owner',h:'staff'},{t:'Music and sounds',s:'How to play',h:'how-to-play'},...Q.map(q=>({t:q.n,s:'Quest giver · '+q.t,h:'quests'})),{t:'Tutorial',s:'Quests',h:'quests'},{t:'Initial Supporter',s:'Special title',h:'titles'},...ST.slice(1,-1).map(t=>({t:t[0],s:'Special title',h:'titles'})),{t:'Settings',s:'How to play',h:'how-to-play'},{t:'Sprint',s:'How to play',h:'how-to-play'},{t:'Bounties',s:'Quests',h:'quests'},{t:'Bug Buyer',s:'Bag & selling',h:'bag'},{t:'Bag Maker',s:'Bag & selling',h:'bag'},{t:'Bag sizes',s:'Bag & selling',h:'bag'},{t:'Favourites',s:'Bag & selling',h:'bag'},...SKINS.map(k=>({t:k.n+' net skin',s:'Net skin · '+k.how.replace('.',''),h:'nets'})),{t:'All-Time Top Catchers',s:'Leaderboard',h:'leaderboards'},...M.map(m=>({t:m.n+' mutation',s:'Mutation · ×'+m.m+' coins',h:'mutations'}))];
 const q=$('q'),res=$('res');let sel=0,hits=[];
 function showRes(){
   const v=q.value.trim().toLowerCase();
