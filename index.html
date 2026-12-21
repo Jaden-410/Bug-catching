@@ -471,6 +471,16 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <li><b>Initial Supporter:</b> the first 100 players to join after the update that added it. It's counted across every server, and each player is only counted once.</li>
     <li><b>Mythic Hunter:</b> catch a Mythic bug. Right now the only one is the <a href="#celestial-beetle">Celestial Beetle</a>.</li>
     <li><b>Mutation Master:</b> catch every kind of <a href="#mutations">mutation</a> at least once: Big, Shiny, Golden, Shadow, Glitched, Rainbow and Cosmic. They can be on any bugs. The Titles tab shows how many kinds you have so far.</li>
+    <li><b>Double Rainbow:</b> catch a <a href="#rainbow-butterfly">Rainbow Butterfly</a> with the Rainbow mutation.</li>
+    <li><b>Solid Gold:</b> catch a <a href="#golden-scarab">Golden Scarab</a> with the Golden mutation.</li>
+    <li><b>Out of This World:</b> catch any bug with the Cosmic mutation.</li>
+    <li><b>Jungle Royalty, Yeti's Best Friend, Lava Walker</b> and <b>Crystal Keeper:</b> catch every kind of bug in the Tangled Jungle, Snowy Peaks, Ember Volcano or Crystal Grotto.</li>
+    <li><b>Bugpedia:</b> catch every kind of bug in the game.</li>
+    <li><b>Podium Regular:</b> own the Gold, Silver and Bronze <a href="#leaderboards">net skins</a>.</li>
+    <li><b>Bounty Hunter:</b> hand in 50 <a href="#quests">bounties</a>.</li>
+    <li><b>Butterfingers:</b> let 100 bugs dodge your net. Only bugs within reach count, not swings from too far away.</li>
+    <li><b>???:</b> there's one secret title. The Titles tab doesn't say how to earn it, and neither do we!</li>
+    <li>Bounties and dodges are only counted from the update that added these titles. If you'd already done one of the others, it's waiting for you in the Titles tab.</li>
   </ul>
   <h2>Rank titles</h2>
   <p>These depend on how many bugs you've caught in total, and change colour from light green to gold as you climb.</p>
@@ -872,7 +882,7 @@ facts('mutfacts',[[((1-day.Normal)*100).toFixed(1)+'%','of daytime bugs are muta
 
 /* titles */
 const T=[['Fresh Sprout',0,'#aff09b'],['Ant Apprentice',10,'#a0eb78'],['Beetle Buddy',25,'#afe85f'],['Net Ninja',50,'#c6e650'],['Buzz Chaser',100,'#dce246'],['Wing Wrangler',250,'#ecdc3c'],['Hive Hero',500,'#f5d437'],['Swarm Master',1000,'#facd32'],['Colony Commander',2500,'#ffc62d'],['Legendary Lepidopterist',5000,'#ffbe1e']];
-const ST=[['Initial Supporter','#b473ff','First 100 players'],['Mythic Hunter','#ff508c','Catch a Mythic bug'],['Mutation Master','rainbow','Catch all 7 mutations']];
+const ST=[['Initial Supporter','#b473ff','First 100 players'],['Mythic Hunter','#ff508c','Catch a Mythic bug'],['Mutation Master','rainbow','Catch all 7 mutations'],['Double Rainbow','rainbow','Rainbow Rainbow Butterfly'],['Solid Gold','#ffc828','Golden Golden Scarab'],['Out of This World','#829bff','Any Cosmic bug'],['Jungle Royalty','#55d764','All 6 Jungle bugs'],["Yeti's Best Friend",'#a5e6ff','All 5 Peaks bugs'],['Lava Walker','#ff7832','All 5 Volcano bugs'],['Crystal Keeper','#c887ff','All 5 Grotto bugs'],['Bugpedia','rainbow','All 39 bugs'],['Podium Regular','#ffb95f','All 3 net skins'],['Bounty Hunter','#e1a564','50 bounties'],['Butterfingers','#ffeb8c','100 dodged swings'],['???','#bebec8','Secret']];
 $('speciallist').innerHTML=ST.map(t=>`<div class="trow"><span class="ttxt${t[1]==='rainbow'?' rainbow':''}"${t[1]==='rainbow'?'':` style="color:${t[1]}"`}>${t[0]}</span><span class="tmin">${t[2]}</span></div>`).join('');
 $('ladder').innerHTML=T.map(t=>`<div style="flex:1;background:${t[2]}"></div>`).join('');
 $('titlelist').innerHTML=T.map((t,i)=>{const top=i===T.length-1;const style=top?'color:#ffd75a;text-shadow:0 0 10px rgba(255,236,150,.9)':`color:${t[2]}`;
@@ -973,7 +983,7 @@ addEventListener('hashchange',route);route();
 
 /* search */
 const idx=[...B.map(b=>({t:b.name,s:b.rar+' bug · '+b.areas.map(a=>A[a].n).join(', '),h:b.id,b})),...pages.map(p=>({t:document.querySelector(`#nav a[href="#${p}"]`).textContent.trim(),s:'Page',h:p})),
- ...NETS.map(n=>({t:n[0],s:'Net',h:'nets'})),...AO.map(a=>({t:A[a].n,s:'Area',h:'areas'})),...T.map(t=>({t:t[0],s:'Title · '+fmt(t[1])+'+ bugs',h:'titles'})),{t:'Developer',s:'Title · game owner',h:'titles'},{t:'JadenAspen',s:'Staff · Owner',h:'staff'},{t:'Music and sounds',s:'How to play',h:'how-to-play'},...Q.map(q=>({t:q.n,s:'Quest giver · '+q.t,h:'quests'})),{t:'Tutorial',s:'Quests',h:'quests'},{t:'Initial Supporter',s:'Special title',h:'titles'},{t:'Mythic Hunter',s:'Special title',h:'titles'},{t:'Mutation Master',s:'Special title',h:'titles'},{t:'Settings',s:'How to play',h:'how-to-play'},{t:'Sprint',s:'How to play',h:'how-to-play'},{t:'Bounties',s:'Quests',h:'quests'},{t:'Bug Buyer',s:'Bag & selling',h:'bag'},{t:'Bag Maker',s:'Bag & selling',h:'bag'},{t:'Bag sizes',s:'Bag & selling',h:'bag'},{t:'Favourites',s:'Bag & selling',h:'bag'},...SKINS.map(k=>({t:k.n+' net skin',s:'Net skin · '+k.how.replace('.',''),h:'nets'})),{t:'All-Time Top Catchers',s:'Leaderboard',h:'leaderboards'},...M.map(m=>({t:m.n+' mutation',s:'Mutation · ×'+m.m+' coins',h:'mutations'}))];
+ ...NETS.map(n=>({t:n[0],s:'Net',h:'nets'})),...AO.map(a=>({t:A[a].n,s:'Area',h:'areas'})),...T.map(t=>({t:t[0],s:'Title · '+fmt(t[1])+'+ bugs',h:'titles'})),{t:'Developer',s:'Title · game owner',h:'titles'},{t:'JadenAspen',s:'Staff · Owner',h:'staff'},{t:'Music and sounds',s:'How to play',h:'how-to-play'},...Q.map(q=>({t:q.n,s:'Quest giver · '+q.t,h:'quests'})),{t:'Tutorial',s:'Quests',h:'quests'},{t:'Initial Supporter',s:'Special title',h:'titles'},...ST.slice(1,-1).map(t=>({t:t[0],s:'Special title',h:'titles'})),{t:'Settings',s:'How to play',h:'how-to-play'},{t:'Sprint',s:'How to play',h:'how-to-play'},{t:'Bounties',s:'Quests',h:'quests'},{t:'Bug Buyer',s:'Bag & selling',h:'bag'},{t:'Bag Maker',s:'Bag & selling',h:'bag'},{t:'Bag sizes',s:'Bag & selling',h:'bag'},{t:'Favourites',s:'Bag & selling',h:'bag'},...SKINS.map(k=>({t:k.n+' net skin',s:'Net skin · '+k.how.replace('.',''),h:'nets'})),{t:'All-Time Top Catchers',s:'Leaderboard',h:'leaderboards'},...M.map(m=>({t:m.n+' mutation',s:'Mutation · ×'+m.m+' coins',h:'mutations'}))];
 const q=$('q'),res=$('res');let sel=0,hits=[];
 function showRes(){
   const v=q.value.trim().toLowerCase();
