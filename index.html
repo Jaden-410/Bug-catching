@@ -85,6 +85,7 @@ section[data-page]{display:none}section[data-page].show{display:block}
   <a href="#how-to-play" title="How to play" style="--ic:#e0752b"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="10" rx="5"/><path d="M8 11v4M6 13h4"/><circle cx="15.5" cy="12" r=".6" fill="currentColor"/><circle cx="17.5" cy="14" r=".6" fill="currentColor"/></svg><span>How to play</span></a>
   <a href="#quests" title="Quests" style="--ic:#b5482a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M12 8v3.6"/><circle cx="12" cy="14.2" r=".7" fill="currentColor"/></svg><span>Quests</span></a>
   <a href="#bag" title="Bag &amp; selling" style="--ic:#2f8f86"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 7V5.5a3.5 3.5 0 0 1 7 0V7"/><rect x="4.5" y="7" width="15" height="14" rx="4"/><path d="M9 13h6v4H9z"/></svg><span>Bag &amp; selling</span></a>
+  <a href="#daily" title="Daily bonus" style="--ic:#d74b6e"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="1.5"/><path d="M3 7h18v3H3zM12 7v14M12 7c-2-5-7-4-5.5-1C7 7 10 7 12 7zM12 7c2-5 7-4 5.5-1C17 7 14 7 12 7z"/></svg><span>Daily bonus</span></a>
   <a href="#glasshouse" title="Glasshouse" style="--ic:#3f9e78"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21v-8a8 8 0 0 1 16 0v8z"/><path d="M12 5v16M4 13h16M8 6.5V21M16 6.5V21"/></svg><span>Glasshouse</span></a>
   <a href="#bugs" title="All bugs" style="--ic:#d72323"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="14" rx="5" ry="6"/><path d="M12 8v12"/><path d="M9 8a3 3 0 0 1 6 0"/><path d="M10 6 8 3M14 6l2-3M7 12H4M17 12h3M7 16l-3 1M17 16l3 1"/></svg><span>All bugs</span></a>
   <a href="#mutations" title="Mutations" style="--ic:#8a4fd8"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.6L12 15l-1.8-4.4L5.5 9l4.7-1.4z"/><path d="M18 15l.8 2 2 .8-2 .7L18 21l-.8-2.5-2-.7 2-.8z"/></svg><span>Mutations</span></a>
@@ -160,9 +161,10 @@ footer .cbtn svg{width:20px;height:20px}
   </div>
   <h1 style="margin-top:22px">Welcome to the Bug Catching Wiki</h1>
   <p class="lead"><b>Bug Catching</b> is a Roblox game where you explore a sunny world with a bug net and catch the bugs that crawl, hop and fly around you. Your catches go into your bag, and you sell them at the shop for coins. Rare mutated bugs are worth up to 25 times more. Help the quest givers, upgrade your net, open four big areas one after another and fill your Bug Journal with every species.</p>
-  <a class="news" href="#how-to-play"><span class="newsbadge">New</span><span><b>The Champion's Fountain!</b> A golden statue of the all-time #1 bug catcher stands in the middle of the plaza. Toss in a coin once a day for a small surprise.</span></a>
+  <a class="news" href="#daily"><span class="newsbadge">New</span><span><b>The Daily Bonus!</b> Play 30 minutes a day and claim a prize. Seven days in a row win one of 4 brand new net skins, a different one every week.</span></a>
+  <a class="news" href="#nets" style="margin-top:10px"><span class="newsbadge">New</span><span><b>The new Shop!</b> Get the Sell Anywhere game pass, or pick up any of the Traveling Merchant's net skins right away.</span></a>
+  <a class="news" href="#how-to-play" style="margin-top:10px"><span class="newsbadge">New</span><span><b>The Champion's Fountain!</b> A golden statue of the all-time #1 bug catcher stands in the middle of the plaza. Toss in a coin once a day for a small surprise.</span></a>
   <a class="news" href="#glasshouse" style="margin-top:10px"><span class="newsbadge">New</span><span><b>Decorate your Glasshouse!</b> Pick from 4 new glass colours and 4 new floors, earn 4 new titles, and look out for bugs resting on flowers, rocks and logs.</span></a>
-  <a class="news" href="#nets" style="margin-top:10px"><span class="newsbadge">New</span><span><b>The Traveling Merchant is here!</b> Every 30 minutes he sets up his cart in another area with three net skins for sale. There are 12 to collect, each with its own shape and effects. The leaderboard skins have a new look too.</span></a>
   <div class="facts" id="homefacts"></div>
   <h2>Start here</h2>
   <div class="cols">
@@ -172,7 +174,8 @@ footer .cbtn svg{width:20px;height:20px}
     <a class="card" href="#bugs"><h3>All bugs</h3>Every species with where to find it, what it sells for and how hard it is to catch.</a>
     <a class="card" href="#areas"><h3>Areas</h3>Four free areas, then the Jungle, Peaks, Volcano and Grotto, opened in order.</a>
     <a class="card" href="#glasshouse"><h3>Glasshouse</h3>Your own glass dome to show off bugs and earn coins while you're away.</a>
-    <a class="card" href="#nets"><h3>Nets &amp; shop</h3>All nine nets, the coins and bugs each upgrade needs, net skins and the Traveling Merchant.</a>
+    <a class="card" href="#nets"><h3>Nets &amp; shop</h3>All nine nets, the coins and bugs each upgrade needs, game passes, net skins and the Traveling Merchant.</a>
+    <a class="card" href="#daily"><h3>Daily bonus</h3>Seven days of prizes, the Lucky Net and the 4 daily net skins.</a>
     <a class="card" href="#leaderboards"><h3>Leaderboards</h3>Win a Gold, Silver or Bronze net skin every 12 hours, or climb the all-time board.</a>
     <a class="card" href="#titles"><h3>Titles</h3>Pick the title over your head: rank titles, special titles and how to earn them.</a>
     <a class="card" href="#mutations"><h3>Mutations</h3>Big, Shiny, Golden, Shadow, Glitched, Rainbow and Cosmic bugs, and what they pay.</a>
@@ -208,7 +211,9 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
       <tr><td>Swing net</td><td>Left click</td><td>Tap the screen</td></tr>
       <tr><td>Open Bug Journal</td><td><kbd>J</kbd> or Journal button</td><td>Journal button</td></tr>
       <tr><td>Open your bag</td><td><kbd>I</kbd>, <kbd>G</kbd> or Bag button</td><td>Bag button</td></tr>
-      <tr><td>Open Net Shop</td><td><kbd>B</kbd> or Shop button</td><td>Shop button</td></tr>
+      <tr><td>Open the Shop (game passes and cosmetics)</td><td><kbd>B</kbd> or Shop button</td><td>Shop button</td></tr>
+      <tr><td>Upgrade your net</td><td><kbd>E</kbd> at the Net Shop stand</td><td>Tap the Net Shop's prompt</td></tr>
+      <tr><td>Claim your daily bonus</td><td>Daily button</td><td>Daily button</td></tr>
       <tr><td>Talk to a quest giver</td><td><kbd>E</kbd></td><td>Tap <b>Talk</b></td></tr>
       <tr><td>Sell bugs</td><td><kbd>E</kbd> at the Bug Buyer's stand</td><td>Tap the Bug Buyer's prompt</td></tr>
       <tr><td>Use a stand in the plaza</td><td><kbd>E</kbd></td><td>Tap the prompt</td></tr>
@@ -220,9 +225,9 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
   </table></div>
   <h2>Your screen</h2>
   <ul>
-    <li><b>Top middle</b> (top right on phones and tablets): your coins, how many species you've found, how full your bag is and the time. Below it, the goal box shows your next step: a tutorial step, a quest or the next area to open. A smaller second line shows what your next net needs.</li>
+    <li><b>Top middle</b> (top right on phones and tablets): your coins, how many species you've found, how full your bag is, the time, and a 🍀 timer while you have a <a href="#daily">Lucky Net</a>. Below it, the goal box shows your next step: a tutorial step, a quest or the next area to open. A smaller second line shows what your next net needs.</li>
     <li><b>Under the goal box:</b> catch messages and tips.</li>
-    <li><b>Left side:</b> the Journal, Bag and Shop buttons, and the ⚙️ settings button.</li>
+    <li><b>Left side:</b> the Journal, Bag, Shop and Daily buttons, and the ⚙️ settings button.</li>
     <li><b>Chat:</b> big moments are announced here: rare catches, new titles, finished quests, leaderboard winners, nightfall and morning.</li>
     <li><b>Bottom middle:</b> the “in reach” hint and the net countdown.</li>
     <li><b>Bottom right</b> (phones and tablets only): the 🏃 sprint button, just above the jump button.</li>
@@ -263,7 +268,8 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
   </ul>
   <h2>Earning coins</h2>
   <ul>
-    <li>Bugs don't pay when you catch them. They go into your <a href="#bag">bag</a>, and you <b>sell</b> them to the Bug Buyer, next to the shop.</li>
+    <li>Bugs don't pay when you catch them. They go into your <a href="#bag">bag</a>, and you <b>sell</b> them to the Bug Buyer, next to the Net Shop.</li>
+    <li>The <a href="#daily">daily bonus</a> gives coins and other prizes for playing 30 minutes a day.</li>
     <li>Every bug has a value, from 4 coins for an Ant up to 20,000 for the Celestial Beetle. A <a href="#mutations">mutated</a> bug sells for more, from ×1.5 for Big up to ×25 for Cosmic.</li>
     <li>The <b>first time</b> you catch a species you get a <b>discovery bonus</b> equal to its value straight away, and it's marked NEW! in your Journal.</li>
     <li><a href="#quests">Quest givers</a> pay 400 to 100,000 coins for their main quests, and their bounties pay 2.5 times what the bugs would sell for.</li>
@@ -273,7 +279,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <li>The Bug Journal shows a 3D model of every bug you've caught. Bugs you haven't caught yet are dark silhouettes. Every card says where (and when) to find the bug, even after you've caught it.</li>
   </ul>
   <h2>Saving</h2>
-  <p>Your coins, bag, favourites, nets, net skins, quests, bounties, unlocked areas, mutations, Glasshouse, Journal and leaderboard scores are saved automatically every 2 minutes and when you leave.</p>
+  <p>Your coins, bag, favourites, nets, net skins, quests, bounties, unlocked areas, mutations, Glasshouse, daily bonus, Journal and leaderboard scores are saved automatically every 2 minutes and when you leave.</p>
   <p class="note">The Quests update started everyone fresh, so progress from before it doesn't carry over.</p>
 </section>
 
@@ -363,7 +369,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
   <h2>Favourites</h2>
   <p>Tap the faded ⭐ in the corner of a bug to star it. Starred bugs are <b>never sold</b>, not even with Sell all, and never used for quests, bounties or net upgrades. Tap the star again to take it off.</p>
   <h2>Selling</h2>
-  <p>You can only sell to the <b>Bug Buyer</b>, whose stand is next to the Net Shop in the plaza. Stand within 30 studs of it, or walk up and press <kbd>E</kbd> to open your bag. Away from the stand, the sell buttons are greyed out.</p>
+  <p>You sell to the <b>Bug Buyer</b>, whose stand is next to the Net Shop in the plaza. Stand within 30 studs of it, or walk up and press <kbd>E</kbd> to open your bag. Away from the stand, the sell buttons are greyed out. With the <a href="#nets">Sell Anywhere</a> game pass you can sell right from your bag, wherever you are.</p>
   <div class="cols">
     <div class="card"><h3>Sell all</h3>Sells everything in your bag except your favourites and the 📜 bugs you still need.</div>
     <div class="card"><h3>Sell a rarity</h3>One button for each rarity, from Common to Mythic.</div>
@@ -405,6 +411,35 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
 .pill{display:inline-block;font-size:13px;font-weight:800;padding:2px 10px;border-radius:999px;background:var(--rc);color:#1d1d1d}
 .meta{font-size:14px;color:var(--mute);margin-top:4px}
 </style>
+<section data-page="daily">
+  <h1>Daily bonus</h1>
+  <p class="lead">Play for 30 minutes in a day, then claim a prize with the <b>🎁 Daily</b> button on the left. Claim seven days in a row to get all seven prizes, ending with a net skin you can't get anywhere else.</p>
+  <h2>The seven prizes</h2>
+  <div class="scroll"><table class="stack"><thead><tr><th>Day</th><th>Prize</th></tr></thead><tbody>
+    <tr><td data-l="Day">1</td><td data-l="Prize">💰 250 coins</td></tr>
+    <tr><td data-l="Day">2</td><td data-l="Prize">🍀 Lucky Net for 15 minutes</td></tr>
+    <tr><td data-l="Day">3</td><td data-l="Prize">💰 1,000 coins</td></tr>
+    <tr><td data-l="Day">4</td><td data-l="Prize">🎁 A mystery bug that's always mutated</td></tr>
+    <tr><td data-l="Day">5</td><td data-l="Prize">💰 2,500 coins</td></tr>
+    <tr><td data-l="Day">6</td><td data-l="Prize">🍀 Lucky Net for 30 minutes and 💰 2,500 coins</td></tr>
+    <tr><td data-l="Day">7</td><td data-l="Prize">🪝 A daily net skin (or 💰 10,000 coins if you already have it)</td></tr>
+  </tbody></table></div>
+  <h2>How it works</h2>
+  <ul>
+    <li>Your minutes add up during the day, even if you leave and come back. The button glows and says “Claim!” when your prize is ready.</li>
+    <li>A new day starts at midnight UTC, which is 7:00 PM Eastern (Toronto) time in winter. Your 30 minutes start again then, so claim before it.</li>
+    <li>Your seven days start with your first claim, on any day of the week. After day 7 you start again at day 1.</li>
+    <li>If you <b>miss a day</b>, you go back to day 1.</li>
+    <li>Coins from the daily bonus don't count for the Most Coins leaderboard.</li>
+  </ul>
+  <h2>The Lucky Net</h2>
+  <p>While you have a Lucky Net, every bug you catch without a <a href="#mutations">mutation</a> gets a second chance to have one, so mutations are about twice as common for you. A 🍀 timer next to the clock shows how long is left. It only counts down while you're playing.</p>
+  <h2>The mystery bug</h2>
+  <p>It's a Rare bug, or an Epic one about 1 time in 4, from the areas you've unlocked. It goes in your bag, so make sure there's room. You can sell it, keep it or use it for a quest, but it doesn't count as caught in your Bug Journal.</p>
+  <h2>The daily net skins</h2>
+  <p>There are four, and a new one comes up every week. The skin you see when you claim day 1 is the one you get on day 7. After the fourth they start over, so you can always catch up.</p>
+  <div class="cols" id="dskins"></div>
+</section>
 <section data-page="glasshouse">
   <h1>Glasshouse</h1>
   <p class="lead">Every player has their own Glasshouse: a glass dome with a tiny world inside, right next to the plaza. Your favourite bugs live in it for everyone to see, and they earn you coins, even while you're offline.</p>
@@ -568,7 +603,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
   <p class="lead">The starting map is a fenced square about 500 studs across, with the spawn plaza in the middle and four free areas. A gate in the middle of each fence leads to a much bigger locked area. The locked areas open in a set order, and each one needs a finished quest as well as coins. Once an area is open, it stays open forever. Bugs only appear in their own areas and stay inside them, even when they run away.</p>
   <h2>Unlock order</h2>
   <div class="scroll"><table class="stack" id="ordertable"></table></div>
-  <p>Unlock an area at its gate or in the shop's Areas section. If something is missing, the gate tells you what, for example “Unlock ❄️ Snowy Peaks first” or “Finish 🧭 Explorer Kai's quest”.</p>
+  <p>Unlock an area at its gate. If something is missing, the gate tells you what, for example “Unlock ❄️ Snowy Peaks first” or “Finish 🧭 Explorer Kai's quest”.</p>
   <h2>Around the map</h2>
   <ul>
     <li>The four outer areas are each about 390 by 310 studs, more than three times the size of a starting area, so there's room for a whole server to spread out.</li>
@@ -591,19 +626,26 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
 
 <section data-page="nets">
   <h1>Nets &amp; shop</h1>
-  <p class="lead">Upgrade your net at the Net Shop stand in the plaza or with the Shop button. The shop shows a 3D model of every net. Nets go up one step at a time. The Sturdy Net costs coins only, and every upgrade after it costs coins plus a few bugs from your bag. Your old net is traded in, so you always hold your best one.</p>
+  <p class="lead">Upgrade your net at the <b>Net Shop</b> stand in the plaza. It shows a 3D model of every net. Nets go up one step at a time. The Sturdy Net costs coins only, and every upgrade after it costs coins plus a few bugs from your bag. Your old net is traded in, so you always hold your best one.</p>
   <div class="facts" id="netfacts"></div>
   <div class="netrow" id="netrow"></div>
   <div class="scroll"><table class="stack" id="nettable"></table></div>
   <h2>How upgrading works</h2>
   <ul>
-    <li>The shop shows your next net with an <b>⬆️ Upgrade</b> button, how many of each bug you have and how many coins you still need.</li>
+    <li>The Net Shop shows your next net with an <b>⬆️ Upgrade</b> button, how many of each bug you have and how many coins you still need.</li>
     <li>The bugs are taken from your <a href="#bag">bag</a>, cheapest copies first, so mutated bugs are kept. Starred ⭐ bugs are never used.</li>
     <li>Later nets need bugs from the outer areas, so you'll need to open those first. See <a href="#areas">Areas</a>.</li>
     <li>Earlier nets show “Traded in”. Your skin stays on when you upgrade.</li>
   </ul>
+  <h2>The Shop button</h2>
+  <p>The <b>🛒 Shop</b> button on the left opens a different shop, with two tabs:</p>
+  <ul>
+    <li><b>🎟️ Game Passes:</b> <b>Sell Anywhere</b> costs 79 Robux. Sell bugs right from your bag, wherever you are.</li>
+    <li><b>✨ Cosmetics:</b> all of the net skins. The Traveling Merchant's 12 skins cost 199 Robux each here, for anyone who doesn't want to wait for him. This is also where you put skins on and take them off.</li>
+  </ul>
+  <p>You buy a game pass once and keep it, in every server. Nothing in the Shop is needed to play: the merchant still sells the same skins for coins.</p>
   <h2>Net skins</h2>
-  <p>Skins change how your net looks, not how it works. They fit every net and you keep them forever. Win three of them on the 12-hour <a href="#leaderboards">leaderboards</a> and buy twelve more from the Traveling Merchant. Put one on or take it off in the shop, which lists all of them.</p>
+  <p>Skins change how your net looks, not how it works. They fit every net and you keep them forever. Win three of them on the 12-hour <a href="#leaderboards">leaderboards</a> get twelve more from the Traveling Merchant or the Shop, and win four with the <a href="#daily">daily bonus</a>. Put one on or take it off in the Cosmetics tab of the <b>🛒 Shop</b>, which lists all of them.</p>
   <h3>Leaderboard prizes</h3>
   <div class="cols" id="skins"></div>
   <h2>The Traveling Merchant</h2>
@@ -614,7 +656,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <li>He has <b>three net skins</b> each time, for <b>100,000 coins</b> each. The three nets for sale stand on his cart.</li>
     <li>All 12 skins come by once every 2 hours, in a new random order each time.</li>
     <li>He's in the same place with the same skins in every server, so switching servers won't change what he sells.</li>
-    <li>The Net Shop shows which skins are on sale right now and where he is. You can only buy them at his cart.</li>
+    <li>The Cosmetics tab of the 🛒 Shop shows which skins he has right now and where he is. To pay with coins, go to his cart.</li>
   </ul>
   <div class="cols" id="mskins"></div>
   <h2>What the stats mean</h2>
@@ -741,7 +783,7 @@ a.staff:hover{transform:translateY(-2px)}
     <div class="pod" style="background:#ffcd32;height:190px"><b>1st</b>🥇 Gold net skin</div>
     <div class="pod" style="background:#e1965a;height:120px"><b>3rd</b>🥉 Bronze net skin</div>
   </div>
-  <p>Both 12-hour boards give rewards, so you can win on each. Skins are yours forever and fit every net. Each has its own shape and effects. Put one on in the shop: see <a href="#nets">Net skins</a>.</p>
+  <p>Both 12-hour boards give rewards, so you can win on each. Skins are yours forever and fit every net. Each has its own shape and effects. Put one on in the 🛒 Shop: see <a href="#nets">Net skins</a>.</p>
   <h2>All-time badges</h2>
   <p>The top 10 players on the all-time board get a <b>🏆 All-Time #1</b> to <b>#10</b> line above their <a href="#titles">title</a>, which everyone in the server can see. It updates as the board changes. The #1 player also gets a golden statue on the <a href="#how-to-play">Champion's Fountain</a> in the plaza.</p>
   <h2>When do they reset?</h2>
@@ -814,6 +856,7 @@ const BC={Common:8,Uncommon:5,Rare:3,Epic:1};
 const bountyPay=b=>Math.max(10,Math.floor(b.val*BC[b.rar]*2.5/10+.5)*10);
 const SKINS=[{n:'Gold',i:'🥇',col:'#ffc82d',how:'Win 1st place on a 12-hour leaderboard.',look:'A crown, a golden laurel wreath and rubies, with golden twinkles.'},{n:'Silver',i:'🥈',col:'#cdd7e4',how:'Win 2nd place on a 12-hour leaderboard.',look:'Feathered wings and sapphires, with drifting feathers.'},{n:'Bronze',i:'🥉',col:'#cd7f3c',how:'Win 3rd place on a 12-hour leaderboard.',look:'Clockwork gears and pipes, with sparks and little puffs of steam.'}];
 const MSKINS=[['Honeycomb','🍯','#f0a01e','Dripping with honey, with bees buzzing around it.'],['Spider Silk','🕸️','#8c50c8','A real web that glints, with its spider still on it.'],['Monarch','🦋','#fa8c1e','Butterfly wings that leave orange flecks behind.'],['Blossom','🌸','#ffa5c8','A flowering branch that drops pink petals.'],['Snowflake','❄️','#96d7ff','Ice crystals, falling snow and a cold glow.'],['Magma','🌋','#ff6e19','Glowing lava, dark rock and rising embers.'],['Candy Cane','🍬','#e1323c','Stripes, gumdrops and a shower of sprinkles.'],['Firefly Lantern','🏮','#5f964b','Jars of fireflies that light your way.'],['Stargazer','🌙','#4a42a0','A moon, a planet and a trail of stars.'],['Coral Reef','🐚','#3cbebe','Coral, pearls and bubbles floating up.'],['Thunderstorm','⛈️','#586484','A tiny storm with rain and lightning flashes.'],['Pixel','👾','#7d5aeb','Made of squares, and some are glitching off.']];
+const DSKINS=[['Sunflower','🌻','#ffcd2d','A big flower with a ladybug climbing on it, and petals that drift down.'],['Toadstool','🍄','#dc2d2d','A spotted cap with little mushrooms growing on it, in a cloud of spores.'],['Frog Pond','🐸','#69cd46','Lily pads, cattails and a very happy frog, with dripping water.'],['Venus Flytrap','🌿','#69b43c','Long teeth, two hungry little traps and a few flies that are a bit too close.']];
 const skinPic=n=>`<img src="bugs/skin-${n.toLowerCase().replace(/ /g,'-')}.webp" alt="${n} net skin" width="300" height="460" loading="lazy" style="display:block;width:auto;height:200px;margin:0 auto 8px">`;
 const M=[{n:'Big',c:.1,m:1.5,col:'#78dc78',d:'60% bigger than normal.'},{n:'Shiny',c:.05,m:2,col:'#cfe3ff',d:'Twinkles with little white stars.'},{n:'Golden',c:.025,m:3,col:'#ffcd32',d:'Made of shining gold.'},{n:'Shadow',c:.03,m:4,night:1,col:'#965ae6',d:'Pitch black with glowing purple eyes. Night only.'},{n:'Glitched',c:.01,m:5,col:'#00e08c',d:'Flickers between random neon colours.'},{n:'Rainbow',c:.004,m:10,col:'#ff78c8',d:'Cycles through every colour of the rainbow.'},{n:'Cosmic',c:.001,m:25,col:'#6e8cff',d:'A glowing piece of outer space, trailing stars.'}];
 const B=[
@@ -1017,6 +1060,7 @@ $('nettable').innerHTML=`<thead><tr><th>Net</th><th>Coins</th><th>Bugs needed</t
  NETS.map(n=>`<tr><td><img class="netimg" src="${netPic(n)}" alt="" loading="lazy"><b>${n[0]}</b></td><td>${n[1]?fmt(n[1]):'Free (starter)'}</td><td>${n[6].length?needTxt(n[6]):'—'}</td><td>${n[2]} studs</td><td>+${pct(n[3])}</td><td>${n[4]} s</td></tr>`).join('')+'</tbody>';
 $('skins').innerHTML=SKINS.map(k=>`<div class="card skin" style="--kc:${k.col}">${skinPic(k.n)}<h3>${k.i} ${k.n}</h3>${k.look}<br><span class="note">${k.how}</span></div>`).join('');
 $('mskins').innerHTML=MSKINS.map(k=>`<div class="card skin" style="--kc:${k[2]}">${skinPic(k[0])}<h3>${k[1]} ${k[0]}</h3>${k[3]}</div>`).join('');
+$('dskins').innerHTML=DSKINS.map(k=>`<div class="card skin" style="--kc:${k[2]}">${skinPic(k[0])}<h3>${k[1]} ${k[0]}</h3>${k[3]}</div>`).join('');
 $('chancetable').innerHTML=`<thead><tr><th>Bug</th>${NETS.map(n=>`<th>${n[0].replace(' Net','')}</th>`).join('')}</tr></thead><tbody>`+
  B.map(b=>`<tr><td><a href="#${b.id}">${b.name}</a></td>${NETS.map(n=>`<td>${pct(Math.min(.98,Math.max(.05,b.catch+n[3])))}</td>`).join('')}</tr>`).join('')+'</tbody>';
 
@@ -1054,7 +1098,7 @@ $('clear').addEventListener('click',()=>{got={};try{localStorage.removeItem(KEY)
 drawChecks();
 
 /* routing */
-const pages=['home','how-to-play','quests','bag','glasshouse','bugs','mutations','titles','leaderboards','staff','areas','nets','day-night','mechanics','checklist'];
+const pages=['home','how-to-play','quests','bag','daily','glasshouse','bugs','mutations','titles','leaderboards','staff','areas','nets','day-night','mechanics','checklist'];
 function route(){
   const h=location.hash.slice(1)||'home',bug=B.find(b=>b.id===h);
   const page=bug?'bug':pages.includes(h)?h:'home';
@@ -1069,7 +1113,7 @@ addEventListener('hashchange',route);route();
 
 /* search */
 const idx=[...B.map(b=>({t:b.name,s:b.rar+' bug · '+b.areas.map(a=>A[a].n).join(', '),h:b.id,b})),...pages.map(p=>({t:document.querySelector(`#nav a[href="#${p}"]`).textContent.trim(),s:'Page',h:p})),
- ...NETS.map(n=>({t:n[0],s:'Net',h:'nets'})),{t:'Glasshouse',s:'Your own bug house',h:'glasshouse'},{t:'Bug hut',s:'Glasshouse',h:'glasshouse'},{t:'Decorations',s:'Glasshouse',h:'glasshouse'},{t:'Offline coins',s:'Glasshouse',h:'glasshouse'},{t:'Traveling Merchant',s:'Net skins',h:'nets'},...SKINS.map(k=>({t:k.n+' net skin',s:'Leaderboard prize',h:'nets'})),...MSKINS.map(k=>({t:k[0]+' net skin',s:'Traveling Merchant',h:'nets'})),...AO.map(a=>({t:A[a].n,s:'Area',h:'areas'})),...T.map(t=>({t:t[0],s:'Title · '+fmt(t[1])+'+ bugs',h:'titles'})),{t:'Developer',s:'Title · game owner',h:'titles'},{t:'JadenAspen',s:'Staff · Owner',h:'staff'},{t:'Music and sounds',s:'How to play',h:'how-to-play'},...Q.map(q=>({t:q.n,s:'Quest giver · '+q.t,h:'quests'})),{t:'Tutorial',s:'Quests',h:'quests'},{t:'Initial Supporter',s:'Special title',h:'titles'},...ST.slice(1,-1).map(t=>({t:t[0],s:'Special title',h:'titles'})),{t:'Settings',s:'How to play',h:'how-to-play'},{t:'Sprint',s:'How to play',h:'how-to-play'},{t:'Bounties',s:'Quests',h:'quests'},{t:'Bug Buyer',s:'Bag & selling',h:'bag'},{t:'Bag Maker',s:'Bag & selling',h:'bag'},{t:'Bag sizes',s:'Bag & selling',h:'bag'},{t:'Favourites',s:'Bag & selling',h:'bag'},...SKINS.map(k=>({t:k.n+' net skin',s:'Net skin · '+k.how.replace('.',''),h:'nets'})),{t:'All-Time Top Catchers',s:'Leaderboard',h:'leaderboards'},...M.map(m=>({t:m.n+' mutation',s:'Mutation · ×'+m.m+' coins',h:'mutations'}))];
+ ...NETS.map(n=>({t:n[0],s:'Net',h:'nets'})),{t:'Glasshouse',s:'Your own bug house',h:'glasshouse'},{t:'Bug hut',s:'Glasshouse',h:'glasshouse'},{t:'Decorations',s:'Glasshouse',h:'glasshouse'},{t:'Offline coins',s:'Glasshouse',h:'glasshouse'},{t:'Daily bonus',s:'Seven days of prizes',h:'daily'},{t:'Lucky Net',s:'Daily bonus',h:'daily'},{t:'Mystery bug',s:'Daily bonus',h:'daily'},{t:'Game passes',s:'The Shop',h:'nets'},{t:'Sell Anywhere',s:'Game pass',h:'nets'},...DSKINS.map(k=>({t:k[0]+' net skin',s:'Daily bonus, day 7',h:'daily'})),{t:'Traveling Merchant',s:'Net skins',h:'nets'},...SKINS.map(k=>({t:k.n+' net skin',s:'Leaderboard prize',h:'nets'})),...MSKINS.map(k=>({t:k[0]+' net skin',s:'Traveling Merchant',h:'nets'})),...AO.map(a=>({t:A[a].n,s:'Area',h:'areas'})),...T.map(t=>({t:t[0],s:'Title · '+fmt(t[1])+'+ bugs',h:'titles'})),{t:'Developer',s:'Title · game owner',h:'titles'},{t:'JadenAspen',s:'Staff · Owner',h:'staff'},{t:'Music and sounds',s:'How to play',h:'how-to-play'},...Q.map(q=>({t:q.n,s:'Quest giver · '+q.t,h:'quests'})),{t:'Tutorial',s:'Quests',h:'quests'},{t:'Initial Supporter',s:'Special title',h:'titles'},...ST.slice(1,-1).map(t=>({t:t[0],s:'Special title',h:'titles'})),{t:'Settings',s:'How to play',h:'how-to-play'},{t:'Sprint',s:'How to play',h:'how-to-play'},{t:'Bounties',s:'Quests',h:'quests'},{t:'Bug Buyer',s:'Bag & selling',h:'bag'},{t:'Bag Maker',s:'Bag & selling',h:'bag'},{t:'Bag sizes',s:'Bag & selling',h:'bag'},{t:'Favourites',s:'Bag & selling',h:'bag'},...SKINS.map(k=>({t:k.n+' net skin',s:'Net skin · '+k.how.replace('.',''),h:'nets'})),{t:'All-Time Top Catchers',s:'Leaderboard',h:'leaderboards'},...M.map(m=>({t:m.n+' mutation',s:'Mutation · ×'+m.m+' coins',h:'mutations'}))];
 const q=$('q'),res=$('res');let sel=0,hits=[];
 function showRes(){
   const v=q.value.trim().toLowerCase();
