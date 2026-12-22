@@ -160,7 +160,7 @@ footer .cbtn svg{width:20px;height:20px}
   </div>
   <h1 style="margin-top:22px">Welcome to the Bug Catching Wiki</h1>
   <p class="lead"><b>Bug Catching</b> is a Roblox game where you explore a sunny world with a bug net and catch the bugs that crawl, hop and fly around you. Your catches go into your bag, and you sell them at the shop for coins. Rare mutated bugs are worth up to 25 times more. Help the quest givers, upgrade your net, open four big areas one after another and fill your Bug Journal with every species.</p>
-  <a class="news" href="#glasshouse"><span class="newsbadge">New</span><span><b>Your own Glasshouse!</b> Every player gets a glass dome next to the plaza. Show off your favourite bugs in it, and visitors leave you coins, even while you're offline.</span></a>
+  <a class="news" href="#glasshouse"><span class="newsbadge">New</span><span><b>Decorate your Glasshouse!</b> Pick from 4 new glass colours and 4 new floors, earn 4 new titles, and look out for bugs resting on flowers, rocks and logs.</span></a>
   <a class="news" href="#nets" style="margin-top:10px"><span class="newsbadge">New</span><span><b>The Traveling Merchant is here!</b> Every 30 minutes he sets up his cart in another area with three net skins for sale. There are 12 to collect, each with its own shape and effects. The leaderboard skins have a new look too.</span></a>
   <div class="facts" id="homefacts"></div>
   <h2>Start here</h2>
@@ -427,6 +427,16 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <li>Which mutation a bug has makes no difference here, so a Big bug earns as much as a Cosmic one of the same rarity.</li>
     <li>These coins don't count for the 12-hour <a href="#leaderboards">Most Coins leaderboard</a>.</li>
   </ul>
+  <h2>Decorating</h2>
+  <p>Press <b>🎨 Decorate</b> in your Glasshouse's window to change its glass and floor. You buy each one once, keep it for good and can switch for free. Everyone sees your choice.</p>
+  <p><img src="bugs/glasshouse-decorations.webp" alt="Four decorated Glasshouses: Ocean Blue glass with Desert Sand, Rose Pink with Fresh Snow, Golden with Autumn Leaves, and Midnight Purple with Glowing Crystal" loading="lazy" style="display:block;width:100%;max-width:720px;height:auto;margin:0 auto;border-radius:16px"></p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Decoration</th><th>Kind</th><th>Price</th></tr></thead><tbody>
+    <tr><td>✨ Classic Glass</td><td>Glass</td><td>Free</td></tr><tr><td>🌊 Ocean Blue</td><td>Glass</td><td>10,000 coins</td></tr><tr><td>🌹 Rose Pink</td><td>Glass</td><td>10,000 coins</td></tr><tr><td>🌟 Golden</td><td>Glass</td><td>10,000 coins</td></tr><tr><td>🌙 Midnight Purple</td><td>Glass</td><td>10,000 coins</td></tr>
+    <tr><td>🌿 Classic Moss</td><td>Floor</td><td>Free</td></tr><tr><td>🍂 Autumn Leaves</td><td>Floor</td><td>25,000 coins</td></tr><tr><td>🌵 Desert Sand</td><td>Floor</td><td>25,000 coins</td></tr><tr><td>❄️ Fresh Snow</td><td>Floor</td><td>25,000 coins</td></tr><tr><td>💎 Glowing Crystal</td><td>Floor</td><td>25,000 coins</td></tr>
+  </tbody></table></div>
+  <p>A floor also recolours the plants and the tree, and adds little mushrooms, cacti, pine trees or crystals.</p>
+  <h2>Glasshouse titles</h2>
+  <p>Four <a href="#titles">special titles</a> come from your Glasshouse: Everyone's Favourite, Mutant Museum, Crown Jewels and Interior Designer.</p>
   <h2>Visiting others</h2>
   <p>You can walk into anyone's Glasshouse. Use the mailbox to leave a ❤️ like, once a day for each player. The sign shows how many likes a Glasshouse has.</p>
   <p><img src="bugs/glasshouse-inside.webp" alt="Inside a Glasshouse in the game: a Celestial Beetle and a Hercules Beetle walking on the moss, a Jade Dragonfly and a Cosmic Luna Moth flying" loading="lazy" style="display:block;width:100%;max-width:720px;height:auto;margin:0 auto;border-radius:16px"></p>
@@ -517,6 +527,11 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <li><b>Podium Regular:</b> own the Gold, Silver and Bronze <a href="#leaderboards">net skins</a>.</li>
     <li><b>Bounty Hunter:</b> hand in 50 <a href="#quests">bounties</a>.</li>
     <li><b>Butterfingers:</b> let 100 bugs dodge your net. Only bugs within reach count, not swings from too far away.</li>
+    <li><b>Everyone's Favourite:</b> get 25 likes on your <a href="#glasshouse">Glasshouse</a>.</li>
+    <li><b>Mutant Museum:</b> fill all 6 spots in your Glasshouse with mutated bugs.</li>
+    <li><b>Crown Jewels:</b> show 3 Mythic bugs in your Glasshouse at the same time.</li>
+    <li><b>Interior Designer:</b> own all 8 Glasshouse decorations that cost coins (140,000 coins in total).</li>
+    <li>You keep Mutant Museum and Crown Jewels even if you take the bugs out later.</li>
     <li><b>???:</b> there's one secret title. The Titles tab doesn't say how to earn it, and neither do we!</li>
     <li>Bounties and dodges are only counted from the update that added these titles. If you'd already done one of the others, it's waiting for you in the Titles tab.</li>
   </ul>
@@ -654,6 +669,11 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <div class="card"><h3>Hoppers</h3>Bounce along the ground while moving. They sit still between hops.</div>
     <div class="card"><h3>Flyers</h3>Float 2½–5½ studs above the ground or water, bobbing as they fly. Some can cross the pond.</div>
   </div>
+  <ul>
+    <li>Bugs go around trees, bushes, rocks, signs and stalls. If one can't get past, it picks somewhere else to go.</li>
+    <li>Flyers sometimes land on flowers, mushrooms, rocks and logs, and crawlers climb onto rocks and logs. They rest for <b>4 to 10 seconds</b>, or until a player comes within <b>6 studs</b>.</li>
+    <li>A resting bug isn't easier or harder to catch than usual.</li>
+  </ul>
 </section>
 
 <style>
@@ -935,7 +955,7 @@ facts('mutfacts',[[((1-day.Normal)*100).toFixed(1)+'%','of daytime bugs are muta
 
 /* titles */
 const T=[['Fresh Sprout',0,'#aff09b'],['Ant Apprentice',10,'#a0eb78'],['Beetle Buddy',25,'#afe85f'],['Net Ninja',50,'#c6e650'],['Buzz Chaser',100,'#dce246'],['Wing Wrangler',250,'#ecdc3c'],['Hive Hero',500,'#f5d437'],['Swarm Master',1000,'#facd32'],['Colony Commander',2500,'#ffc62d'],['Legendary Lepidopterist',5000,'#ffbe1e']];
-const ST=[['Initial Supporter','#b473ff','First 100 players'],['Mythic Hunter','#ff508c','Catch a Mythic bug'],['Mutation Master','rainbow','Catch all 7 mutations'],['Double Rainbow','rainbow','Rainbow Rainbow Butterfly'],['Solid Gold','#ffc828','Golden Golden Scarab'],['Out of This World','#829bff','Any Cosmic bug'],['Jungle Royalty','#55d764','All 6 Jungle bugs'],["Yeti's Best Friend",'#a5e6ff','All 5 Peaks bugs'],['Lava Walker','#ff7832','All 5 Volcano bugs'],['Crystal Keeper','#c887ff','All 5 Grotto bugs'],['Bugpedia','rainbow','All 39 bugs'],['Podium Regular','#ffb95f','All 3 net skins'],['Bounty Hunter','#e1a564','50 bounties'],['Butterfingers','#ffeb8c','100 dodged swings'],['???','#bebec8','Secret']];
+const ST=[['Initial Supporter','#b473ff','First 100 players'],['Mythic Hunter','#ff508c','Catch a Mythic bug'],['Mutation Master','rainbow','Catch all 7 mutations'],['Double Rainbow','rainbow','Rainbow Rainbow Butterfly'],['Solid Gold','#ffc828','Golden Golden Scarab'],['Out of This World','#829bff','Any Cosmic bug'],['Jungle Royalty','#55d764','All 6 Jungle bugs'],["Yeti's Best Friend",'#a5e6ff','All 5 Peaks bugs'],['Lava Walker','#ff7832','All 5 Volcano bugs'],['Crystal Keeper','#c887ff','All 5 Grotto bugs'],['Bugpedia','rainbow','All 39 bugs'],['Podium Regular','#ffb95f','All 3 net skins'],['Bounty Hunter','#e1a564','50 bounties'],['Butterfingers','#ffeb8c','100 dodged swings'],["Everyone's Favourite",'#ff82a5','25 Glasshouse likes'],['Mutant Museum','#96f082','6 mutated bugs on show'],['Crown Jewels','#ff5f7d','3 Mythic bugs on show'],['Interior Designer','#ffaf78','All 8 decorations'],['???','#bebec8','Secret']];
 $('speciallist').innerHTML=ST.map(t=>`<div class="trow"><span class="ttxt${t[1]==='rainbow'?' rainbow':''}"${t[1]==='rainbow'?'':` style="color:${t[1]}"`}>${t[0]}</span><span class="tmin">${t[2]}</span></div>`).join('');
 $('ladder').innerHTML=T.map(t=>`<div style="flex:1;background:${t[2]}"></div>`).join('');
 $('titlelist').innerHTML=T.map((t,i)=>{const top=i===T.length-1;const style=top?'color:#ffd75a;text-shadow:0 0 10px rgba(255,236,150,.9)':`color:${t[2]}`;
@@ -1037,7 +1057,7 @@ addEventListener('hashchange',route);route();
 
 /* search */
 const idx=[...B.map(b=>({t:b.name,s:b.rar+' bug · '+b.areas.map(a=>A[a].n).join(', '),h:b.id,b})),...pages.map(p=>({t:document.querySelector(`#nav a[href="#${p}"]`).textContent.trim(),s:'Page',h:p})),
- ...NETS.map(n=>({t:n[0],s:'Net',h:'nets'})),{t:'Glasshouse',s:'Your own bug house',h:'glasshouse'},{t:'Bug hut',s:'Glasshouse',h:'glasshouse'},{t:'Offline coins',s:'Glasshouse',h:'glasshouse'},{t:'Traveling Merchant',s:'Net skins',h:'nets'},...SKINS.map(k=>({t:k.n+' net skin',s:'Leaderboard prize',h:'nets'})),...MSKINS.map(k=>({t:k[0]+' net skin',s:'Traveling Merchant',h:'nets'})),...AO.map(a=>({t:A[a].n,s:'Area',h:'areas'})),...T.map(t=>({t:t[0],s:'Title · '+fmt(t[1])+'+ bugs',h:'titles'})),{t:'Developer',s:'Title · game owner',h:'titles'},{t:'JadenAspen',s:'Staff · Owner',h:'staff'},{t:'Music and sounds',s:'How to play',h:'how-to-play'},...Q.map(q=>({t:q.n,s:'Quest giver · '+q.t,h:'quests'})),{t:'Tutorial',s:'Quests',h:'quests'},{t:'Initial Supporter',s:'Special title',h:'titles'},...ST.slice(1,-1).map(t=>({t:t[0],s:'Special title',h:'titles'})),{t:'Settings',s:'How to play',h:'how-to-play'},{t:'Sprint',s:'How to play',h:'how-to-play'},{t:'Bounties',s:'Quests',h:'quests'},{t:'Bug Buyer',s:'Bag & selling',h:'bag'},{t:'Bag Maker',s:'Bag & selling',h:'bag'},{t:'Bag sizes',s:'Bag & selling',h:'bag'},{t:'Favourites',s:'Bag & selling',h:'bag'},...SKINS.map(k=>({t:k.n+' net skin',s:'Net skin · '+k.how.replace('.',''),h:'nets'})),{t:'All-Time Top Catchers',s:'Leaderboard',h:'leaderboards'},...M.map(m=>({t:m.n+' mutation',s:'Mutation · ×'+m.m+' coins',h:'mutations'}))];
+ ...NETS.map(n=>({t:n[0],s:'Net',h:'nets'})),{t:'Glasshouse',s:'Your own bug house',h:'glasshouse'},{t:'Bug hut',s:'Glasshouse',h:'glasshouse'},{t:'Decorations',s:'Glasshouse',h:'glasshouse'},{t:'Offline coins',s:'Glasshouse',h:'glasshouse'},{t:'Traveling Merchant',s:'Net skins',h:'nets'},...SKINS.map(k=>({t:k.n+' net skin',s:'Leaderboard prize',h:'nets'})),...MSKINS.map(k=>({t:k[0]+' net skin',s:'Traveling Merchant',h:'nets'})),...AO.map(a=>({t:A[a].n,s:'Area',h:'areas'})),...T.map(t=>({t:t[0],s:'Title · '+fmt(t[1])+'+ bugs',h:'titles'})),{t:'Developer',s:'Title · game owner',h:'titles'},{t:'JadenAspen',s:'Staff · Owner',h:'staff'},{t:'Music and sounds',s:'How to play',h:'how-to-play'},...Q.map(q=>({t:q.n,s:'Quest giver · '+q.t,h:'quests'})),{t:'Tutorial',s:'Quests',h:'quests'},{t:'Initial Supporter',s:'Special title',h:'titles'},...ST.slice(1,-1).map(t=>({t:t[0],s:'Special title',h:'titles'})),{t:'Settings',s:'How to play',h:'how-to-play'},{t:'Sprint',s:'How to play',h:'how-to-play'},{t:'Bounties',s:'Quests',h:'quests'},{t:'Bug Buyer',s:'Bag & selling',h:'bag'},{t:'Bag Maker',s:'Bag & selling',h:'bag'},{t:'Bag sizes',s:'Bag & selling',h:'bag'},{t:'Favourites',s:'Bag & selling',h:'bag'},...SKINS.map(k=>({t:k.n+' net skin',s:'Net skin · '+k.how.replace('.',''),h:'nets'})),{t:'All-Time Top Catchers',s:'Leaderboard',h:'leaderboards'},...M.map(m=>({t:m.n+' mutation',s:'Mutation · ×'+m.m+' coins',h:'mutations'}))];
 const q=$('q'),res=$('res');let sel=0,hits=[];
 function showRes(){
   const v=q.value.trim().toLowerCase();
