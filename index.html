@@ -503,13 +503,14 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
 .titles{display:grid;gap:10px}
 .trow{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px;background:linear-gradient(180deg,#263a2e,#30493a);border-radius:14px;padding:12px 18px}
 .ttxt{font:700 clamp(16px,2.2vw,20px)/1.1 Nunito,system-ui,sans-serif;letter-spacing:.3px;text-shadow:0 1px 2px rgba(0,0,0,.45)}
-.trow.dev{background:linear-gradient(180deg,#5e7fa6,#8fb3d6)}
-.trow.dev .ttxt{-webkit-text-stroke:3px #f4f8ff;paint-order:stroke fill;text-shadow:none}
+.trow.dev{background:linear-gradient(180deg,#16264f,#23407c)}
+.trow.dev .ttxt{background:linear-gradient(90deg,#3c87ff,#46beff,#96e4ff,#e6f9ff,#96e4ff,#46beff,#3c87ff,#46beff,#96e4ff,#e6f9ff,#96e4ff,#46beff,#3c87ff);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;animation:rainbowtitle 3s linear infinite reverse,devglow 2.6s ease-in-out infinite}
+@keyframes devglow{0%,100%{filter:drop-shadow(0 0 1px #081450) drop-shadow(0 0 4px #0f3cff)}50%{filter:drop-shadow(0 0 1px #081450) drop-shadow(0 0 8px #0096ff)}}
 .tmin{font-weight:700;color:#d9e8d8;text-align:right;white-space:nowrap;font-size:15px}
 .trow.dev .tmin{color:#fff}
 @keyframes rainbowtitle{to{background-position:200% 0}}
 .ttxt.rainbow{background:linear-gradient(90deg,#ff6e6e,#ffc85a,#8cf078,#6ed2ff,#be8cff,#ff6e6e,#ffc85a,#8cf078,#6ed2ff,#be8cff,#ff6e6e);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;animation:rainbowtitle 6s linear infinite}
-@media (prefers-reduced-motion:reduce){.ttxt.rainbow{animation:none}}
+@media (prefers-reduced-motion:reduce){.ttxt.rainbow,.trow.dev .ttxt{animation:none}}
 .ladder{display:flex;height:22px;border-radius:999px;overflow:hidden;margin:14px 0 20px}
 </style>
 <section data-page="titles">
@@ -549,8 +550,8 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
   <div class="ladder" id="ladder" aria-hidden="true"></div>
   <div class="titles" id="titlelist"></div>
   <h2>Developer title</h2>
-  <p>The game's owner gets a dark blue <b>Developer</b> title with a fine white edge. It shows by default, and they can pick any other title they've earned too. If the game belongs to a group, the group's owner gets it. While you're testing an unpublished place in Roblox Studio, you'll see it too.</p>
-  <div class="titles"><div class="trow dev"><span class="ttxt" style="color:#1e3caa">Developer</span><span class="tmin">Game owner</span></div></div>
+  <p>The game's owner gets a glowing <b>Developer</b> title, with shades of blue sweeping through the letters. It shows by default, and they can pick any other title they've earned too. If the game belongs to a group, the group's owner gets it. While you're testing an unpublished place in Roblox Studio, you'll see it too.</p>
+  <div class="titles"><div class="trow dev"><span class="ttxt">Developer</span><span class="tmin">Game owner</span></div></div>
   <h2>Good to know</h2>
   <ul>
     <li>Every bug you catch counts towards rank titles, including repeats, so you don't need new species to rank up.</li>
@@ -763,7 +764,7 @@ a.staff:hover{transform:translateY(-2px)}
       <div class="who"><b>JadenAspen</b><span class="note">Display name: Jaden</span><br><span class="role">Owner · Developer</span></div>
     </a>
   </div>
-  <p class="note">In game, the owner has the dark blue <a href="#titles">Developer title</a> above their head. Tap the card to open their Roblox profile.</p>
+  <p class="note">In game, the owner has the glowing blue <a href="#titles">Developer title</a> above their head. Tap the card to open their Roblox profile.</p>
   <h2>Moderators</h2>
   <div class="empty">N/A: no moderators yet.</div>
   <h2>Helpers</h2>
