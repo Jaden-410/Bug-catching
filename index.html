@@ -742,7 +742,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
 @keyframes devglow{0%,100%{filter:drop-shadow(0 0 1px #081450) drop-shadow(0 0 4px #0f3cff)}50%{filter:drop-shadow(0 0 1px #081450) drop-shadow(0 0 8px #0096ff)}}
 .tmin{font-weight:700;color:#d9e8d8;text-align:right;white-space:nowrap;font-size:15px}
 .trow.dev .tmin{color:#fff}
-@media(max-width:560px){.tmin{white-space:normal}}
+@media(max-width:560px){.trow{grid-template-columns:auto minmax(0,1fr)}.tmin{white-space:normal}}
 @keyframes rainbowtitle{to{background-position:200% 0}}
 .ttxt.rainbow{background:linear-gradient(90deg,#ff6e6e,#ffc85a,#8cf078,#6ed2ff,#be8cff,#ff6e6e,#ffc85a,#8cf078,#6ed2ff,#be8cff,#ff6e6e);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;animation:rainbowtitle 6s linear infinite}
 .ttxt.glow-gold,.ttxt.glow-purple{background:linear-gradient(90deg,var(--g1),var(--g2),var(--g3),var(--g4),var(--g3),var(--g2),var(--g1),var(--g2),var(--g3),var(--g4),var(--g3),var(--g2),var(--g1));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;animation:rainbowtitle 3s linear infinite reverse,titleglow 2.6s ease-in-out infinite}
