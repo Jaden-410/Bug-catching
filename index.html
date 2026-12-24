@@ -21,6 +21,7 @@ table{border-collapse:collapse;width:100%;background:var(--paper)}th,td{text-ali
 :focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:800}.stack td:empty{display:none}}
+.ei{display:inline-block;width:1.35em;height:1.35em;vertical-align:-.32em;background:url(icons.webp) 0 0/1000% 1000% no-repeat}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
@@ -507,7 +508,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <tr><td data-l="Day">4</td><td data-l="Prize">🎁 A mystery bug that's always mutated</td></tr>
     <tr><td data-l="Day">5</td><td data-l="Prize">💰 2,500 coins</td></tr>
     <tr><td data-l="Day">6</td><td data-l="Prize">🍀 Lucky Net for 30 minutes and 💰 2,500 coins</td></tr>
-    <tr><td data-l="Day">7</td><td data-l="Prize">🪝 A daily net skin (or 💰 10,000 coins if you already have it)</td></tr>
+    <tr><td data-l="Day">7</td><td data-l="Prize">A daily net skin (or 💰 10,000 coins if you already have it)</td></tr>
   </tbody></table></div>
   <h2>How it works</h2>
   <ul>
@@ -1250,17 +1251,17 @@ const needTxt=needs=>needs.map(([x,c])=>`<a class="need" href="#${BN[x].id}">${b
 $('nettable').innerHTML=`<thead><tr><th>Net</th><th>Coins</th><th>Bugs needed</th><th>Reach</th><th>Catch bonus</th><th>Swing time</th></tr></thead><tbody>`+
  NETS.map(n=>`<tr><td><img class="netimg" src="${netPic(n)}" alt="" loading="lazy"><b>${n[0]}</b></td><td>${n[1]?fmt(n[1]):'Free (starter)'}</td><td>${n[6].length?needTxt(n[6]):'—'}</td><td>${n[2]} studs</td><td>+${pct(n[3])}</td><td>${n[4]} s</td></tr>`).join('')+'</tbody>';
 $('skins').innerHTML=SKINS.map(k=>`<div class="card skin" style="--kc:${k.col}">${skinPic(k.n)}<h3>${k.i} ${k.n}</h3>${k.look}<br><span class="note">${k.how}</span></div>`).join('');
-$('mskins').innerHTML=MSKINS.map(k=>`<div class="card skin" style="--kc:${k[2]}">${skinPic(k[0])}<h3>${k[1]} ${k[0]}</h3>${k[3]}</div>`).join('');
+$('mskins').innerHTML=MSKINS.map(k=>`<div class="card skin" style="--kc:${k[2]}">${skinPic(k[0])}<h3>${k[0]}</h3>${k[3]}</div>`).join('');
 const EB=[['Gingerbread Beetle','Common',8,.9,"Freshly baked. Please don't dunk it in milk."],['Jingle Bug','Uncommon',25,.8,"Rings with every step, so it's terrible at hiding."],['Candy Cane Caterpillar','Rare',70,.62,'Curls up on Christmas trees and hopes nobody licks it.'],['Snowflake Butterfly','Epic',200,.45,'No two have the same wings.'],['Reindeer Beetle','Legendary',900,.3,'Its nose is so bright that it leads the way on foggy nights.']];
 $('ebugs').innerHTML=EB.map(b=>`<div class="card" style="--rc:${R[b[1]].c}"><img src="bugs/${b[0].toLowerCase().replace(/ /g,'-')}.webp" alt="${b[0]}" width="384" height="384" loading="lazy" style="display:block;width:150px;max-width:100%;height:auto;margin:0 auto"><h3>${b[0]}</h3><span class="pill">${b[1]}</span> ${fmt(b[2])} coins · ${pct(b[3])} base catch<br><span class="note">“${b[4]}”</span></div>`).join('');
 $('eskin').innerHTML=`<div class="card skin" style="--kc:#308e4a">${skinPic('Christmas Lights')}<h3>🎄 Christmas Lights</h3>An evergreen wreath with glowing lights and a star, in a little cloud of snow.</div>`;
-$('dskins').innerHTML=DSKINS.map(k=>`<div class="card skin" style="--kc:${k[2]}">${skinPic(k[0])}<h3>${k[1]} ${k[0]}</h3>${k[3]}</div>`).join('');
+$('dskins').innerHTML=DSKINS.map(k=>`<div class="card skin" style="--kc:${k[2]}">${skinPic(k[0])}<h3>${k[0]}</h3>${k[3]}</div>`).join('');
 $('chancetable').innerHTML=`<thead><tr><th>Bug</th>${NETS.map(n=>`<th>${n[0].replace(' Net','')}</th>`).join('')}</tr></thead><tbody>`+
  B.map(b=>`<tr><td><a href="#${b.id}">${b.name}</a></td>${NETS.map(n=>`<td>${pct(Math.min(.98,Math.max(.05,b.catch+n[3])))}</td>`).join('')}</tr>`).join('')+'</tbody>';
 
 /* quests */
 $('qgrid').innerHTML=Q.map((q,i)=>{
-  const opens=q.opens?`<span>🔓 Lets you buy <a href="#areas">${A[q.opens].n}</a> (${fmt(A[q.opens].price)} coins)</span>`:'<span>🏁 The last main quest</span>';
+  const opens=q.opens?`<span>🔓 Lets you buy <a href="#areas">${A[q.opens].n}</a> (${fmt(A[q.opens].price)} coins)</span>`:'<span>🏆 The last main quest</span>';
   const when=q.home?`Opens once you unlock ${A[q.home].n}.`:'Opens after the tutorial.';
   return `<div class="qcard" style="--qc:${q.col}"><div class="qhead"><span class="qicon" aria-hidden="true">${q.i}</span><span><b>${i+1}. ${q.n}</b><small>${q.where}</small></span></div>
   <div class="qbody"><p class="say">“${q.g}”</p><h3>${q.t}</h3><p style="margin:0">${q.txt} <span class="note">${when}</span></p>${needList(q.needs)}
@@ -1324,6 +1325,18 @@ q.addEventListener('keydown',e=>{
 res.addEventListener('click',()=>{q.value='';setTimeout(showRes,0)});
 document.addEventListener('click',e=>{if(!e.target.closest('.search'))res.style.display='none'});
 }
+</script>
+<script>
+// The game's own icons instead of emojis (icons.webp: 10 x 10 places)
+(()=>{const E="💰 🐞 🎒 ☀ 🌙 📖 🛒 🎁 ⚙ 📷 📜 ⬆ 🌧 🌫 🍃 🌠 🍀 🧢 🧭 🧗 🥽 💎 🎯 🗺 🏆 🌼 🌲 💧 🌵 🌴 ❄ 🌋 🔒 🔓 ✅ ⭐ ✨ ❓ 📍 🏅 🎟 🦋 🎄 🥚 🏡 📬 ❤ 🎨 ⏳ 📋 🔄 ⬅ 🔎 🎵 💬 📣 🙈 🏃 🎉 🔥 🍓 🍂 🌊 🌹 ❗ ⬇ 🥇 🥈 🥉 🌍 ⛲ 💜 🔇 📏 💨 🧍 👋 👉 🕺 💃 🧘 ✋ 👀 😂 🚫 🌅 💭 🌈 🎞 🖼 🎥 🏷 💾 📤".split(' '),N="coin,bug,bag,sun,moon,journal,shop,gift,gear,camera,quest,net,rain,fog,wind,meteor,clover,cap,compass,axe,goggles,gem,target,map,trophy,flower,pine,drop,cactus,palm,snowflake,volcano,lock,unlock,check,star,sparkles,question mark,pin,medal,ticket,butterfly,Christmas tree,egg,house,mailbox,heart,palette,hourglass,clipboard,reset,left arrow,magnifier,music,bubble,megaphone,hide,shoe,party,flame,strawberry,autumn,wave,rose,exclamation mark,down arrow,gold medal,silver medal,bronze medal,globe,fountain,purple heart,mute,ruler,puff,pose,wave,point,dance,dance2,sit,hand,eyes,laugh,none,sunset,thought,rainbow,film,frame,video,tag,save,share".split(','),P={};
+E.forEach((e,i)=>P[e]=i);for(const [a,b] of [['🌟','⭐'],['🌿','🍃'],['✔','✅'],['💚','❤'],['⏱','⏳'],['🔍','🔎']])P[a]=P[b];
+const R=new RegExp('('+Object.keys(P).join('|')+')\\uFE0F?','gu'),SKIP=/^(SCRIPT|STYLE|TEXTAREA|OPTION|TITLE)$/;
+function draw(root){if(root.nodeType===3)return one(root);if(root.nodeType!==1||SKIP.test(root.tagName)||root.ownerSVGElement||root.tagName==='svg')return;
+ const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),L=[];while(w.nextNode())L.push(w.currentNode);L.forEach(one)}
+function one(t){const p=t.parentNode,v=t.nodeValue;R.lastIndex=0;if(!p||SKIP.test(p.tagName)||p.ownerSVGElement||!R.test(v))return;
+ const f=document.createDocumentFragment();let at=0;v.replace(R,(m,e,i)=>{f.append(v.slice(at,i));at=i+m.length;const s=document.createElement('span'),k=P[e];s.className='ei';s.setAttribute('role','img');s.setAttribute('aria-label',N[k]);s.style.backgroundPosition=k%10/9*100+'% '+Math.floor(k/10)/9*100+'%';f.append(s)});
+ f.append(v.slice(at));p.replaceChild(f,t)}
+draw(document.body);new MutationObserver(l=>l.forEach(m=>m.addedNodes.forEach(draw))).observe(document.body,{childList:true,subtree:true})})();
 </script>
 </body>
 </html>
