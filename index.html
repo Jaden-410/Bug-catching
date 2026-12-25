@@ -203,8 +203,8 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <li><b>Talk to Ranger Rosa.</b> Walk up to 🧢 Ranger Rosa and press <kbd>E</kbd> (or tap <b>Talk</b>). A bouncing arrow shows you where to go, and the goal box under your coins always tells you what to do next.</li>
     <li><b>Hold your net.</b> Press <kbd>1</kbd> on a computer, or tap the big round net button at the bottom of your screen. You hold it upright at your side, the hoop above your head.</li>
     <li><b>Find a bug.</b> Each bug has a floating name tag in its rarity colour. You can see tags from up to 45 studs away, even through trees. Tags get smaller the further away a bug is.</li>
-    <li><b>Get in reach.</b> When a bug is close enough, it gets a white outline and a “🎯 Ladybug is in reach! Swing!” hint appears at the bottom of your screen. The outlined bug is the one your swing will take.</li>
-    <li><b>Swing.</b> Click or tap. You slam the net down on bugs that walk or hop, and sweep it across for bugs that fly. If the catch works, the bug disappears in a burst of sparkles (bigger for rarer bugs) and goes into your <a href="#bag">bag</a>, and its name and coins pop up where it was. A new species or mutation also gets a message at the top of the screen. If it fails, a pop-up says why: “💨 Dodged!” (the message says how often your net catches that bug) or “Too far!” when it was just out of reach. Your net then needs a moment to recharge (2 seconds on the Twig Net), plus 2 more seconds after a successful catch. The ring around the net button fills up while you wait, and swinging too early says “Net not ready yet”.</li>
+    <li><b>Get in reach.</b> When a bug is close enough, it gets a white outline and a “🎯 Ladybug is in reach! Swing!” hint appears at the bottom of your screen. The outlined bug is the one your swing will take. A bug behind your back doesn't count: turn around first.</li>
+    <li><b>Swing.</b> Click or tap. You reach out to the bug: a slam down for bugs that walk or hop, and a sweep across for bugs that fly. If the catch works, the bug goes into your net with a burst of sparkles (bigger for rarer bugs) and goes into your <a href="#bag">bag</a>, and its name and coins pop up where it was. A new species or mutation also gets a message at the top of the screen. If it fails, a pop-up says why: “💨 Dodged!” (the message says how often your net catches that bug) or “Too far!” when it was just out of reach. Your net then needs a moment to recharge (2 seconds on the Twig Net), plus 2 more seconds after a successful catch. The ring around the net button fills up while you wait, and swinging too early says “Net not ready yet”.</li>
     <li><b>Sell your bugs.</b> Walk to the <b>Bug Buyer</b>'s stand (yellow awning), next to the Net Shop, and press <kbd>E</kbd> to open your bag, then sell. Go back to Rosa to finish the tutorial: she pays you 250 coins.</li>
     <li><b>Buy the Sturdy Net.</b> The arrow leads you to the Net Shop, where the Sturdy Net costs 250 coins. Then Rosa has her first <a href="#quests">quest</a> for you.</li>
     <li><b>Upgrade and explore.</b> Use coins and bugs to <a href="#nets">upgrade your net</a>, finish quests and open the four big areas in order: Tangled Jungle, Snowy Peaks, Ember Volcano and Crystal Grotto.</li>
@@ -874,7 +874,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
   <div class="cols" id="mskins"></div>
   <h2>What the stats mean</h2>
   <ul>
-    <li><b>Reach</b> is how far away (in studs) a bug can be when you swing. The game picks the closest bug in reach.</li>
+    <li><b>Reach</b> is how far away (in studs) a bug can be when you swing. The game picks the closest bug in reach that isn't behind you.</li>
     <li><b>Catch bonus</b> is added to every bug's base catch chance.</li>
     <li><b>Swing time</b> is the wait before you can swing again. After a <b>successful catch</b> you wait 2 extra seconds while you empty the net. The ring around the net button at the bottom of your screen shows when your net is ready.</li>
   </ul>
@@ -919,7 +919,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
   <p class="note">These are the weights when all six rarities can appear. An area only rolls the rarities it has bugs for, so the chances shift from area to area. The Crystal Grotto gets fewer Commons than the other areas (a weight of 15 instead of 55). Each bug's page shows its exact chance in each area.</p>
   <h2>Swinging</h2>
   <ul>
-    <li>Your swing takes the closest living bug within your net's reach, in any direction: the one with the white outline. Bugs in areas you haven't unlocked are skipped. A bug up to 1 stud past your reach still counts, because it may have moved a little on your screen.</li>
+    <li>Your swing takes the closest living bug within your net's reach that isn't behind you: the one with the white outline. Bugs in front of you and right beside you count, and so does one at your feet. Bugs in areas you haven't unlocked are skipped. A bug up to 1 stud past your reach still counts, because it may have moved a little on your screen.</li>
     <li>If the closest bug is a few studs further out (up to 7 past your reach), the swing misses and tells you to get closer. The bug isn't scared.</li>
     <li>Catch chance = bug's base chance + net bonus, between 5% and 98%.</li>
     <li>A miss scares the bug, and it runs 18–28 studs away from you.</li>
