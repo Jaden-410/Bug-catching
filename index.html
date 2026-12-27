@@ -125,6 +125,7 @@ section[data-page]{display:none}section[data-page].show{display:block}
 a.card:hover{border-color:var(--leaf2)}
 .lead{font-size:18px;max-width:70ch}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 4px}
+.decor{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:12px;margin:12px 0 20px}.decor figure{margin:0;background:var(--paper);border:2px solid var(--line);border-radius:16px;overflow:hidden}.decor img{display:block;width:100%;height:auto}.decor figcaption{display:grid;gap:1px;padding:8px 12px 10px;line-height:1.3}.decor small{color:inherit;opacity:.75}
 .cbtn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:10px 22px 10px 16px;border-radius:999px;border:3px solid #2b1a3f;box-shadow:0 5px 0 #2b1a3f;font:600 20px Fredoka,Nunito,sans-serif;text-decoration:none;color:#fff!important;transition:transform .1s,box-shadow .1s}
 .cbtn svg{width:26px;height:26px;flex:none}
 .cbtn:hover{transform:translateY(-2px);box-shadow:0 7px 0 #2b1a3f}
@@ -592,7 +593,8 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
   <h2>The nursery</h2>
   <p>At the back of your Glasshouse stands a workbench with nest boxes, where you <a href="#raising">raise bugs from eggs</a>. It doesn't take up any of your spots for showing bugs.</p>
   <h2>Decorating</h2>
-  <p>Press <b>🎨 Decorate</b> in your Glasshouse's window to change its glass and floor. You buy each one once, keep it for good and can switch for free. Everyone sees your choice.</p>
+  <p>Press <b>🎨 Decorate</b> in your Glasshouse's window. There are six tabs: <b>Glass</b>, <b>Floor</b>, <b>Middle</b>, <b>Hanging</b>, <b>Yard</b> and <b>Fence</b>. Pick one from each and mix them any way you like. You buy each one once, keep it for good and can switch for free. Everyone sees your choice.</p>
+  <h3>Glass and floor</h3>
   <p><img src="bugs/glasshouse-decorations.webp" alt="Four decorated Glasshouses: Ocean Blue glass with Desert Sand, Rose Pink with Fresh Snow, Golden with Autumn Leaves, and Midnight Purple with Glowing Crystal" loading="lazy" style="display:block;width:100%;max-width:720px;height:auto;margin:0 auto;border-radius:16px"></p>
   <div class="scroll"><table class="stack"><thead><tr><th>Decoration</th><th>Kind</th><th>Price</th></tr></thead><tbody>
     <tr><td>✨ Classic Glass</td><td>Glass</td><td>Free</td></tr><tr><td>🌊 Ocean Blue</td><td>Glass</td><td>10,000 coins</td></tr><tr><td>🌹 Rose Pink</td><td>Glass</td><td>10,000 coins</td></tr><tr><td>🌟 Golden</td><td>Glass</td><td>10,000 coins</td></tr><tr><td>🌙 Midnight Purple</td><td>Glass</td><td>10,000 coins</td></tr>
@@ -600,6 +602,41 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
   </tbody></table></div>
   <p>A floor also recolours the plants and the tree, and adds little mushrooms, cacti, pine trees or crystals.</p>
   <p>There are three more that coins can't buy: the Moon Garden, the Lantern Garden and Aurora Glass come from the <a href="#night-market">night market</a>.</p>
+  <h3>In the middle</h3>
+  <p>These take the place of the tree.</p>
+  <div class="decor">
+    <figure><img src="bugs/decor-giant-mushrooms.webp" width="440" height="412" alt="Giant Mushrooms at a Glasshouse: one tall and two small" loading="lazy"><figcaption><b>Giant Mushrooms</b><span>50,000 coins</span><small>One tall and two small</small></figcaption></figure>
+    <figure><img src="bugs/decor-giant-sunflowers.webp" width="440" height="412" alt="Giant Sunflowers at a Glasshouse: taller than you" loading="lazy"><figcaption><b>Giant Sunflowers</b><span>55,000 coins</span><small>Taller than you</small></figcaption></figure>
+    <figure><img src="bugs/decor-cherry-tree.webp" width="440" height="412" alt="Cherry Blossom at a Glasshouse: petals on the floor" loading="lazy"><figcaption><b>Cherry Blossom</b><span>60,000 coins</span><small>Petals on the floor</small></figcaption></figure>
+    <figure><img src="bugs/decor-butterfly-fountain.webp" width="440" height="412" alt="Butterfly Fountain at a Glasshouse: water that splashes" loading="lazy"><figcaption><b>Butterfly Fountain</b><span>70,000 coins</span><small>Water that splashes</small></figcaption></figure>
+    <figure><img src="bugs/decor-treehouse.webp" width="440" height="412" alt="Treehouse at a Glasshouse: with a ladder and a lit window" loading="lazy"><figcaption><b>Treehouse</b><span>75,000 coins</span><small>With a ladder and a lit window</small></figcaption></figure>
+  </div>
+  <h3>Hanging in the dome</h3>
+  <div class="decor">
+    <figure><img src="bugs/decor-flower-baskets.webp" width="440" height="412" alt="Flower Baskets at a Glasshouse: sway a little" loading="lazy"><figcaption><b>Flower Baskets</b><span>30,000 coins</span><small>Sway a little</small></figcaption></figure>
+    <figure><img src="bugs/decor-paper-lanterns.webp" width="440" height="412" alt="Paper Lanterns at a Glasshouse: glow and sway" loading="lazy"><figcaption><b>Paper Lanterns</b><span>35,000 coins</span><small>Glow and sway</small></figcaption></figure>
+    <figure><img src="bugs/decor-moon-and-stars.webp" width="440" height="412" alt="Moon and Stars at a Glasshouse: glow and sway" loading="lazy"><figcaption><b>Moon and Stars</b><span>40,000 coins</span><small>Glow and sway</small></figcaption></figure>
+  </div>
+  <h3>In the yard</h3>
+  <p>Next to your mailbox.</p>
+  <div class="decor">
+    <figure><img src="bugs/decor-ant-picnic.webp" width="440" height="412" alt="Ant Picnic at a Glasshouse: ants carry off the crumbs" loading="lazy"><figcaption><b>Ant Picnic</b><span>15,000 coins</span><small>Ants carry off the crumbs</small></figcaption></figure>
+    <figure><img src="bugs/decor-frog-pond.webp" width="440" height="412" alt="Frog Pond at a Glasshouse: the frog hops" loading="lazy"><figcaption><b>Frog Pond</b><span>20,000 coins</span><small>The frog hops</small></figcaption></figure>
+    <figure><img src="bugs/decor-ladybug-hedge.webp" width="440" height="412" alt="Ladybug Hedge at a Glasshouse: red flowers for spots" loading="lazy"><figcaption><b>Ladybug Hedge</b><span>25,000 coins</span><small>Red flowers for spots</small></figcaption></figure>
+    <figure><img src="bugs/decor-windmill.webp" width="440" height="412" alt="Little Windmill at a Glasshouse: the sails turn" loading="lazy"><figcaption><b>Little Windmill</b><span>30,000 coins</span><small>The sails turn</small></figcaption></figure>
+  </div>
+  <h3>Fences</h3>
+  <p>The posts of the lanterns and your mailbox match your fence.</p>
+  <div class="decor">
+    <figure><img src="bugs/decor-picket-fence.webp" width="440" height="359" alt="Picket Fence at a Glasshouse: white pickets" loading="lazy"><figcaption><b>Picket Fence</b><span>15,000 coins</span><small>White pickets</small></figcaption></figure>
+    <figure><img src="bugs/decor-bamboo-fence.webp" width="440" height="359" alt="Bamboo Fence at a Glasshouse: green and yellow" loading="lazy"><figcaption><b>Bamboo Fence</b><span>20,000 coins</span><small>Green and yellow</small></figcaption></figure>
+    <figure><img src="bugs/decor-stone-fence.webp" width="440" height="359" alt="Stone Wall at a Glasshouse: with moss on top" loading="lazy"><figcaption><b>Stone Wall</b><span>25,000 coins</span><small>With moss on top</small></figcaption></figure>
+    <figure><img src="bugs/decor-flower-fence.webp" width="440" height="359" alt="Flower Hedge at a Glasshouse: pink, white and yellow flowers" loading="lazy"><figcaption><b>Flower Hedge</b><span>25,000 coins</span><small>Pink, white and yellow flowers</small></figcaption></figure>
+    <figure><img src="bugs/decor-crayon-fence.webp" width="440" height="359" alt="Pencil Fence at a Glasshouse: six bright colours" loading="lazy"><figcaption><b>Pencil Fence</b><span>30,000 coins</span><small>Six bright colours</small></figcaption></figure>
+    <figure><img src="bugs/decor-royal-fence.webp" width="440" height="359" alt="Royal Fence at a Glasshouse: black iron and golden butterflies" loading="lazy"><figcaption><b>Royal Fence</b><span>40,000 coins</span><small>Black iron and golden butterflies</small></figcaption></figure>
+  </div>
+  <p>You can also paint the wooden fence <b>white, blue, pink or purple</b> for 5,000 coins a colour.</p>
+  <p><img src="bugs/decor-paint.webp" width="960" height="360" alt="The wooden fence painted white, blue, pink and purple" loading="lazy" style="display:block;width:100%;max-width:720px;height:auto;margin:0 auto;border-radius:16px"></p>
   <h2>Glasshouse titles</h2>
   <p>Four <a href="#titles">special titles</a> come from your Glasshouse: Everyone's Favourite, Mutant Museum, Crown Jewels and Interior Designer.</p>
   <h2>Visiting others</h2>
@@ -850,7 +887,7 @@ kbd{background:var(--soft);border:1px solid var(--line);border-bottom-width:3px;
     <li><b>Everyone's Favourite:</b> get 25 likes on your <a href="#glasshouse">Glasshouse</a>.</li>
     <li><b>Mutant Museum:</b> fill all 6 spots in your Glasshouse with mutated bugs.</li>
     <li><b>Crown Jewels:</b> show 3 Mythic bugs in your Glasshouse at the same time.</li>
-    <li><b>Interior Designer:</b> own all 8 Glasshouse decorations that cost coins (140,000 coins in total).</li>
+    <li><b>Interior Designer:</b> buy every glass and floor for your Glasshouse: the 8 that cost coins, 140,000 in total. The other decorations and the fences don't count.</li>
     <li>You keep Mutant Museum and Crown Jewels even if you take the bugs out later.</li>
     <li><b>Golden Eye:</b> find all 24 <a href="#golden-ladybugs">golden ladybugs</a>. It shimmers gold.</li>
     <li><b>Bug Lover:</b> comes with the 💜 Supporter Pack <a href="#nets">game pass</a> (99 Robux). It glows gold.</li>
@@ -1355,7 +1392,7 @@ facts('mutfacts',[[((1-day.Normal)*100).toFixed(1)+'%','of daytime bugs are muta
 
 /* titles */
 const T=[['Fresh Sprout',0,'#aff09b'],['Ant Apprentice',10,'#a0eb78'],['Beetle Buddy',25,'#afe85f'],['Net Ninja',50,'#c6e650'],['Buzz Chaser',100,'#dce246'],['Wing Wrangler',250,'#ecdc3c'],['Hive Hero',500,'#f5d437'],['Swarm Master',1000,'#facd32'],['Colony Commander',2500,'#ffc62d'],['Legendary Lepidopterist',5000,'#ffbe1e']];
-const ST=[['Initial Supporter','glow-purple','First 100 players'],['Mythic Hunter','#ff508c','Catch a Mythic bug'],['Mutation Master','rainbow','Catch all 7 mutations'],['Double Rainbow','rainbow','Rainbow Rainbow Butterfly'],['Solid Gold','#ffc828','Golden Golden Scarab'],['Out of This World','#829bff','Any Cosmic bug'],['Jungle Royalty','#55d764','All 11 Jungle bugs'],["Yeti's Best Friend",'#a5e6ff','All 10 Peaks bugs'],['Lava Walker','#ff7832','All 10 Volcano bugs'],['Crystal Keeper','#c887ff','All 10 Grotto bugs'],['Bugpedia','rainbow','All '+B.length+' bugs'],['Podium Regular','#ffb95f','All 3 net skins'],['Bounty Hunter','#e1a564','50 bounties'],['Butterfingers','#ffeb8c','100 dodged swings'],["Everyone's Favourite",'#ff82a5','25 Glasshouse likes'],['Mutant Museum','#96f082','6 mutated bugs on show'],['Crown Jewels','#ff5f7d','3 Mythic bugs on show'],['Interior Designer','#ffaf78','All 8 decorations'],['Bug Lover','glow-gold','Supporter Pack'],['???','#bebec8','Secret']];
+const ST=[['Initial Supporter','glow-purple','First 100 players'],['Mythic Hunter','#ff508c','Catch a Mythic bug'],['Mutation Master','rainbow','Catch all 7 mutations'],['Double Rainbow','rainbow','Rainbow Rainbow Butterfly'],['Solid Gold','#ffc828','Golden Golden Scarab'],['Out of This World','#829bff','Any Cosmic bug'],['Jungle Royalty','#55d764','All 11 Jungle bugs'],["Yeti's Best Friend",'#a5e6ff','All 10 Peaks bugs'],['Lava Walker','#ff7832','All 10 Volcano bugs'],['Crystal Keeper','#c887ff','All 10 Grotto bugs'],['Bugpedia','rainbow','All '+B.length+' bugs'],['Podium Regular','#ffb95f','All 3 net skins'],['Bounty Hunter','#e1a564','50 bounties'],['Butterfingers','#ffeb8c','100 dodged swings'],["Everyone's Favourite",'#ff82a5','25 Glasshouse likes'],['Mutant Museum','#96f082','6 mutated bugs on show'],['Crown Jewels','#ff5f7d','3 Mythic bugs on show'],['Interior Designer','#ffaf78','Every glass and floor'],['Bug Lover','glow-gold','Supporter Pack'],['???','#bebec8','Secret']];
 $('speciallist').innerHTML=ST.map(t=>`<div class="trow"><span class="ttxt${t[1][0]==='#'?'':' '+t[1]}"${t[1][0]==='#'?` style="color:${t[1]}"`:''}>${t[0]}</span><span class="tmin">${t[2]}</span></div>`).join('');
 $('ladder').innerHTML=T.map(t=>`<div style="flex:1;background:${t[2]}"></div>`).join('');
 $('titlelist').innerHTML=T.map((t,i)=>{const top=i===T.length-1;const style=top?'color:#ffd75a;text-shadow:0 0 10px rgba(255,236,150,.9)':`color:${t[2]}`;
